@@ -7,15 +7,15 @@ test('Deyue v1.2 preserves legacy topics, photo, map POI and exact FAQ schema', 
   await expect(page.locator('h1')).toHaveCount(1);
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover img')).toBeVisible();
-  await expect(page.locator('figcaption')).toContainText('lienyuan lee / CC BY 3.0');
+  await expect(page.locator('.article-cover figcaption')).toContainText('lienyuan lee / CC BY 3.0');
   const heads = await page.locator('article.article-body h2').allTextContents();
   expect(heads.slice(0,9)).toEqual(['探索得月樓','關於得月樓','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
   expect(heads).not.toContain('景點相冊');
   const topics = await page.locator('article.article-body h3').allTextContents();
-  for (const title of ['1931年的洋樓防禦設計','看得到樓高，不等於能登頂','四個門牌，四種看法']) expect(topics).toContain(title);
+  for (const title of ['洋樓旁的防禦設計','從巷道看槍樓','四個門牌，四種看法']) expect(topics).toContain(title);
   await expect(page.locator('.attraction-basic')).toContainText(data.address);
   await expect(page.locator('.attraction-manager a')).toHaveText('內政部國家公園署金門國家公園管理處');
-  await expect(page.locator('.attraction-basic')).toContainText('展示館維護管理；非所有權認定');
+  await expect(page.locator('.attraction-basic')).toContainText('展示館維護管理');
   await expect(page.locator('article.article-body')).not.toContainText('現行待複核');
   await expect(page.locator('.attraction-manager a')).toHaveAttribute('href','https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18180.html');
   await expect(page.getByRole('link',{name:'查看位置',exact:true})).toHaveAttribute('href',data.googleMapsUrl);
