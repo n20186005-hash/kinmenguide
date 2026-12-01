@@ -46,7 +46,7 @@
   "image": "place-xishan-lake-park",
   "locationDescription": "烈嶼東林一帶習山湖公園、面向東林沙灘；非Google原樣地址或當期入口核定",
   "googleMapsVerificationPending": true,
-  "visitNotice": "遊具與噴泉看當日檢修/公告，公園全天欄位不等海灘或水域開放；不保證設備當期可用。",
+  "visitNotice": "先沿岸上步道散步，遊具與噴泉看各區告示。潮間帶和水域有各自的通行標示。",
   "faq": [
     {
       "question": "正式名稱與東林海濱公園一樣嗎？",

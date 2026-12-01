@@ -45,7 +45,7 @@
   "image": "hujingtou",
   "locationDescription": "金門縣烈嶼鄉西口村湖井頭2-2號（金管處設施資料地址，不當Google具名地址）",
   "googleMapsVerificationPending": true,
-  "visitNotice": "一般時段與免費資訊非即時開放保證；解說、望遠鏡、無障礙及特殊休館請先洽082-364403。",
+  "visitNotice": "解說、望遠鏡、可通行動線與休館日可洽 082-364403。",
   "faq": [
     {
       "question": "湖井頭和古寧頭戰史館是同一處嗎？",
