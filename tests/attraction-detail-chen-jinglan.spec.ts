@@ -8,7 +8,7 @@ test('ChenJinglan v1.2 preserves legacy topics, photo, map POI and exact FAQ sch
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://kinmenguide.com/attractions/chen-jinglan-house/');
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover img')).toBeVisible();
-  await expect(page.locator('figcaption')).toContainText('rheins / CC BY 3.0');
+  await expect(page.locator('.article-cover figcaption')).toContainText('rheins / CC BY 3.0');
   const heads = await page.locator('article.article-body h2').allTextContents();
   expect(heads.slice(0,9)).toEqual(['探索陳景蘭洋樓','關於陳景蘭洋樓','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
   expect(heads).not.toContain('景點相冊');
@@ -22,7 +22,7 @@ test('ChenJinglan v1.2 preserves legacy topics, photo, map POI and exact FAQ sch
   await expect(page.locator('.attraction-basic')).toContainText('文化部記憶庫於2026-11-05核對時亦列相同時間');
   await expect(page.locator('.attraction-basic')).toContainText('休館、維護及天候公告優先');
   await expect(page.locator('.attraction-basic')).toContainText('金門縣文化局／文化資產科（文資主管）');
-  expect(data.updatedAt).toBe('2026-11-05');
+  await expect(page.locator('.article-body')).toContainText('洋樓旁的覺民堂');
   expect(data.faq[0].answer).toContain('出發前請向金湖鎮公所確認');
   expect(data.faq[1].answer).toContain('公所館務，文化局文資主管與私人土地所有權分開');
   expect(data.sources.some((s:any)=>s.url==='https://tcmb.culture.tw/zh-tw/detail?id=20030331000015&indexCode=BOCH_CountryCulture_12')).toBe(true);
