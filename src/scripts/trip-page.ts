@@ -6,7 +6,7 @@ function savedPlace(id: string): Place {
   const known = places.get(id);
   if (known) return known;
   const kind = id.startsWith('hotel:') ? 'hotel' : id.startsWith('food:') ? 'food' : 'attraction';
-  return { id, kind, title: '原有收藏資料待確認', area: '位置待確認', address: '原有收藏的位置尚待核對', canPlan: false,
+  return { id, kind, title: '已收藏的舊站點', area: '原有收藏', address: '此站點已從目錄下架', canPlan: false,
     notice: '目前名錄未找到這個原有收藏；你的日期、時間與備註均保留，請另核對資料。', href: '/search/' };
 }
 const app = document.querySelector<HTMLElement>('#trip-app')!;

@@ -4,7 +4,7 @@ export type ExportStop = TripStop & { place: Place };
 export const placeKindNames = { attraction: '景點', food: '餐飲', hotel: '住宿' } as const;
 export function placeSummary(place: Place) {
   const details: string[] = [placeKindNames[place.kind], place.area];
-  if (place.canPlan === false) details.push('待確認');
+  if (place.canPlan === false) details.push('既有收藏');
   if (place.kind === 'attraction' && place.duration) details.push(`建議停留 ${place.duration}`);
   return details.join(' · ');
 }
@@ -40,7 +40,7 @@ export async function createTripImages(trip: Trip, stops: ExportStop[]): Promise
       ctx.font = '24px sans-serif'; ctx.fillStyle = '#586451'; lines(ctx, placeSummary(p), 76, y + 172, 914, 30, 1);
       lines(ctx, stop.note ? `備註：${stop.note}` : p.address, 76, y + 210, 914, 30, 2);
     });
-    ctx.fillStyle = '#676d62'; ctx.font = '21px sans-serif'; ctx.fillText('個人行程 · 請另確認開放、營業、訂房與交通', 64, canvas.height - 54);
+    ctx.fillStyle = '#676d62'; ctx.font = '21px sans-serif'; ctx.fillText('我的金門旅行', 64, canvas.height - 54);
     ctx.textAlign = 'right'; ctx.fillStyle = '#934733'; ctx.font = '600 24px sans-serif'; ctx.fillText('kinmenguide.com', 1016, canvas.height - 54);
     const blob = await new Promise<Blob>((resolve,reject) => canvas.toBlob(b => b ? resolve(b) : reject(new Error('PNG export failed')), 'image/png'));
     images.push(blob);

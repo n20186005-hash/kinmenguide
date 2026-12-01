@@ -16,5 +16,7 @@ test('food discovery connects regional guides and keeps the afternoon snack afte
   await expect(page.locator('.facts-grid')).toContainText('082-329222');
   await expect(page.locator('.facts-grid')).not.toContainText('082-322210');
   await expect(page.locator('.faq-list')).toContainText('082-329222');
-  await expect(page.locator('.sources')).toContainText('082-322210');
+  await expect(page.locator('.sources a').first()).toHaveAttribute('href', '/sources/#food-oyster-fritter-house');
+  await page.goto('/sources/#food-oyster-fritter-house');
+  await expect(page.locator('#food-oyster-fritter-house')).toContainText('082-322210');
 });

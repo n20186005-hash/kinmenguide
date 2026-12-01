@@ -59,5 +59,3 @@
 ## 安排珠山與用餐
 
 可將[珠山聚落](/attractions/zhushan-village/)和[金城南線](/itineraries/kincheng-south-day/)依營運日排入行程；回市區吃飯可查[金城美食](/food/kincheng-food/)，再考慮晚間回到聚落的交通。
-
-本站依公開資料整理，未親自入住。登記和平台頁不代表當日營業、即時空房或房價；取消、入住及服務條件看實際訂單和業者確認。

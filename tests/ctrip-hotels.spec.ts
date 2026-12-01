@@ -175,7 +175,7 @@ test('lodging booking pages disclose material child and identity-document restri
   await expect(page.locator('main')).toContainText('僅接待持有中國內地簽發有效居民身分證');
   await expect(page.locator('main')).toContainText('年滿20歲');
   await expect(page.locator('main')).toContainText('不能代替金門入境規定');
-  await expect(page.locator('main')).toContainText('目前國家合法旅宿登記尚未匹配');
+  await expect(page.locator('main')).toContainText('縣級歷史名冊列出名稱、門牌和466號');
 });
 
 test('material booking restrictions appear before the detail booking button', async ({ page }) => {

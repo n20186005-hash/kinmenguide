@@ -100,4 +100,4 @@
 - 夏興客棧：[住宿詳情](/hotels/summer-inn/) · <a href="https://t.ctrip.cn/01DpKwL" target="_blank" rel="sponsored noopener noreferrer">攜程查詢夏興客棧房型</a>
 - 蟬說希臘：[住宿詳情](/hotels/cicada-greece/) · <a href="https://t.ctrip.cn/vMUXr9h" target="_blank" rel="sponsored noopener noreferrer">攜程查詢蟬說希臘房型</a>
 
-本文依臺灣旅宿網2026年10月27日登記快照與攜程2026年10月28日單店政策整理，未親自入住；登記資料，平台政策與實際接待服務各有範圍。本文實質更新日期：2026年10月28日。
+本文依臺灣旅宿網2026年10月27日登記快照與攜程2026年10月28日單店政策整理；登記資料，平台政策與實際接待服務各有範圍。本文實質更新日期：2026年10月28日。

@@ -12,16 +12,16 @@ export interface AttractionDetailPilot {
 export const attractionDetailPilots: Record<string, AttractionDetailPilot | undefined> = {
   'zhaishan-tunnel': {
     title: '翟山坑道',
-    statusNotice: '一般參觀08:30–17:00 · 免費 · 公開資料核對非即時開放狀態；臨時公告優先。',
+    statusNotice: '一般參觀 08:30–17:00，免費入場。',
     paragraphs: [
       '從入口沿階梯走入山腹，岩壁、水面與通道轉折逐漸展開。依開放動線觀察人工鑿岩痕跡與地下運補空間，理解這座工程如何把戰時交通藏入山體。',
       '這裡的看點不只是一張倒影照片。人員通道與小艇水道的不同尺度，呈現地下工程的用途；入口周邊的軍事展示則可與坑道解說一起閱讀。'
     ],
     advice: [
-      '一般參觀建議預留45–60分鐘；活動、維護及團體安排先查管理單位公告。',
+      '留 45–60 分鐘走一趟坑道。參加活動或團體參觀時，先查看園方公告。',
       '坑道有階梯、光線變化與水邊界線；緩步行走，不跨越欄杆或進入未開放區域。',
       '親子與長者可放慢步調；輪椅與推車的實際可達範圍應先向服務人員確認。',
-      '一般免費參觀與音樂節等活動的入場安排不同；雨天也不保證正常開放。'
+      '想聽坑道音樂節，另外查看活動的入場方式。遇到大雨，出發前先看園方的開放公告。'
     ],
     features: [
       '山腹內的人員通道與小艇運補水道。',
@@ -41,13 +41,13 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       {label:'所在地／位置描述',value:'金門縣金城鎮古崗湖東南方翟山腹'},
       {label:'座標',value:'24.3903, 118.32054（沿用本站已核對位置）'},
       {label:'目前管理單位',value:'內政部國家公園署金門國家公園管理處'},
-      {label:'一般開放時間',value:'官方旅遊資訊列每日08:30–17:00；臨時管制與活動公告優先，非即時營業狀態。'},
+      {label:'一般開放時間',value:'每日 08:30–17:00'},
       {label:'一般門票',value:'免費；特殊活動入場另查公告。'},
       {label:'建議停留',value:'45–60分鐘（編輯建議）'},
       {label:'服務電話',value:'(082) 313241'},
       {label:'服務設施',value:'官方列公廁、停車場、室內展覽；停車依現場劃設車位。'},
-      {label:'可達性',value:'官方列無障礙廁所及坡道，不代表完整坑道動線皆適用輪椅或推車。'},
-      {label:'水道尺度',value:'A字形水道約357公尺；不是遊客實際步行里程。'}
+      {label:'可達性',value:'設有無障礙廁所及坡道，坑道內有階梯。'},
+      {label:'水道尺度',value:'A 字形水道約 357 公尺。'}
     ]
   },
   'hanshehua-coast': {
@@ -713,7 +713,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'gaodong-tunnel': {
   "title": "高洞坑道：漁村海岸的軍事遺跡",
-  "statusNotice": "官方2026-10-06列每日08:00–17:30／免費，非即時開放保證 · 2024藝術裝置夜間安排不延伸至整條坑道 · 現行完整權管待確認。",
+  "statusNotice": "官方2026-10-06列每日08:00–17:30／免費 · 2024藝術裝置夜間安排不延伸至整條坑道 · 現行完整權管待確認。",
   "paragraphs": [
     "高洞原E-092海岸據點，坑道明暗、轉折與海岸開口呈現軍事空間如何利用岩體；在當日開放範圍觀察，不把每個洞口當可探索入口。",
     "高洞、天坑與小艇坑道分別辨認；整修再利用與藝術裝置可作不同時間層閱讀，但夜間、相鄰據點及港區通行各依規則。"
@@ -759,7 +759,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "一般開放時間",
-      "value": "官方觀光頁2026-10-06列每日08:00–17:30，非即時開放保證；當日維修、活動、風雨及現場管制優先，不能沿用舊藝術裝置區夜間延長時段。"
+      "value": "官方觀光頁2026-10-06列每日08:00–17:30；當日維修、活動、風雨及現場管制優先，不能沿用舊藝術裝置區夜間延長時段。"
     },
     {
       "label": "門票與費用",
@@ -2318,7 +2318,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'beishan-broadcasting-wall': {
   "title": "北山播音牆",
-  "statusNotice": "官方列戶外全天、免費 · 播放與室內安排另查 · 海岸與軍事區管制優先，非即時狀態。",
+  "statusNotice": "官方列戶外全天、免費 · 播放與室內安排另查 · 海岸與軍事區管制優先。",
   "paragraphs": [
     "面海的48組揚聲器構成北山播音牆的醒目外觀，讓人從建築與聲音理解古寧頭海岸的戰地廣播歷史。沒有遇到播放，也能在開放範圍閱讀設施的方向與形態。",
     "這裡與馬山播音站是兩處不同景點。以安全陸側觀察為主，將海岸風勢、現場管制與移動時間排進行程，不為拍照走入崖邊或未開放區域。"
@@ -2367,7 +2367,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "一般開放時間",
-      "value": "官方列戶外全天；播放六個參考時段，室內與當期管制另查，非即時狀態。"
+      "value": "官方列戶外全天；播放六個參考時段，室內與當期管制另查。"
     },
     {
       "label": "一般門票",
@@ -2460,7 +2460,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'august-23-battle-museum': {
   "title": "八二三戰史館",
-  "statusNotice": "一般08:30–17:00 · 2026/9空調檢修原預計9/15復開，實際恢復待確認 · 非即時狀態。",
+  "statusNotice": "一般08:30–17:00 · 2026/9空調檢修原預計9/15復開，實際恢復待確認。",
   "paragraphs": [
     "八二三戰史館以史料、模型與裝備展示回顧1958年砲戰。先讀入口忠烈名錄，再把館內戰役敘事與館外實物對照，理解戰爭中的軍民經歷。",
     "2025年更新加入前線官兵、居民、遺孀與記者等角度，以及天空劇場影音。2026年9月另有空調檢修閉館公告，當時僅列預計恢復日，安排參觀前仍要確認實際開館與各項服務。"
@@ -2535,7 +2535,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'tianmo-mountain': {
   "title": "天摩山步道",
-  "statusNotice": "官方旅遊資料列全天與免費 · 建議白天步行 · 雷達站另有管制，非即時開放狀態。",
+  "statusNotice": "官方旅遊資料列全天與免費 · 建議白天步行 · 雷達站另有管制。",
   "paragraphs": [
     "天摩山位於金門東北角，從舊有軍事空間轉為可供遊賞的步道。沿開放動線觀察地形、軍事遺跡與海岸視野，海拔不高仍要為爬升、風勢和休息保留餘裕。",
     "俯瞰馬山與周邊海域是看點之一，但遠眺依能見度而變。遊客步道、制高點雷達設施與實際入口分開辨識，不把具名山體定位當作各處都能進入的證明。"
@@ -2588,7 +2588,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "開放資訊",
-      "value": "官方旅遊頁列全天；編輯建議白天走訪，僅走開放步道，管制與最新公告優先，非即時狀態。"
+      "value": "官方旅遊頁列全天；編輯建議白天走訪，僅走開放步道，管制與最新公告優先。"
     },
     {
       "label": "門票資訊",
@@ -2610,7 +2610,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'guanao-wind-lions': {
   "title": "官澳風獅爺",
-  "statusNotice": "本頁導航228公分雄獅 · 官方列全天，建議白天 · 各尊管理與通行另查，非即時狀態。",
+  "statusNotice": "本頁導航228公分雄獅 · 官方列全天，建議白天 · 各尊管理與通行另查。",
   "paragraphs": [
     "官澳的風獅爺不是單一石像。高大的雌雄石獅與重新出土的較小石獅各有造型與官方位置說明；75公分官方落點近乎重疊雄獅，實際擺位精度待核，先辨認名稱與尺寸，不據落點重疊合併石像。",
     "本頁沿用228公分雄獅為主定位，觀察持筆、令旗和胸前鈴鐺；另外三尊分別連往官方資料，避免將一個地標誤認成完整四尊路線。"
@@ -2659,7 +2659,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "開放資訊",
-      "value": "228公分雄獅官方列全天；建議白天走訪，其他石獅與通行範圍各別確認，非即時狀態。"
+      "value": "228公分雄獅官方列全天；建議白天走訪，其他石獅與通行範圍各別確認。"
     },
     {
       "label": "票價及通行",
@@ -2677,7 +2677,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'mashan-broadcasting-station': {
   "title": "馬山播音站",
-  "statusNotice": "馬山區域一般08:30–17:00 · 2026春節公告除夕休館 · 非即時狀態，臨時公告優先。",
+  "statusNotice": "馬山區域一般08:30–17:00 · 2026春節公告除夕休館，臨時公告優先。",
   "paragraphs": [
     "馬山播音站把戰地歷史中的聲音傳播留在展示空間裡。先看人員編制、喊話內容與工作環境的說明，再理解廣播如何成為當時生活的一部分。",
     "與相鄰觀測所一起參觀，可以比較聲音與視線兩種任務。本頁使用播音站自己的具名地標，抵達後仍按各入口與房間的開放標示參觀。"
@@ -2727,7 +2727,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "開放資訊",
-      "value": "官方馬山區域列08:30–17:00；2026春節公告除夕休館。Google列08:00起，依官方最新公告確認，非即時狀態。"
+      "value": "官方馬山區域列08:30–17:00；2026春節公告除夕休館。Google列08:00起，依官方最新公告確認。"
     },
     {
       "label": "門票資訊",
@@ -2749,7 +2749,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'mashan-observation-post': {
   "title": "馬山觀測所",
-  "statusNotice": "一般08:30–17:00 · 除夕休館 · 免費 · 公開資料非即時開放狀態，臨時公告優先。",
+  "statusNotice": "一般08:30–17:00 · 除夕休館 · 免費，臨時公告優先。",
   "paragraphs": [
     "從馬山觀測所入口走進戰備坑道，通道把視線帶向海面。依開放動線閱讀槍堡與觀測設施，比單純遠眺更能理解海岸地形和戰地警戒的關係。",
     "觀測所與路旁播音站相鄰，前者著重視線與觀察，後者介紹聲音廣播歷史。可一起規劃，但仍分別核對各處入口與開放，不把播音活動當作固定表演。"
@@ -2799,7 +2799,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "一般開放時間",
-      "value": "一般每日08:30–17:00；除夕休館，臨時公告優先，非即時開放狀態。"
+      "value": "一般每日08:30–17:00；除夕休館，臨時公告優先。"
     },
     {
       "label": "一般門票",
@@ -2825,7 +2825,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'shishan-howitzer-front': {
   "title": "獅山砲陣地",
-  "statusNotice": "2026-09-01起施工，原預定11-30完工 · 週一、四砲操停演 · 保留四場仍依當日公告，非即時狀態。",
+  "statusNotice": "2026-09-01起施工，原預定11-30完工 · 週一、四砲操停演 · 保留四場仍依當日公告。",
   "paragraphs": [
     "獅山砲陣地把戰地設施藏在山體之內，坑道與展示區呈現陣地的空間尺度。依可通行動線看通道、砲械與解說，再理解操作分工。",
     "參觀陣地與看砲操是兩件事。施工時部分平台與場次調整，先查當日開放，留足等待及回程時間，不把開館時段當作演出保證。"
@@ -2912,7 +2912,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'shanhou-folk-culture-village': {
   "title": "山后民俗文化村",
-  "statusNotice": "縣旅遊資料一般08:30–17:00 · 一般免費 · 私宅與店家另查，現行管理分工待確認，非即時狀態。",
+  "statusNotice": "縣旅遊資料一般08:30–17:00 · 一般免費 · 私宅與店家另查，現行管理分工待確認。",
   "paragraphs": [
     "山后中堡的紅磚古厝沿巷道整齊排列，屋脊、門楣和院落形成有秩序的聚落風景。先看建築群的方向與間距，再慢慢觀察磚石和彩繪。",
     "這裡包含住宅、學堂與宗祠，也有今日的展示和經營空間。公共巷道可作觀察起點，但每棟開放與使用條件不同，不把門開著視為入內許可。"
@@ -2987,7 +2987,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'kinmen-military-headquarters': {
   "title": "清金門鎮總兵署",
-  "statusNotice": "官方一般09:00–22:00 · 一般免費 · 19:30夜遊集合另查，非即時開放狀態。",
+  "statusNotice": "官方一般09:00–22:00 · 一般免費 · 19:30夜遊集合另查。",
   "paragraphs": [
     "走進後浦老城的總兵署，從頭門、院落到內署的次序，閱讀清代衙署的內外空間。展間與情境陳列可與建築一起看，不必只把入口當成拍照背景。",
     "白天可與後浦街區步行串訪，夜間導覽則是另一項服務。先確認展區與活動安排，再依體力及同行孩子對展示內容的接受程度調整動線。"
@@ -3064,7 +3064,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'juguang-tower': {
   "title": "莒光樓",
-  "statusNotice": "官方一般08:00–22:00 · 一般免費 · 影片、解說及可達展區另查，非即時開放狀態。",
+  "statusNotice": "官方一般08:00–22:00 · 一般免費 · 影片、解說及可達展區另查。",
   "paragraphs": [
     "莒光樓以紅柱、重簷與城樓輪廓成為金門地標。從前方廣場觀察整體建築，再依開放動線閱讀館內展示，把地方產業、聚落與戰地記憶連在一起。",
     "登樓觀景需依體力與能見度安排，並非每位旅客都必須到頂樓。可把外觀、可達展區與鄰近湖畔或公園擇一合排，留出休息時間。"
@@ -3285,7 +3285,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'overseas-chinese-museum': {
   "title": "僑鄉文化展示館（水頭57地號洋樓）",
-  "statusNotice": "2026年8月10日重新開館公告 · 一般08:30–17:00 · 除夕休館 · 非即時狀態，最新公告優先。",
+  "statusNotice": "2026年8月10日重新開館公告 · 一般08:30–17:00 · 除夕休館，最新公告優先。",
   "paragraphs": [
     "在得月樓旁的老洋樓，從生活與房舍認識金門僑鄉。注意門牌是前水頭39號，57是地號；先辨識目的地，再把建築與展示一起看。",
     "管理處已公告2026年8月10日重新開館，以中西合璧的文化為題串連洋樓、僑匯與生活。可與金水學校和得月樓合排，各館當日服務另查。"
@@ -3356,7 +3356,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'jinshui-school': {
     title: '金水國小展示館',
-    statusNotice: '2026年5月展示更新重新開幕 · 一般08:30–17:00 · 除夕休館 · 非即時開放狀態，最新公告優先。',
+    statusNotice: '2026年5月展示更新重新開幕 · 一般08:30–17:00 · 除夕休館，最新公告優先。',
     paragraphs: ['在水頭聚落，金水國小把僑民返鄉興學的故事留在校舍與院落中。從正面的中西裝飾到內部學習空間，可以比較海外經驗如何轉化為家鄉的教育建設。', '展示館在2026年5月更新重新開幕，以文物、影像及互動展示連結僑鄉與移民文化。將建築觀察和現場展示一起閱讀，再接得月樓與聚落散步。'],
     advice: ['建議預留30–45分鐘；合排水頭聚落時另留散步和等待時間。', '一般開放時間不是當日營運保證，出發前查最新公告。', '歷史校舍的門檻與轉折需留意，輪椅與推車先詢問當日可通行路線。', '展示更新後的服務與借用條件先向現場確認，勿任意移動展品。'],
     features: ['1932年僑民集資興學的歷史校舍。', '院落格局與中西合璧的正面裝飾。', '海外移民與家鄉教育的展示主題。', '可串接得月樓與水頭聚落。'],
@@ -3379,7 +3379,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
   },
   'deyue-tower': {
     title: '得月樓',
-    statusNotice: '一般08:30–17:00 · 除夕休館 · 公開資料非即時開放狀態，臨時公告優先。',
+    statusNotice: '一般08:30–17:00 · 除夕休館，臨時公告優先。',
     paragraphs: [
       '在水頭聚落的古厝與洋樓之間，得月樓以高聳塔樓呈現僑鄉建築的另一面。先比較塔樓與住宅的位置，再從可見的防禦細節理解當時的安全需求。',
       '室內展示把黃輝煌的海外經商與印尼華人文化帶回建築現場。把外觀觀察與開放展示區合併，比單純追求登高更能理解這組洋樓。'
@@ -3410,7 +3410,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
   },
   'shuitou-village': {
     title: '水頭聚落',
-    statusNotice: '戶外聚落通常可自由散步 · 各展館有不同開館時段 · 公開資料核對非即時狀態。',
+    statusNotice: '戶外聚落通常可自由散步 · 各展館有不同開館時段。',
     paragraphs: [
       '走入金城西南方的水頭聚落，傳統閩南古厝、燕尾屋脊與帶有南洋風格的洋樓沿巷弄交錯。聚落仍是居民生活的地方，可從開放的巷道慢慢觀察建築，不必把每處民宅當成可進入的展館。',
       '從金水國小與得月樓周邊，可以把僑民往返海外、返鄉興學與興建宅第的故事串成一段步行路線。建築群、展館和私人院落的開放條件不同，出發前應逐一確認。'
@@ -3580,7 +3580,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'houhu-seaside-park': {
   "title": "后湖海濱公園",
-  "statusNotice": "岸上參訪依現場開放 · 水域、門票及現行管理待核 · 非即時狀態。",
+  "statusNotice": "岸上參訪依現場開放 · 水域、門票及現行管理待核。",
   "paragraphs": [
     "后湖海濱公園位於金寧鄉、面向料羅灣，可在安全開放的岸上散步，看沙地與海面交接的景觀。以30–60分鐘作編輯停留建議，依天候與同行者調整。",
     "金門有多處名稱近似的海濱公園，安排行程時應先分清后湖、金城與烈嶼各點；不要把不同海岸的交通入口或水域規定套用到這裡。"
@@ -3704,7 +3704,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'houpu-16-art-zone': {
   "title": "後浦16藝文特區",
-  "statusNotice": "官方景點列免費 · 24小時不代表店家營業 · 個別空間與活動另查，非即時狀態。",
+  "statusNotice": "官方景點列免費 · 24小時不代表店家營業 · 個別空間與活動另查。",
   "paragraphs": [
     "後浦16藝文特區以陳氏宗祠旁的店屋活化，讓老街建築與文創使用交織。先觀察連續街屋外觀，再依當日開店情況選擇工藝、文創或飲食空間。",
     "街區散步與入店參觀有不同條件。把時間留給有興趣且開放的空間，比依照舊店家名單逐一尋訪更適合；拍照應尊重住戶與店家。"
@@ -3731,10 +3731,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "正式名稱／別稱",
       "value": "後浦16藝文特區／後浦十六藝文特區"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
     },
     {
       "label": "所在地／官方地址記錄",
@@ -3797,10 +3793,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "后頭風獅爺；本頁合述官方1650新像與1651舊像"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址尚待核實"
-    },
-    {
       "label": "所在地／位置描述",
       "value": "烈嶼鄉后頭東北方村郊（原站位置描述，非已核Google地址或入口）"
     },
@@ -3856,10 +3848,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "湖井頭戰史館 / Hujingtou Battle Museum"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
-    },
-    {
       "label": "所在地／官方館址",
       "value": "金門縣烈嶼鄉西口村湖井頭2-2號（金管處設施資料地址，不當Google具名地址）"
     },
@@ -3891,7 +3879,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'huxia-seawall': {
   "title": "湖下海堤：在岸邊看金門大橋",
-  "statusNotice": "2026年5月有工程開工記錄 · 完工與現行開放待核 · 勿繞圍籬，非即時狀態。",
+  "statusNotice": "2026年5月有工程開工記錄 · 完工與現行開放待核 · 勿繞圍籬。",
   "paragraphs": [
     "湖下海岸可從岸上觀察金門大橋與金烈水道的景觀，原頁以白天層次、夕陽和夜間光影作參訪主題。能否停留仍須先確認當日開放與安全範圍。",
     "工程開工新聞與旅遊介紹各有資料時點，不能互相替代。目前未核實完工、當前施工或圍設狀態；若現場不允許或無法確認安全入口，應調整行程。"
@@ -3918,10 +3906,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "湖下海堤 / Huxia Seawall"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址尚待核實"
     },
     {
       "label": "所在地／位置描述",
@@ -3980,10 +3964,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "莒光共融公園 / Juguang Inclusive Park"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
-    },
-    {
       "label": "所在地／位置記錄",
       "value": "金城鎮賢城路8號、莒光湖旁（原官方位置記錄，非Google地址或已核入口）"
     },
@@ -4038,10 +4018,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "莒光湖 / Juguang Lake"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
     },
     {
       "label": "所在地／位置描述",
@@ -4159,10 +4135,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "金門植物園 / Kinmen Botanical Garden"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
-    },
-    {
       "label": "所在地／官方館址",
       "value": "金湖鎮太武山10號（林務所服務資料館址，非Google地址或當日入口）"
     },
@@ -4216,10 +4188,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "金門縣陶瓷廠 / Kinmen Ceramics Factory"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
     },
     {
       "label": "所在地／官方廠址",
@@ -4277,10 +4245,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "金門城東門 / Kinmen Old City East Gate"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
-    },
-    {
       "label": "所在地／位置描述",
       "value": "金門城東側珠水路上，連接舊金門城與古崗（官方地理描述，非Google地址）"
     },
@@ -4326,10 +4290,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "金門酒廠金寧廠 / Kinmen Kaoliang Liquor, Jinning"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
     },
     {
       "label": "所在地／官方參訪地點",
@@ -4387,10 +4347,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "金門縣畜產試驗所 / Kinmen Livestock Research Institute"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方位置",
       "value": "金湖鎮蓮庵里惠民富康農莊17號（官方地點，非Google地址）"
     },
@@ -4446,10 +4402,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "烈嶼鄉文化館 / Lieyu Township, Kinmen County, 894 Culture Museum"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方館址",
       "value": "烈嶼鄉林湖村西路1-1號（觀光網館址，鄉公所頁寫西路1之1號，非Google地址）"
     },
@@ -4500,10 +4452,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "尚義環保公園與風獅爺 / Shangyi Environmental Park"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方場址",
       "value": "官方環教系統列金湖鎮正義里尚義100號（場域地址非已核Google門牌/入口）"
     },
@@ -4550,10 +4498,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "金門浯島城隍廟 / Wudao City God Temple"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／位置描述",
       "value": "官方資料記金城鎮光前路40號；非目前Google具名地址或入口確認"
     },
@@ -4598,10 +4542,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "浯江書院 / Wujiang Academy"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
     },
     {
       "label": "所在地／位置描述",
@@ -4652,10 +4592,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "金城海濱休閒公園 / Jincheng Seaside Park"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
-    },
-    {
       "label": "所在地／地理描述",
       "value": "金城鎮浯江溪出海口旁、雙面臨海（官方地理描述，非Google門牌或正式界線）"
     },
@@ -4683,7 +4619,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'kinmen-bridge': {
   "title": "金門大橋與岸邊觀景",
-  "statusNotice": "各運具與行人分別查管制 · 風況/CMS與標誌優先 · 不在橋面臨停拍照，非即時狀態。",
+  "statusNotice": "各運具與行人分別查管制 · 風況/CMS與標誌優先 · 不在橋面臨停拍照。",
   "paragraphs": [
     "金門大橋跨金烈水道連結本島與烈嶼，橋塔以高粱穗意象塑造海上線條。想看全景先選安全開放的岸上位置，橋梁行車與觀景不是同一種使用。",
     "通車不代表全天候或所有運具都可行。車輛、行人與自行車各別查當日車道與風況管制，不用風景照片或舊分流規劃作通行許可。"
@@ -4771,10 +4707,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "金門縣立博物館 / Kinmen County Museum"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方館址",
       "value": "金沙鎮西園里文化路450巷52號（館方地址，非Google核對地址）"
     },
@@ -4827,10 +4759,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "沙美老街與沙美摩洛哥 / Shamei Old Street"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方街軸",
       "value": "金沙鎮沙美街區，官方修復介紹以三民路/仁愛路/信義路為軸（非Google門牌或法定地籍範圍）"
     },
@@ -4877,10 +4805,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "金東電影院 / Jindong Cinema"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
     },
     {
       "label": "所在地／官方地址記錄",
@@ -4936,10 +4860,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "金門媽祖公園（料羅） / Liaoluo Mazu Park"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
     },
     {
       "label": "所在地／官方位置",
@@ -5039,10 +4959,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "金城民防坑道 / Jincheng Civil Defense Tunnel"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
-    },
-    {
       "label": "所在地／入口記錄",
       "value": "金城鎮民生路7號、金城車站二樓（官方入口記錄，非Google地址或當日完整路線）"
     },
@@ -5099,10 +5015,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "地雷主題館 / Landmine Theme Museum"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方位置",
       "value": "烈嶼黃厝34號後方、勇士堡與鐵漢堡之間地下通道（官方位置記錄，非Google地址）"
     },
@@ -5151,10 +5063,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "習山湖公園 / Xishan Lake Park"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地址與入口待核"
     },
     {
       "label": "所在地／位置描述",
@@ -5206,10 +5114,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
   },
   "facts": [
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地址與入口待核"
-    },
-    {
       "label": "所在地／位置描述",
       "value": "金沙鎮西園聚落鹽場文化館；文化局2023活動及觀光網/觀光署2025-05-22版列西園1號，文化局2025活動列西園12號，非已核Google地址或入口"
     },
@@ -5250,10 +5154,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     "sourceUrl": "https://nchdb.boch.gov.tw/assets/overview/monument/19850819000093"
   },
   "facts": [
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地址與入口待核"
-    },
     {
       "label": "所在地／位置描述",
       "value": "金城鎮古城里舊金門城南磐山一帶；觀光網列古城村大文台古崗100號(近古城國小)，非已核Google原樣地址或入口"
@@ -5299,10 +5199,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     "sourceUrl": "https://nchdb.boch.gov.tw/city/cabkc.kinmen/assets/overview/historicalBuilding/20030331000020/"
   },
   "facts": [
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地址與游客入口待核"
-    },
     {
       "label": "所在地／位置描述",
       "value": "金城後浦模範街街區；街屋、拱廊及道路分開，非已核Google原樣地址或游客入口"
@@ -5356,10 +5252,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "榕園與慰廬 / Rongyuan and Weilü"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方位置",
       "value": "太湖北岸榕園；觀光網列金湖鎮安民1之6號（官方地址來源，非已核Google門牌）"
     },
@@ -5408,10 +5300,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "明遺老街（明遺古街） / Mingyi Old Street"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方位置",
       "value": "金城鎮舊金門城北門外明遺古街（官方位置描述，非Google門牌或法定地籍範圍）"
     },
@@ -5452,10 +5340,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     "sourceUrl": "https://nchdb.boch.gov.tw/city/cabkc.kinmen/assets/overview/historicalBuilding/20030331000021/"
   },
   "facts": [
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地址與入口待核"
-    },
     {
       "label": "所在地／位置描述",
       "value": "金城鎮珠山薛氏聚落、大潭與四周緩坡（官方地理描述）；非全聚落統一Google地址或已核遊客入口"
@@ -5501,10 +5385,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     "sourceUrl": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9302&s=12770&sms=9191"
   },
   "facts": [
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地址與游客入口待核"
-    },
     {
       "label": "所在地／位置描述",
       "value": "金湖鎮太湖及周邊遊憩空間；湖體、陸上步道及各館舍分開，非已核Google原樣地址或游客入口"
@@ -5557,10 +5437,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "金門和平紀念園區 / Kinmen Peace Memorial Park"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／位置描述",
       "value": "金寧鄉林厝和平紀念園區（官方位置記錄，非Google地址）"
     },
@@ -5605,10 +5481,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     "sourceUrl": "https://www.kmnp.gov.tw/ch/titlelist/latest-news/4445"
   },
   "facts": [
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地址與入口待核"
-    },
     {
       "label": "所在地／位置描述",
       "value": "金寧鄉昔果山與雙乳山之間中山林遊憩區；官方遊客中心列伯玉路二段460號，非全林統一Google地址或已核入口"
@@ -5662,10 +5534,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "麒麟山森林公園 / Qilin Mountain Forest Park"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方位置",
       "value": "烈嶼中北部麒麟山、后頭/庵頂一帶（官方地理說明，非Google門牌或現行入口核實）"
     },
@@ -5714,10 +5582,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "青岐碼頭（青岐港） / Qingqi Harbor"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方位置",
       "value": "烈嶼青岐村南邊、鄰近南山頭玄武岩海岸（官方位置說明，非Google門牌）"
     },
@@ -5763,10 +5627,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "金門國家公園迎賓館 / Kinmen Guesthouse Museum"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
     },
     {
       "label": "所在地／官方位置",
@@ -5821,10 +5681,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "沙溪堡 / Shaxi Fort"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方位置",
       "value": "烈嶼青岐破湍頭海岸上方岬角（鄉公所位置說明，非Google門牌）"
     },
@@ -5871,10 +5727,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "乳山故壘 / Rushan Fort"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
     },
     {
       "label": "所在地／官方位置",
@@ -6191,10 +6043,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "北風爺與風雞 / North Wind Lord and Wind Rooster"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／位置說明",
       "value": "烈嶼西方與后宅間的北風爺及相鄰風雞（原頁地理說明，非Google門牌）"
     },
@@ -6239,10 +6087,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "國立金門大學 / National Quemoy University"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
     },
     {
       "label": "所在地／官方校址",
@@ -6293,10 +6137,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "同安渡頭（同安渡船頭） / Tongan Historic Ferry Pier"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／位置描述",
       "value": "金城海岸同安渡頭；原頁光前路159之1號僅位置線索，非本輪Google地址或入口核定"
     },
@@ -6343,10 +6183,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "鐵漢堡 / Tiehan Fort"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
     },
     {
       "label": "所在地／位置描述",
@@ -6397,10 +6233,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       "value": "雙口海邊（雙口海濱公園） / Shuangkou Beach"
     },
     {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
-    },
-    {
       "label": "所在地／官方位置",
       "value": "烈嶼西岸雙口聚落出海口（鄉公所位置說明；原雙口10之9號旁非已核Google地址）"
     },
@@ -6420,7 +6252,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'jieshou-pavilion': {
   "title": "介壽亭與介壽公園",
-  "statusNotice": "白天依現場允許範圍參訪 · 現行管理、准入與步道待核 · 非即時狀態。 具名點僅身份參考；若當日確認有可公開通行且安全停留的範圍，僅在該處觀察；無此條件不進入、不停留。",
+  "statusNotice": "白天依現場允許範圍參訪 · 現行管理、准入與步道待核。 具名點僅身份參考；若當日確認有可公開通行且安全停留的範圍，僅在該處觀察；無此條件不進入、不停留。",
   "paragraphs": [
     "介壽亭位於烈嶼介壽公園，鄉公所介紹以龍蟠山左側、半山腰描述位置。可在當日安全允許的範圍觀察亭體與林蔭空間，實際入口及步道需先確認。",
     "亭與公園有不同的興建記錄，適合連同地方軍民生活史閱讀。山腰高差與雨後路面會影響同行者安排，不把歷史旅遊介紹當作今日全程可達保證。"
@@ -6447,10 +6279,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "介壽亭與介壽公園 / Jieshou Pavilion and Park"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標顯示地址待核"
     },
     {
       "label": "所在地／位置描述",
@@ -6507,10 +6335,6 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     {
       "label": "名稱／英文",
       "value": "貓公石濱海休憩區 / Maogongshi Coastal Recreation Area"
-    },
-    {
-      "label": "景點地址（Google 地圖）",
-      "value": "具名地標地址待核"
     },
     {
       "label": "所在地／官方描述",
