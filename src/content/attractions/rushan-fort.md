@@ -90,7 +90,7 @@ Google顯示地址與實際訪客入口未核，不提供導航、marker或schem
 
 [Google 地圖景點參考點](https://www.google.com/maps/place/Old+Rushan+Fort/@24.4371198,118.3499012,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414a3a90f020eef:0xb4e89935e1da339!8m2!3d24.4371149!4d118.3524815!16s%2Fg%2F1td0qhxm)的具名點位身份已核，僅作位置辨識；顯示地址，實際訪客入口，當日准入。此為乳山故壘，不以乳山遊客中心代替；不代表地下工事、屋頂或周邊未開放設施可進入。
 
-## 工程與展示
+## 人文生態｜工程與展示
 
 ### 工事整建與展示題材
 [官方景點資料](https://www.medicaltravel.org.tw/Scenery-Content.aspx?fromCnt=0&idstr=C1_371020000A_000540&l=1&name=&p=29&position=0&regcode=W)記國家公園以舊設施整建，士兵人像與聲光展示題材保留；不是當日設備全部可用或每個地下空間可進入的證明。
