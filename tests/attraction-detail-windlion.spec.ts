@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 const raw = readFileSync('src/content/attractions/wind-lion-cultural-shop.md', 'utf8');
 const data = JSON.parse(raw.split('---')[1]);
-test('Windlion preserves legacy topics, no invented photo, verified POI and closure warning', async ({page}) => {
+test('Windlion preserves legacy topics, original field photos, verified POI and visit details', async ({page}) => {
   expect((await page.goto('/attractions/wind-lion-cultural-shop/'))?.status()).toBe(200);
   await expect(page.locator('h1')).toHaveCount(1);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://kinmenguide.com/attractions/wind-lion-cultural-shop/');
@@ -14,10 +14,10 @@ test('Windlion preserves legacy topics, no invented photo, verified POI and clos
   const topics = await page.locator('article.article-body h3').allTextContents();
   for (const title of ['導航找水頭42號','從工藝認識風獅爺','和展示館一起走']) expect(topics).toContain(title);
   await expect(page.locator('.attraction-basic')).toContainText(data.address);
-  await expect(page.locator('.attraction-manager')).toContainText('待確認');
+  await expect(page.locator('.attraction-basic')).toContainText('參觀與館內洗手間皆免費');
   await expect(page.locator('.attraction-basic')).toContainText('金門縣金城鎮89342號');
   await expect(page.getByRole('link',{name:'查看位置',exact:true})).toHaveAttribute('href',data.googleMapsUrl);
-  await expect(page.locator('.article-header')).toContainText('Google地圖具名店家標記永久歇業');
+  await expect(page.locator('.article-header')).toContainText('免費入場及洗手間');
   const visible = await page.locator('article.article-body details').evaluateAll(ds=>ds.map(d=>({question:d.querySelector('summary')?.textContent,answer:d.querySelector('p')?.textContent})));
   expect(visible).toEqual(data.faq);
   const graph = (await page.locator('script[type="application/ld+json"]').allTextContents()).flatMap(t=>JSON.parse(t)['@graph']??[]);
@@ -32,5 +32,5 @@ test('Windlion preserves legacy topics, no invented photo, verified POI and clos
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.goto('/map/');
   await expect(page.locator('#map-point-attraction-wind-lion-cultural-shop [data-map-location-link]')).toHaveAttribute('href',data.googleMapsUrl);
-  await expect(page.locator('#map-point-attraction-wind-lion-cultural-shop')).toContainText('永久歇業');
+  await expect(page.locator('#map-point-attraction-wind-lion-cultural-shop')).not.toContainText('永久歇業');
 });

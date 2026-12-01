@@ -3,7 +3,7 @@
   "title": "風獅爺文物坊（水頭42號）",
   "nameEn": "Wind Lion Cultural Shop",
   "seoTitle": "風獅爺文物坊（水頭42號）｜位置、參觀重點與順遊攻略",
-  "description": "水頭42號風獅爺文物坊把洋樓與風獅爺文創放在同一處。整理常見名稱、門牌辨認、工藝欣賞與入店提醒，並串聯得月樓與水頭展示館。",
+  "description": "從水頭42號的兄弟洋樓走進風獅爺文物坊，看磚牆、老木窗、金門風獅爺地圖與陶塑。2026年3月21日到訪時，入內參觀與館內洗手間皆免費。",
   "tag": "洋樓與在地工藝",
   "duration": "20–40 分鐘",
   "aliases": [
@@ -15,7 +15,7 @@
   ],
   "area": "kincheng",
   "order": 81,
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-01",
   "related": [
     "/attractions/deyue-tower/",
     "/attractions/overseas-chinese-museum/",
@@ -39,7 +39,7 @@
       "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/quarterly/7921/6672.html"
     },
     {
-      "title": "Google地圖・風獅爺文物坊（2026-11-03 UTC核對；標記永久歇業）",
+      "title": "Google 地圖・風獅爺文物坊具名地標",
       "url": "https://www.google.com/maps/place/%E9%A2%A8%E7%8D%85%E7%88%BA%E6%96%87%E7%89%A9%E5%9D%8A/@24.4095025,118.298661,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414bb48250c2a89:0x792ec2fb3fa3f742!8m2!3d24.4095025!4d118.298661!16s%2Fg%2F12m9kmbkc"
     },
     {
@@ -48,39 +48,27 @@
     }
   ],
   "address": "金門縣金城鎮89342號",
-  "visitNotice": "Google地圖具名店家標記永久歇業；",
-  "hours": "Google地圖具名店家標記永久歇業；",
-  "admission": "Google地圖標記永久歇業；不以舊價格或菜單安排。",
-  "parking": "看現場停放合法車位後步行；",
-  "locationDescription": "水頭聚落黃永遷、黃永鑿兄弟洋樓；官方歷史門牌前水頭42號，與Google地址分開記錄。",
+  "visitNotice": "2026 年 3 月 21 日到訪時，文物坊開門，入內參觀與館內洗手間皆免費。",
+  "hours": "",
+  "admission": "2026 年 3 月 21 日到訪時免費參觀。",
+  "parking": "停入聚落周邊劃設車位後，沿公共巷道步行到前水頭42號。",
+  "locationDescription": "水頭聚落前水頭42號，黃永遷、黃永鑿兄弟洋樓。",
   "faq": [
     {
-      "question": "風獅爺文物坊就是風獅爺商店街嗎？",
-      "answer": "不是。本頁介紹水頭42號洋樓賣店，與金湖的風獅爺商業廣場不同；同名詞不能代替目的地核對。"
+      "question": "怎麼找到水頭42號風獅爺文物坊？",
+      "answer": "沿水頭聚落的公共巷道走到前水頭42號，可用本頁的 Google 地圖連結導航。"
     },
     {
-      "question": "每天固定幾點營業？",
-      "answer": "2026年11月3日UTC查核時，Google地圖具名店家標記永久歇業；這是地圖平台資訊。不要預排入店或消費，也不套用展示館時段。"
-    },
-    {
-      "question": "參觀、飲料或體驗需要多少錢？",
-      "answer": "店內參訪、商品、餐飲與體驗由經營者訂定；現行價格。"
-    },
-    {
-      "question": "目前由誰經營與管理？",
-      "answer": "國家公園官方歷史資料記載水頭42號風獅爺文物坊及標租。歷史標租、修復或店名不等同今日營運或建物所有權證明。"
-    },
-    {
-      "question": "可以直接用Google地圖導航嗎？",
-      "answer": "已核對同一風獅爺文物坊具名地標，Google顯示地址原文為金門縣金城鎮89342號；官方歷史門牌前水頭42號另列位置說明。地圖連結用於辨識場所，不代表店家仍營業或可入內。"
+      "question": "參觀需要門票嗎？裡面有洗手間嗎？",
+      "answer": "我們於 2026 年 3 月 21 日到訪時，文物坊開門，入內參觀免費，館內洗手間也免費。進去後可以沿標示找到洗手間。"
     },
     {
       "question": "主要可以看什麼？",
-      "answer": "原頁以洋樓與風獅爺工藝為觀察主題；若店家開放，可依店內規定欣賞商品。現行展品、餐飲及體驗不作保證，易碎品先詢問再拿取。"
+      "answer": "先看磚牆、木窗和屋樑，再到金門風獅爺地圖前找各聚落的位置，最後近看展示架上的陶塑與小型建築模型。"
     },
     {
-      "question": "輪椅、推車或雨天能參觀嗎？",
-      "answer": "請先詢問；雨天在聚落移動注意濕滑，不跨越關閉區或擅入私人空間。"
+      "question": "輪椅、推車或雨天參觀要注意什麼？",
+      "answer": "洋樓出入口有門檻，雨天走磚地時放慢腳步。同行者使用輪椅或推車時，可在入口請現場人員協助。"
     }
   ],
   "googleMapsUrl": "https://www.google.com/maps/place/%E9%A2%A8%E7%8D%85%E7%88%BA%E6%96%87%E7%89%A9%E5%9D%8A/@24.4095025,118.298661,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414bb48250c2a89:0x792ec2fb3fa3f742!8m2!3d24.4095025!4d118.298661!16s%2Fg%2F12m9kmbkc",
@@ -94,51 +82,66 @@
 ## 交通方式
 
 ### 開車
-以[風獅爺文物坊具名地標](https://www.google.com/maps/place/%E9%A2%A8%E7%8D%85%E7%88%BA%E6%96%87%E7%89%A9%E5%9D%8A/@24.4095025,118.298661,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414bb48250c2a89:0x792ec2fb3fa3f742!8m2!3d24.4095025!4d118.298661!16s%2Fg%2F12m9kmbkc)辨識水頭42號所在建築；Google標記永久歇業，不以此導航承諾可入店。看現場停放合法車位後步行。不要把金湖風獅爺商業廣場或鄰近聚落地標當作本店導航，勿駛入住戶窄巷或堵塞入口。
+
+以[風獅爺文物坊具名地標](https://www.google.com/maps/place/%E9%A2%A8%E7%8D%85%E7%88%BA%E6%96%87%E7%89%A9%E5%9D%8A/@24.4095025,118.298661,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414bb48250c2a89:0x792ec2fb3fa3f742!8m2!3d24.4095025!4d118.298661!16s%2Fg%2F12m9kmbkc)前往水頭聚落，停入劃設車位後，沿公共巷道步行到前水頭42號。留出住戶出入的通道。
 
 ### 大眾運輸
-以[金門公車動態資訊](https://ebus.kinmen.gov.tw/)查水頭聚落周邊停靠、去回程與轉乘。水頭聚落與水頭碼頭不同。
 
-### 交通查詢
-- [金門公車動態資訊](https://ebus.kinmen.gov.tw/)
-- [金門觀光旅遊網・水頭聚落](https://kinmen.travel/zh-tw/travel/attraction/520)
+用[金門公車動態資訊](https://ebus.kinmen.gov.tw/)查水頭聚落周邊的停靠站與去回程。找站名時請選水頭聚落附近的站點。
 
 ## 路線地圖
 
-[查看風獅爺文物坊Google地圖具名地標](https://www.google.com/maps/place/%E9%A2%A8%E7%8D%85%E7%88%BA%E6%96%87%E7%89%A9%E5%9D%8A/@24.4095025,118.298661,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414bb48250c2a89:0x792ec2fb3fa3f742!8m2!3d24.4095025!4d118.298661!16s%2Fg%2F12m9kmbkc)。地標已核對為同一處，Google地址原文「金門縣金城鎮89342號」照錄，不自行改寫成前水頭；官方歷史門牌前水頭42號另列位置說明。Google標記永久歇業；導航只作辨識，不代表可進入洋樓或店內。沒有實測步行軌跡。
+[查看風獅爺文物坊Google地圖具名地標](https://www.google.com/maps/place/%E9%A2%A8%E7%8D%85%E7%88%BA%E6%96%87%E7%89%A9%E5%9D%8A/@24.4095025,118.298661,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414bb48250c2a89:0x792ec2fb3fa3f742!8m2!3d24.4095025!4d118.298661!16s%2Fg%2F12m9kmbkc)。抵達水頭聚落後，沿巷道找前水頭42號。
 
 ## 人文生態
 
 ### 洋樓與風獅爺工藝
-國家公園季刊以水頭42號黃永遷、黃永鑿兄弟宅說明僑鄉洋樓的立面與生活空間。店名的風獅爺題材可作地方工藝觀察線索；文化歷史介紹不代表全部樓層或商品今天可參觀。
+
+國家公園季刊介紹，水頭42號是黃永遷、黃永鑿兄弟洋樓。到訪時，先看磚牆和向外打開的木窗，再抬頭找屋樑和垂下來的燈，最後把視線移到室內的風獅爺擺件。
 
 ## 遊客資訊與常見問答
 
-<details><summary>風獅爺文物坊就是風獅爺商店街嗎？</summary><p>不是。本頁介紹水頭42號洋樓賣店，與金湖的風獅爺商業廣場不同；同名詞不能代替目的地核對。</p></details>
+<details><summary>怎麼找到水頭42號風獅爺文物坊？</summary><p>沿水頭聚落的公共巷道走到前水頭42號，可用本頁的 Google 地圖連結導航。</p></details>
 
-<details><summary>每天固定幾點營業？</summary><p>2026年11月3日UTC查核時，Google地圖具名店家標記永久歇業；這是地圖平台資訊。不要預排入店或消費，也不套用展示館時段。</p></details>
+<details><summary>參觀需要門票嗎？裡面有洗手間嗎？</summary><p>我們於 2026 年 3 月 21 日到訪時，文物坊開門，入內參觀免費，館內洗手間也免費。進去後可以沿標示找到洗手間。</p></details>
 
-<details><summary>參觀、飲料或體驗需要多少錢？</summary><p>店內參訪、商品、餐飲與體驗由經營者訂定；現行價格。</p></details>
+<details><summary>主要可以看什麼？</summary><p>先看磚牆、木窗和屋樑，再到金門風獅爺地圖前找各聚落的位置，最後近看展示架上的陶塑與小型建築模型。</p></details>
 
-<details><summary>目前由誰經營與管理？</summary><p>國家公園官方歷史資料記載水頭42號風獅爺文物坊及標租。歷史標租、修復或店名不等同今日營運或建物所有權證明。</p></details>
-
-<details><summary>可以直接用Google地圖導航嗎？</summary><p>已核對同一風獅爺文物坊具名地標，Google顯示地址原文為金門縣金城鎮89342號；官方歷史門牌前水頭42號另列位置說明。地圖連結用於辨識場所，不代表店家仍營業或可入內。</p></details>
-
-<details><summary>主要可以看什麼？</summary><p>原頁以洋樓與風獅爺工藝為觀察主題；若店家開放，可依店內規定欣賞商品。現行展品、餐飲及體驗不作保證，易碎品先詢問再拿取。</p></details>
-
-<details><summary>輪椅、推車或雨天能參觀嗎？</summary><p>請先詢問；雨天在聚落移動注意濕滑，不跨越關閉區或擅入私人空間。</p></details>
+<details><summary>輪椅、推車或雨天參觀要注意什麼？</summary><p>洋樓出入口有門檻，雨天走磚地時放慢腳步。同行者使用輪椅或推車時，可在入口請現場人員協助。</p></details>
 
 ## 行前規劃與深度遊覽
 
 ### 導航找水頭42號
-「風獅爺文化坊」通常是在尋找水頭聚落的風獅爺文物坊，官方歷史賣店資料亦使用「水頭42號」名稱。它是聚落中的洋樓賣店，與金湖的風獅爺商業廣場不同。
+
+2026 年 3 月 21 日，我們走到水頭42號時，文物坊的門開著。那天免費入內看展，館內也有免費洗手間。進門後先找洗手間標示，再沿開放動線看洋樓與展品。
+
+<figure>
+  <a href="/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_165530.jpg"><img src="/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_165530.jpg" alt="水頭42號洋樓打開的木窗、磚牆與窗上彩飾" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>水頭42號洋樓打開的木窗、磚牆與窗上彩飾。點照片開啟原圖。</figcaption>
+</figure>
+
+[館內洗手間標示原圖](/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_165305.jpg) · [屋樑與吊燈原圖](/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_165526.jpg) · [屋簷下方木構原圖](/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_165538.jpg) · [老木窗近照原圖](/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_165546.jpg)
 
 ### 從工藝認識風獅爺
-若店家營業，可透過不同造型的風獅爺藝品認識地方題材如何轉為日常物件。參觀商品前先看店內規範，易碎品勿擅自拿取；餐飲、體驗、品項與價格依店家當日供應，不沿用舊遊記菜單。
+
+進到展示空間，可以先在金門風獅爺地圖前停一下。地圖周圍排著各地風獅爺的小照片，前方則擺了幾尊造型不同的作品。先在地圖上找熟悉的聚落，再低頭比較展品的姿勢、表情與顏色，會比只看單件更有意思。
+
+<figure>
+  <a href="/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_170250.jpg"><img src="/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_170250.jpg" alt="金門風獅爺地圖與展示台上的風獅爺作品" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>金門風獅爺地圖與展示台上的風獅爺作品。點照片開啟原圖。</figcaption>
+</figure>
+
+<figure>
+  <a href="/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_170301.jpg"><img src="/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_170301.jpg" alt="展示架上的小型建築模型與彩色擺件" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>展示架上的小型建築模型與彩色擺件。點照片開啟原圖。</figcaption>
+</figure>
+
+[木面上的獅形裝飾原圖](/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_165251.jpg) · [青色與褐色立像原圖](/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_170227.jpg) · [展示架上的陶塑近照原圖](/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_170229.jpg) · [古厝室內展示架原圖](/photos/wind-lion-cultural-shop/2026-03-21/IMG_20260321_170254.jpg)
 
 ### 和展示館一起走
-位置可與[得月樓](/attractions/deyue-tower/)及[僑鄉文化展示館](/attractions/overseas-chinese-museum/)串聯。官方歷史資料能確認場所名稱，不代表每天固定營業；出發前確認當日開門情況，未營業時在公共巷道欣賞洋樓外觀即可。
+
+在水頭42號看完小件工藝，再走[得月樓](/attractions/deyue-tower/)看槍樓與洋樓的配置，接著去[僑鄉文化展示館](/attractions/overseas-chinese-museum/)讀南洋生活故事。三站各有看點，可以把文物坊留作散步中段的一站。
 
 ## 周邊景點與順路行程
 
-可先安排[得月樓](/attractions/deyue-tower/)、[僑鄉文化展示館](/attractions/overseas-chinese-museum/)及[金水國小](/attractions/jinshui-school/)，再依店家是否開放決定是否入店。周邊場館的開放不代表本賣店開門；也可沿[水頭聚落](/attractions/shuitou-village/)公共巷道散步，延伸[金城地區](/areas/kincheng/)其他安排。
+從[水頭聚落](/attractions/shuitou-village/)的巷道出發，可沿途串起[金水國小](/attractions/jinshui-school/)、[得月樓](/attractions/deyue-tower/)和[黃廷參三落大厝](/attractions/huang-tingcan-house/)。
