@@ -7,7 +7,7 @@ test('Fengshang Fuji preserves original topics with no invented photo and separa
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://kinmenguide.com/attractions/fengshang-fuji-temple/');
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover img')).toHaveCount(1);expect(data.image).toBe('place-fengshang-fuji-temple');
-  await expect(page.locator('.article-cover figcaption')).toContainText('不代表目前開放或准入狀態');
+  await expect(page.locator('.article-cover figcaption')).toContainText('2026年1月');
   await expect(page.locator('.article-cover figcaption')).toContainText('來源未標示再利用許可');
   await expect(page.locator('.article-cover figcaption')).toHaveCount(1);
   const hs=await page.locator('article.article-body h2').allTextContents();

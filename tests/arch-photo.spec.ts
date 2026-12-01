@@ -5,7 +5,7 @@ test('Qionglin arch historical photo preserves orientation and attribution',asyn
  await expect(img).toHaveAttribute('alt','2018年瓊林一門三節坊的石造牌坊與村路');
  const size=await img.evaluate((i:HTMLImageElement)=>({width:i.naturalWidth,height:i.naturalHeight,complete:i.complete}));
  expect(size.complete).toBe(true);expect(size.width).toBeGreaterThan(size.height);
- await expect(page.locator('.article-cover figcaption')).toContainText('歷史照片不代表目前設施或准入狀態');
+ await expect(page.locator('.article-cover figcaption')).toContainText('瓊林一門三節坊實景');
  await page.screenshot({path:`/tmp/arch-photo-${test.info().project.name}-detail.png`,fullPage:true});
  await page.locator('.article-cover a').click();const row=page.locator('#place-qionglin-three-chastity-arch');
  await expect(row).toContainText('顏錫沂2');await expect(row).toContainText('CC BY-SA 4.0');

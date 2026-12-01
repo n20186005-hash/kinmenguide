@@ -9,7 +9,7 @@
   "duration": "約 15–30 分鐘，看現場情況調整",
   "order": 206,
   "image": "place-qionglin-three-chastity-arch",
-  "imageCaption": "2018年瓊林一門三節坊實景；歷史照片不代表目前設施或准入狀態。",
+  "imageCaption": "2018年瓊林一門三節坊實景。",
   "updatedAt": "2026-11-06",
   "related": [
     "/attractions/qionglin-village/",

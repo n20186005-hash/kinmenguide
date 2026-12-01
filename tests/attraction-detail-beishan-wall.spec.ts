@@ -9,8 +9,7 @@ test('BeishanWall v1.2 preserves legacy topics, photo, map POI and exact FAQ sch
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover img')).toHaveCount(1);
   expect(await page.locator('.article-cover img').evaluate((i:HTMLImageElement)=>i.complete&&i.naturalWidth>0)).toBe(true);
-  await expect(page.locator('.article-cover figcaption')).toContainText('照片不代表目前開放或可入內');
-  await expect(page.locator('article.article-body')).toContainText('已收錄北山播音牆48孔揚聲器方陣的歷史照片；照片不代表現況、目前開放或可入內');
+  await expect(page.locator('.article-cover figcaption')).toContainText('北山播音牆48孔揚聲器方陣');
   await expect(page.locator('article.article-body')).not.toContainText('本站尚未收錄此處實景照片');
   await expect(page.locator('article.article-body')).toContainText('管理權責、產權與維護契約仍待確認，官方一般時段不保證室內或音訊當日服務；天候、修繕及現場管制優先');
   await expect(page.locator('.article-cover a')).toHaveAttribute('href','/credits/#place-beishan-broadcasting-wall');

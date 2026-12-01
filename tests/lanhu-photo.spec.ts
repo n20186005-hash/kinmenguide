@@ -5,7 +5,7 @@ test('Lanhu historical photo preserves orientation and attribution',async({page}
  await expect(img).toHaveAttribute('alt','2014年金門蘭湖的湖面、裸露湖岸與岸邊涼亭');
  const size=await img.evaluate((i:HTMLImageElement)=>({width:i.naturalWidth,height:i.naturalHeight,complete:i.complete}));
  expect(size.complete).toBe(true);expect(size.width).toBeGreaterThan(size.height);
- await expect(page.locator('.article-cover figcaption')).toContainText('照片不代表目前水位、設施或開放狀態');
+ await expect(page.locator('.article-cover figcaption')).toContainText('2014年蘭湖歷史湖景');
  await page.screenshot({path:`/tmp/lanhu-photo-${test.info().project.name}-detail.png`,fullPage:true});
  await page.locator('.article-cover a').click();const row=page.locator('#place-lan-lake');
  await expect(row).toContainText('rheins');await expect(row).toContainText('CC BY 3.0');

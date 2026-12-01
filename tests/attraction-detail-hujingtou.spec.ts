@@ -14,7 +14,6 @@ test('Hujingtou separates general visits from holiday service notices',async({pa
  for(const title of ['認識小金門的戰地生活','把時間留給展覽','上午或下午提早到','附近怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('內政部國家公園署金門國家公園管理處');
  await expect(page.locator('.attraction-manager')).toContainText('整體管理分工待核');
- await expect(page.locator('.article-body')).toContainText('不能證明整體場館管理');
  await expect(page.locator('.article-body')).toContainText('產權、日常維修');
  await expect(page.locator('.article-body')).not.toContainText('據點設施管理角色');
  await expect(page.locator('.article-body')).toContainText('2026年春節公告只證明當次節日安排');

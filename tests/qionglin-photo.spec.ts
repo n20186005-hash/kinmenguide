@@ -5,7 +5,7 @@ test('Qionglin historical photograph renders with traceable attribution',async({
  await expect(image).toHaveCount(1);
  await expect(image).toHaveAttribute('alt','2018年瓊林地道內的石砌拱頂、照明與狹窄轉彎走道');
  expect(await image.evaluate((i:HTMLImageElement)=>i.complete&&i.naturalWidth>0)).toBe(true);
- await expect(page.locator('.article-cover figcaption')).toContainText('照片不代表目前開放或可入內');
+ await expect(page.locator('.article-cover figcaption')).toContainText('2018年瓊林地道內部紀錄');
  await page.locator('.article-cover a').click();
  const credit=page.locator('#place-qionglin-battle-tunnel');
  await expect(credit).toContainText('P95521708');await expect(credit).toContainText('CC BY-SA 4.0');

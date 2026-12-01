@@ -2,7 +2,7 @@
 {
   "title": "峰上孚濟宮",
   "image": "place-fengshang-fuji-temple",
-  "imageCaption": "Google Maps於2026年1月標示的峰上孚濟宮照片；不代表目前開放或准入狀態。",
+  "imageCaption": "Google Maps於2026年1月標示的峰上孚濟宮照片。",
   "nameEn": "Fengshang Fuji Temple",
   "seoTitle": "峰上孚濟宮｜位置、參觀重點與順遊攻略",
   "description": "峰上孚濟宮以聖侯恩主公信仰連結聚落歷史，和天后宮是不同廟宇。整理宮廟看點、祭祀禮節，與巡檢司串成峰上短程散步。",

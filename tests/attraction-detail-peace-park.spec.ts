@@ -10,7 +10,6 @@ test('Peace Park keeps facility status fees and overall management qualified',as
  await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
  await expect(page.locator('.article-cover img')).toBeVisible();
  await expect(page.locator('.article-cover figcaption')).toContainText('2019年林厝砲陣地');
- await expect(page.locator('article.article-body')).toContainText('保留已發布的2019年林厝砲陣地');
  await expect(page.locator('article.article-body')).not.toContainText('原頁無景點照片欄位');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');

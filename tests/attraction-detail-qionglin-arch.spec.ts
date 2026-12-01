@@ -8,7 +8,7 @@ test('Qionglin arch separates heritage roles and road safety',async({page})=>{
  await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
  await expect(page.locator('.article-cover img')).toHaveCount(1);
  await expect(page.locator('.article-cover img')).toHaveAttribute('alt','2018年瓊林一門三節坊的石造牌坊與村路');
- await expect(page.locator('.article-cover figcaption')).toContainText('歷史照片不代表目前設施或准入狀態');
+ await expect(page.locator('.article-cover figcaption')).toContainText('瓊林一門三節坊實景');
 
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');

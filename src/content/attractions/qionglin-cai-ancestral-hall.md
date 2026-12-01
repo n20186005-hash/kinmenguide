@@ -2,7 +2,7 @@
 {
   "title": "瓊林蔡氏祠堂",
   "image": "place-qionglin-cai-ancestral-hall",
-  "imageCaption": "2019年瓊林13號蔡氏十一世宗祠外觀；歷史照片不代表目前開放或可入內。",
+  "imageCaption": "2019年瓊林13號蔡氏十一世宗祠外觀。",
   "nameEn": "Qionglin Cai Ancestral Hall",
   "seoTitle": "瓊林蔡氏祠堂｜位置與參觀資訊｜Kinmen Guide",
   "description": "瓊林13號十一世榮生宗祠的宗族與建築走讀，分列整組國定古蹟、宗族登記及Google泛稱點位；",
