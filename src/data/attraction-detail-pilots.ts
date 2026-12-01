@@ -903,7 +903,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "停車",
-      "value": "官方2025-05-15頁列停車場，未核當日空位、收費與車位位置；只停當日標示合法開放車位，不占村道、住戶出入口及港區作業動線。"
+      "value": "觀光資料列有停車場。開車請停入劃設車位，留出村道、住戶入口和港區作業通道。"
     },
     {
       "label": "設施與可達性",
@@ -3139,16 +3139,16 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'huang-tingcan-house': {
   "title": "黃廷參三落大厝（古厝小舖）",
-  "statusNotice": "讀者2026-11-03回報到訪時正常營業、入口免費停車 · 非即時或每日保證，入內與導覽先確認。",
+  "statusNotice": "前水頭 82 號 · 一般營業時間 10:00–20:00",
   "paragraphs": [
     "在水頭聚落的前水頭82號，黃廷參三落大厝以院落、花磚與屏風呈現老屋的空間層次。先核對屋名與門牌，再依店家指示參訪，不穿越鄰居院落。",
     "官方旅遊資料將古厝小舖介紹為結合選物、下午茶及導覽的經營空間。可坐下休息，也應先詢問消費、拍照與開放範圍，不把古厝當成全區自由開放的展示館。"
   ],
   "advice": [
     "30–60分鐘為編輯建議；預約、導覽及消費另洽店家。",
-    "官方一般10:00–20:00非即時狀態，行前先聯絡。",
+    "團體導覽可撥 0932-058682 預約。",
     "花磚、屏風與選物僅依可參觀範圍觀察，拍攝先徵同意。",
-    "讀者2026-11-03回報入口可免費停車、門前井水可汲取；到訪日期未提供，當日規則仍先確認，井水不作飲用保證。"
+    "開車來先問店家停放位置，飲水請自備。"
   ],
   "features": [
     "三落古厝與院落層次。",
@@ -3156,9 +3156,9 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     "古董選物、下午茶與導覽的經營空間。",
     "可放在水頭聚落散步的休息時段。"
   ],
-  "about": "黃廷參三落大厝列於金門縣歷史建築名冊，官方旅遊店家資料以古厝小舖介紹，稱由後代接手經營。文化資產紀錄、店家日常經營及建物所有權是不同層次；此處按公開來源說明經營者，不推定個人產權或由國家公園經營。",
+  "about": "黃廷參三落大厝列於金門縣歷史建築名冊，官方旅遊店家資料以古厝小舖介紹，稱由後代接手經營。先看花磚和石階，再從門邊介紹牌讀黃廷參返鄉建屋的故事。",
   "management": {
-    "name": "古厝小舖經營者（官方稱後代經營；具名現任管理人待確認）",
+    "name": "古厝小舖經營者",
     "sourceUrl": "https://kinmen.travel/zh-tw/shop/details/3834"
   },
   "facts": [
@@ -3184,15 +3184,15 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "目前管理單位",
-      "value": "古厝小舖經營者（官方稱後代經營；現任具名管理人待確認；非產權認定）"
+      "value": "古厝小舖經營者"
     },
     {
       "label": "一般營業時間",
-      "value": "官方店家資料每日10:00–20:00；行前確認，不是即時狀態。"
+      "value": "每日 10:00–20:00"
     },
     {
       "label": "費用",
-      "value": "參觀、導覽、低消及餐飲依店家說明，現行金額未核實。"
+      "value": "導覽與餐飲費用可洽店家。"
     },
     {
       "label": "服務電話",
@@ -3208,7 +3208,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "可達性",
-      "value": "完整無障礙範圍、停車配置與可參觀房間先確認。"
+      "value": "大門前設有石階。使用輪椅或推車的旅客可先聯絡店家。"
     }
   ]
 },

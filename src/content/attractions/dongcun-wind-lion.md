@@ -23,7 +23,7 @@
       "url": "https://kinmen.travel/zh-tw/travel/attraction/589"
     },
     {
-      "title": "數位典藏・東村風獅爺歷史管理記載（現行另待核）",
+      "title": "數位典藏・東村風獅爺歷史管理記載",
       "url": "https://catalog.digitalarchives.tw/item/00/66/7a/a7.html"
     },
     {

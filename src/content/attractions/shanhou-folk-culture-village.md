@@ -28,7 +28,7 @@
       "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18519.html"
     },
     {
-      "title": "金門縣政府・山后修繕及活化權責會議（現行分工待確認）",
+      "title": "金門縣政府・山后修繕及活化權責會議",
       "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=1EB7D8C42973D12F&sms=BF7D6D478B935644"
     },
     {

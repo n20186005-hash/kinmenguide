@@ -20,7 +20,7 @@
       "url": "https://www.taiwanstay.net.tw/TSA/web_page/TSA020200.jsp?hohi_id=28289"
     },
     {
-      "title": "攜程・房源範圍待核資料",
+      "title": "攜程・房源頁面",
       "url": "https://hotels.ctrip.com/hotels/88183680.html"
     }
   ],

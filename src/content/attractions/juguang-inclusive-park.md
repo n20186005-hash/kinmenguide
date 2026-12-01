@@ -25,7 +25,7 @@
       "url": "https://kinmen.travel/zh-tw/travel/attraction/1861"
     },
     {
-      "title": "金門觀光旅遊網・2021啟用及設計設施（歷史公告，非即時可用證明）",
+      "title": "金門觀光旅遊網・2021年啟用與設施設計",
       "url": "https://kinmen.travel/zh-tw/news/details/2854"
     }
   ],
