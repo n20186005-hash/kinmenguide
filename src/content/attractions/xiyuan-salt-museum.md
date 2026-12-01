@@ -52,7 +52,7 @@
   "image": "place-xiyuan-salt-museum",
   "locationDescription": "金沙鎮西園聚落鹽場文化館；文化局2023活動及觀光網/觀光署2025-05-22版列西園1號，文化局2025活動列西園12號，非已核Google地址或入口",
   "googleMapsVerificationPending": true,
-  "visitNotice": "館舍、戶外鹽田與體驗活動各查准入；照片與歷史活動不保證今日製鹽或DIY。",
+  "visitNotice": "先進館看鹽業展，再沿開放步道看戶外鹽田。想參加製鹽體驗，從館方活動頁找報名場次。",
   "faq": [
     {
       "question": "這裡仍在製鹽，能參加DIY嗎？",

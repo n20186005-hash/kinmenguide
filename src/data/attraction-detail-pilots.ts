@@ -5092,7 +5092,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'xiyuan-salt-museum': {
   "title": "西園鹽場地方文化館",
-  "statusNotice": "館舍、戶外鹽田與體驗活動各查准入；照片與歷史活動不保證今日製鹽或DIY。",
+  "statusNotice": "先進館看鹽業展，再沿開放步道看戶外鹽田。想參加製鹽體驗，從館方活動頁找報名場次。",
   "paragraphs": [
     "以鹽田、舊建築與碑文理解地方鹽業，原三個專題及原照保留。",
     "歷史活動與一般參觀分開，當日館舍、鹽田及體驗各查。"

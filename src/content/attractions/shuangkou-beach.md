@@ -54,7 +54,7 @@
   "image": "place-shuangkou-beach",
   "locationDescription": "烈嶼西岸雙口聚落出海口（鄉公所位置說明；原雙口10之9號旁非已核Google地址）",
   "googleMapsVerificationPending": true,
-  "visitNotice": "歷史渡運非現行船班；未核常態救生或游泳許可，不攀軌條砦、不摸黑探據點。僅在當日確認可公開通行且安全的範圍活動；無此條件不進入、不停留。",
+  "visitNotice": "把舊渡口當作海岸歷史的一站。白天沿開放的岸上路段走，遠看軌條砦和海防據點，避開水域與管制區。",
   "faq": [
     {
       "question": "雙口海邊的官方場域是什麼？",

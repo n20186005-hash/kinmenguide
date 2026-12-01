@@ -36,7 +36,7 @@
   "hours": "觀光網列一般09:00–22:00；當日導覽、准入及特殊休館另核，活動梯次不當常態。",
   "admission": "觀光網列一般免費，個別活動另查；其他資料免費字段空白不作收費結論。",
   "parking": "專用車位、收費及空位未核；使用合法開放車位，不占公車停靠、住戶及工作出入口。",
-  "visitNotice": "先到金城車站二樓確認當日導覽與報名；09–22開館字段及歷史活動不保證隨到隨入，現行路線、出口與退出方式先問清。",
+  "visitNotice": "先到金城車站二樓詢問導覽場次與報名方式。出發前向服務人員問清集合點、出口和中途離隊的走法。",
   "image": "place-kincheng-civil-defense-tunnel",
   "locationDescription": "金城鎮民生路7號、金城車站二樓（官方入口記錄，非Google地址或當日完整路線）",
   "googleMapsVerificationPending": true,

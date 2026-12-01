@@ -4,8 +4,8 @@ const data=JSON.parse(readFileSync('src/content/attractions/donglin-seaside-park
 test('Donglin seaside separates dated facilities and public park from unverified swimming and management',async({page})=>{
   expect((await page.goto('/attractions/donglin-seaside-park/'))?.status()).toBe(200);
   await expect(page.locator('h1')).toHaveCount(1);
-  expect(data.description).toContain('設施今日可用不保證');
-  expect(data.description).toContain('活動須當日明確允許');
+  expect(data.description).toContain('沿開放的岸上步道散步');
+  expect(data.description).toContain('水域活動請讀海岸告示');
   await expect(page.locator('.article-body')).toContainText('官方觀光頁2024-06-17資料列免費');
   await expect(page.locator('.article-body')).toContainText('IsAccessibleForFree為null、FeeInfo為空字串');
   await expect(page.locator('.article-body')).toContainText('空值不證明免費或收費');
