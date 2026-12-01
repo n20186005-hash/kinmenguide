@@ -10,7 +10,7 @@
   "duration": "45–60 分鐘",
   "order": 2,
   "featured": true,
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-01",
   "related": [
     "/itineraries/kinmen-family-slow-travel/",
     "/attractions/juguang-lake/",
@@ -161,6 +161,53 @@
 
 ### 先看建築，再分層看展示
 從廣場側邊觀察整體比例，再按開放動線進館。官方介紹一樓以民俗、聚落和地方產業為主，二樓有人文風景照片，三樓有胡璉將軍相關展示和觀景空間；展陳看當日現場。遠眺金城與海面需看能見度，不保證每天都能看清對岸。
+
+### 三樓實地考察｜從匾額看到展櫃
+
+走到三樓門口，抬頭先看紅柱之間的「莒光樓」匾額。穿過門框，視線就會落在彩繪天花板下的展櫃和人物胸像。看完展間，回到樓梯轉角，再停一下看牆上的金門彩繪地圖。下列照片由本站團隊於 2026 年 3 月 21 日現場拍攝，點圖可開啟原始 JPEG 放大閱讀。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193233.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193233.jpg" alt="莒光樓三樓展間，彩繪天花板下是人物胸像與展櫃" width="3264" height="1840" loading="lazy" decoding="async"></a>
+  <figcaption>莒光樓三樓展間，彩繪天花板下是人物胸像與展櫃。點照片開啟原圖。</figcaption>
+</figure>
+
+[三樓門口的莒光樓匾額原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193224.jpg) · [樓梯轉角的金門彩繪地圖原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193623.jpg)
+
+### 匾額上的三個字，出自賴生明
+
+三樓的「戰鬥英雄」展板把門口的匾額和一位年輕士兵連了起來。展板記載，江西出身的賴生明十八歲時在大擔島戰役立功，胡璉為表揚他的功績，邀他為莒光樓題字。先看門口字跡，再回頭讀展板上的人物介紹與生活照，匾額就有了故事。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193208.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193208.jpg" alt="戰鬥英雄展板上的賴生明肖像、題字故事與生活照" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>戰鬥英雄展板上的賴生明肖像、題字故事與生活照。點照片開啟原圖。</figcaption>
+</figure>
+
+[戰鬥英雄展區走道原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193150.jpg) · [走道上的賴生明展板全景原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193204.jpg)
+
+### 胡璉回顧展｜從戰地年表讀到論文手稿
+
+回顧展以胡璉生平為主線。展板從他在黃埔軍校就學談起，接到石牌戰事、古寧頭戰役與八二三砲戰，再寫到晚年進入臺灣大學歷史研究所。先讀年表，再到展櫃看稿紙上的增補、圈註和刪改，同一趟參觀就能看到他在軍旅之外的一面。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193611.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193611.jpg" alt="胡璉將軍回顧展的生平年表" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>胡璉將軍回顧展的生平年表。點照片開啟原圖。</figcaption>
+</figure>
+
+[回顧展內的胡璉軍裝肖像原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193557.jpg)
+
+展籤把這組手稿標為「論文手稿（複製品）」，並列出金門縣文化園區管理所典藏。展籤記載，胡璉晚年研讀宋史與現代史，曾擬定以宋太祖為題的博士論文大綱。想辨認不同墨色留下的筆跡，可以逐張打開原圖對照。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193527.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193527.jpg" alt="論文手稿複製品的展籤與典藏說明" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>論文手稿複製品的展籤與典藏說明。點照片開啟原圖。</figcaption>
+</figure>
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193533.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193533.jpg" alt="展櫃裡有藍墨字跡與紅色校改記號的論文手稿複製品" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>展櫃裡有藍墨字跡與紅色校改記號的論文手稿複製品。點照片開啟原圖。</figcaption>
+</figure>
+
+[手稿細節一原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193536.jpg) · [手稿細節二原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193540.jpg) · [手稿細節三原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193544.jpg) · [手稿細節四原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193548.jpg)
 
 ### 莒光樓、莒光湖、公園怎麼選
 看建築、展覽選樓；想散步到[莒光湖](/attractions/juguang-lake/)；孩子想玩遊具，選[莒光共融公園](/attractions/juguang-inclusive-park/)。三處鄰近但各有動線，行程安排半日只搭配兩站，留時間用餐。

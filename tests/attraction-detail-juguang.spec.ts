@@ -8,7 +8,7 @@ test('Juguang v1.2 preserves legacy topics, photo, map POI and exact FAQ schema'
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://kinmenguide.com/attractions/juguang-tower/');
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover img')).toBeVisible();
-  await expect(page.locator('figcaption')).toContainText('姜 明雄 / CC0');
+  await expect(page.locator('.article-cover figcaption')).toContainText('姜 明雄 / CC0');
   const heads = await page.locator('article.article-body h2').allTextContents();
   expect(heads.slice(0,9)).toEqual(['探索莒光樓','關於莒光樓','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
   expect(heads).not.toContain('景點相冊');
