@@ -90,13 +90,38 @@ Google顯示地址與實際訪客入口未核，不提供導航、marker或schem
 
 [Google 地圖景點參考點](https://www.google.com/maps/place/Old+Rushan+Fort/@24.4371198,118.3499012,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414a3a90f020eef:0xb4e89935e1da339!8m2!3d24.4371149!4d118.3524815!16s%2Fg%2F1td0qhxm)的具名點位身份已核，僅作位置辨識；顯示地址，實際訪客入口，當日准入。此為乳山故壘，不以乳山遊客中心代替；不代表地下工事、屋頂或周邊未開放設施可進入。
 
-## 工程與展示
+## 人文生態｜工程與展示
 
 ### 工事整建與展示題材
 [官方景點資料](https://www.medicaltravel.org.tw/Scenery-Content.aspx?fromCnt=0&idstr=C1_371020000A_000540&l=1&name=&p=29&position=0&regcode=W)記國家公園以舊設施整建，士兵人像與聲光展示題材保留；不是當日設備全部可用或每個地下空間可進入的證明。
 
 ### 相鄰場域分別確認
 [金管處乳山遊客中心](https://www.kmnp.gov.tw/ch/touristInfo/recreation-sites/54)是生態展示館；[縣府家庭景點報導](https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=689D8E2613FDA4AD&sms=BF7D6D478B935644)將故壘作館外軍事設施介紹。館內時段及服務不擴為所有林間工事准入，現行完整管理分工另核。
+
+### 順遊乳山遊客中心｜從鯨骨看到果實與種子
+
+看完戶外的退役軍機，可以接著走進乳山遊客中心看自然生態展示。2026 年 3 月 22 日的實拍中，布氏鯨骨架沿著展台橫向展開。先從側面找頭骨和一節節脊椎，再讀展牌。牌上記載，這具標本取自 2001 年 12 月在烈嶼黃厝海岸發現的布氏鯨。
+
+<figure>
+  <a href="/photos/rushan-fort/2026-03-22/IMG_20260322_113318.jpg"><img src="/photos/rushan-fort/2026-03-22/IMG_20260322_113318.jpg" alt="乳山遊客中心展台上的布氏鯨骨架" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>乳山遊客中心展台上的布氏鯨骨架。點照片開啟原圖。</figcaption>
+</figure>
+
+[布氏鯨與骨架來源解說牌原圖](/photos/rushan-fort/2026-03-22/IMG_20260322_113314.jpg)
+
+另一個玻璃展櫃標著「長吻真海豚」。展牌記錄，這隻雌豚於 2002 年在后沙養蚵田擱淺。帶孩子看時，可以先找展櫃裡尖長的吻部，再回頭比較剛才看到的鯨骨。
+
+<figure>
+  <a href="/photos/rushan-fort/2026-03-22/IMG_20260322_113327.jpg"><img src="/photos/rushan-fort/2026-03-22/IMG_20260322_113327.jpg" alt="長吻真海豚標本與中英文解說牌" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>長吻真海豚標本與中英文解說牌。點照片開啟原圖。</figcaption>
+</figure>
+
+換個主題，找樹形展架上寫著「果實與種子」的牌子。展架把不同果實與種子的圖文分放在小格裡，可以各挑一格，比比形狀和大小。
+
+<figure>
+  <a href="/photos/rushan-fort/2026-03-22/IMG_20260322_113404.jpg"><img src="/photos/rushan-fort/2026-03-22/IMG_20260322_113404.jpg" alt="乳山遊客中心的樹形果實與種子展示" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>乳山遊客中心的樹形果實與種子展示。點照片開啟原圖。</figcaption>
+</figure>
 
 ## 遊客資訊與常見問答
 
@@ -125,6 +150,8 @@ Google顯示地址與實際訪客入口未核，不提供導航、marker或schem
   <a href="/photos/rushan-fort/2026-03-22/IMG_20260322_112209.jpg"><img src="/photos/rushan-fort/2026-03-22/IMG_20260322_112209.jpg" alt="戶外展場的 3192 號雙螺旋槳運輸機" width="4624" height="2600" loading="lazy" decoding="async"></a>
   <figcaption>戶外展場的 3192 號雙螺旋槳運輸機。點照片開啟原圖。</figcaption>
 </figure>
+
+機首前的解說牌把這款 C-119 運輸機暱稱為「老母雞」。展牌記載，這型飛機自 1958 年起服役，除運補和空投，也曾參與風災救援與搜救。看完編號和螺旋槳，順手讀一下解說牌，能看到它在救災時的用途。[C-119 運輸機解說牌原圖](/photos/rushan-fort/2026-03-22/IMG_20260322_112221.jpg)。
 
 [3192 號機另一角度原圖](/photos/rushan-fort/2026-03-22/IMG_20260322_112213.jpg) · [軍機側面原圖](/photos/rushan-fort/2026-03-22/IMG_20260322_112404.jpg) · [4188 號軍機原圖](/photos/rushan-fort/2026-03-22/IMG_20260322_112453.jpg) · [紅磚步道旁的軍機展列原圖](/photos/rushan-fort/2026-03-22/IMG_20260322_112458.jpg)
 
