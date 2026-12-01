@@ -9,7 +9,7 @@
   "tag": "僑鄉洋樓",
   "duration": "45–75 分鐘",
   "order": 14,
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-01",
   "related": [
     "/itineraries/kinmen-couples/",
     "/attractions/chenggong-tunnel/",
@@ -151,6 +151,33 @@
 
 ### 帶長輩或遇雨的安排
 公園階梯與樓層移動需要體力，行動不便者出發前向場館確認可通行範圍。下雨時以室內展覽為主，石階濕滑不逗留拍照；大風或停班停課時先確認是否臨時休館。
+
+### 洋樓旁的覺民堂｜從感謝信看金門與漳州的文化交流
+
+看完洋樓，可以順道去旁邊的覺民堂讀宗族文化。這批 2026 年 3 月 22 日的實拍，記下了金門與漳州往來的感謝信和感謝狀。閱讀時先看抬頭與落款，就能分清楚誰寫給誰、文件提到哪一處展覽。
+
+2024 年 12 月 8 日，漳州文化產業發展促進會寫信給金湖鎮公所，感謝公所提供覺民堂場地，讓「金門宗族文化在金湖特展」順利舉行。另一封同日寫給金門縣宗族文化研究協會的信，則提到在金門覺民堂設置「漳州文化旅遊驛站」，並談到配合節令的文創展出。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100654.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100654.jpg" alt="漳州文化產業發展促進會致金湖鎮公所的感謝信" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>漳州文化產業發展促進會致金湖鎮公所的感謝信。點照片開啟原圖。</figcaption>
+</figure>
+
+[致金門縣宗族文化研究協會的感謝信原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100649.jpg)
+
+再看兩份感謝狀，往來的方向剛好不同。金門縣宗族文化研究協會致謝漳州文化產業發展促進會參與金湖特展，並帶來文創作品。金湖鎮公所頒給研究協會的感謝狀，則提到協會協助在漳州市北京路設置「金門文化旅遊驛站」。一處在金門覺民堂，一處在漳州北京路，把兩份文件放在一起讀，便能看清兩地如何互相介紹自己的文化。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100651.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100651.jpg" alt="金門縣宗族文化研究協會致漳州文化產業發展促進會的感謝狀" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>金門縣宗族文化研究協會致漳州文化產業發展促進會的感謝狀。點照片開啟原圖。</figcaption>
+</figure>
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100643.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100643.jpg" alt="金湖鎮公所致金門縣宗族文化研究協會的感謝狀" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>金湖鎮公所致金門縣宗族文化研究協會的感謝狀。點照片開啟原圖。</figcaption>
+</figure>
+
+[金湖鎮公所感謝狀另一角度原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100657.jpg)
 
 ### 洋樓前後的三個停留
 看完建築，可接[成功海防坑道](/attractions/chenggong-tunnel/)、[成功沙灘](/attractions/chenggong-beach/)與[成功風獅爺](/attractions/chenggong-wind-lion/)。先安排有開館時間的洋樓與坑道，海邊則按當日風浪取捨；這一區已足夠半天，不必再連續追每座海岸碉堡。
