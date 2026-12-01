@@ -102,6 +102,11 @@
 ### 開車與停車
 從金城往成功方向走環島南路，依洋樓指標轉入聚落。環島南路三段的十字路口一帶有幾處空地，可留意現場標示，選擇開放停車的位置。停車時避開路口，留足行人與車輛通行的空間，也別擋住住戶出入口。停好後步行前往洋樓。
 
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_102644_1.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_102644_1.jpg" alt="環島南路三段路口旁的迷彩掩體、斑馬線與路側空地" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>環島南路三段路口，右側迷彩掩體可用來辨認位置。攝於 2026 年 3 月 22 日，點照片開啟原圖。</figcaption>
+</figure>
+
 ### 公車與班次查詢
 官方金城搭3路往山外，成功二站下車循指標步行。[官方附近公車站點](https://www.kinmen.travel/zh-tw/nearby/ebus?placeId=649&type=Attractions)另列3路不繞民航站分支及陳景蘭洋樓站的台灣好行榕園太湖線；先查[公車動態](https://ebus.kinmen.gov.tw/)與好行規則、方向、營運日，不保證固定班距或步行分鐘。
 
