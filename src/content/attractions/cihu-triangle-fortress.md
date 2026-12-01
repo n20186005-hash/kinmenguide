@@ -31,7 +31,7 @@
       "url": "https://www.kmnp.gov.tw/ch/titlelist/latest-news/4494"
     },
     {
-      "title": "官方咖啡屋資料（獨立店家，資訊僅供參考）",
+      "title": "咖啡屋商家資料",
       "url": "https://kinmen.travel/zh-tw/shop/details/2879"
     },
     {

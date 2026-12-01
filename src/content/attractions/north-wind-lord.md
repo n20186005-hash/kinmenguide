@@ -46,7 +46,7 @@
   "image": "place-north-wind-lord",
   "locationDescription": "烈嶼西方與后宅間的北風爺及相鄰風雞（原頁地理說明，非Google門牌）",
   "googleMapsVerificationPending": true,
-  "visitNotice": "若當日確認有可公開通行且安全停留的位置，僅在該處遠觀；無此條件不靠近、不停留。地圖僅同對象參考，現行權屬、軍界、祭祀管理與停車未核。",
+  "visitNotice": "從開放的公共路段遠觀，避開軍事區、祭祀空間和私人用地。沿途找不到可停留的位置，就繼續往下一站。",
   "faq": [
     {
       "question": "北風爺、風雞和九宮人文風雞是同一處嗎？",

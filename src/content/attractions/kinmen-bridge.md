@@ -34,7 +34,7 @@
       "url": "https://www.kinmen.gov.tw/News_Content2.aspx?Create=1&n=98E3CA7358C89100&s=5E50ECF6E4AA5EBE&sms=BF7D6D478B935644"
     },
     {
-      "title": "縣府・2025-05-28專案報告（分流無時段問題，非即時管制）",
+      "title": "縣府・2025-05-28專案報告",
       "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=C81822A4F97DD489&sms=BF7D6D478B935644"
     }
   ],
