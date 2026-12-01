@@ -39,7 +39,7 @@
       "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/quarterly/7921/6672.html"
     },
     {
-      "title": "Google地圖・風獅爺文物坊（2026-11-03 UTC核對；標記永久歇業，非官方營業證明）",
+      "title": "Google地圖・風獅爺文物坊（2026-11-03 UTC核對；標記永久歇業）",
       "url": "https://www.google.com/maps/place/%E9%A2%A8%E7%8D%85%E7%88%BA%E6%96%87%E7%89%A9%E5%9D%8A/@24.4095025,118.298661,861m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414bb48250c2a89:0x792ec2fb3fa3f742!8m2!3d24.4095025!4d118.298661!16s%2Fg%2F12m9kmbkc"
     },
     {

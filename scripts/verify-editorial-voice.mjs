@@ -14,7 +14,7 @@ sourceFiles.push('README.md');
 
 // Language rules live in docs/editorial-voice-rules.md §4; keep both lists in sync.
 const banned = [
-  ['親訪', /親訪/],
+  ['親訪與重複身分聲明', /親訪|未實際到訪|未(?:聲稱)?親自入住|未實地到訪|沒有親身入住|本站為第三方指南|非官方/],
   ['非現場', /非現場/],
   ['非實地', /非實地/],
   ['實地訪查', /實地訪查/],

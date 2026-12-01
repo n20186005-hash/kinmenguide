@@ -168,7 +168,7 @@ test('lodging registration, actual operation and map identity remain separate', 
   for (const record of group('hotel')) {
     const card = byId.get(`business-${record.id}`)!;
     expect(card.registration).toBe(record.facts?.registrationStatus?.historical ? 'historical-only' : record.facts?.registrationStatus?.value || 'pending');
-    if (card.registration === 'historical-only') expect(card.text).toContain('目前登記狀態待核實（僅有歷史底冊）');
+    if (card.registration === 'historical-only') expect(card.text).toContain('歷史登記紀錄');
     const operation = record.facts?.actualOperationStatus?.historical ? 'unverified' : record.facts?.actualOperationStatus?.value || 'unverified';
     expect(card.operation).toBe(operation === 'unverified' ? undefined : operation);
     const canPlan = record.facts?.actualOperationStatus?.value === 'operating' && !record.facts.actualOperationStatus.historical && record.facts?.registrationStatus?.value === 'government-listed' && !record.facts.registrationStatus.historical;
@@ -203,7 +203,7 @@ test('attraction links retain current lodging references without presenting unkn
   await page.goto('/attractions/chen-jinglan-house/');
   const references = page.locator('[data-lodging-reference]');
   expect(await references.count()).toBeGreaterThan(0);
-  await expect(references.first()).toContainText('入住服務待確認');
+  await expect(page.getByRole('heading', { name: '同區登記住宿資料' })).toBeVisible();
   await expect(references.locator('[data-trip-add]')).toHaveCount(0);
   for (const key of await references.evaluateAll(items => items.map(item => item.getAttribute('data-lodging-reference')))) {
     const record = group('hotel').find((b: any) => `hotel:${b.id}` === key);
@@ -237,6 +237,7 @@ test('room and sourced amenity filters combine and reset without treating unknow
 });
 
 test('Ctrip score and review facets use dated hotel snapshots together', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-11-05T12:00:00Z'));
   await page.goto('/hotels/');
   const directory = page.locator('[data-business-directory]');
   const score = directory.getByLabel('攜程評分');

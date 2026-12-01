@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import { categories } from '../data/site';
+import { allEntries, entryHref } from '../lib/content';
+
+const breadcrumbs = [{ name: '資料來源' }];
+const entries = (await allEntries()).filter(entry => entry.data.sources.length > 0);
+---
+<Base title="資料來源｜Kinmen Guide" description="按文章查看金門景點、交通與旅行指南所引用的資料。" breadcrumbs={breadcrumbs}>
+  <div class="shell reading-page">
+    <Breadcrumb items={breadcrumbs} />
+    <h1>資料來源</h1>
+    <p class="lead">按主題找文章，再打開原始資料。照片署名另見<a href="/credits/">照片與授權</a>。</p>
+    <div class="prose">
+      {Object.entries(categories).map(([key, category]) => (
+        <section>
+          <h2>{category.name}</h2>
+          {entries.filter(entry => entry.collection === key).map(entry => (
+            <section id={`${entry.collection}-${entry.id}`}>
+              <h3><a href={entryHref(entry)}>{entry.data.title}</a></h3>
+              <ul>{entry.data.sources.map(source => (
+                <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>
+              ))}</ul>
+            </section>
+          ))}
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

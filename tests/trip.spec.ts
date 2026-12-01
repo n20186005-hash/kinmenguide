@@ -82,7 +82,7 @@ test('corrupted data recovers while unknown saved IDs remain pending and duplica
   await expect(known.locator('[data-field="day"]')).toHaveValue('2');
   await expect(known.locator('[data-field="note"]')).toHaveValue('hello');
   await expect(pending).toHaveAttribute('data-pending', 'true');
-  await expect(pending).toContainText('原有收藏資料待確認');
+  await expect(pending).toContainText('已收藏的舊站點');
   await expect(pending.locator('[data-field="note"]')).toHaveValue('keep this prior note');
   await expect(pending.locator('[data-trip-add]')).toHaveCount(0);
   await expect(pending.locator('a')).toHaveAttribute('href', '/search/');

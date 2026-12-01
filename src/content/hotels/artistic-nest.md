@@ -59,5 +59,3 @@
 ## 水頭聚落行程
 
 以[水頭聚落](/attractions/shuitou-village/)和[金城南線](/itineraries/kincheng-south-day/)安排古厝及得月樓，晚餐前先查看[金城美食](/food/kincheng-food/)供餐時間，並確認返回住宿的交通。
-
-本站依公開資料整理，未親自入住。登記和平台頁不代表當日營業、即時空房或房價；取消、入住及服務條件看實際訂單和業者確認。

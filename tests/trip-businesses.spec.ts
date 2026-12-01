@@ -71,7 +71,7 @@ test('legacy saved attractions and accommodation survive while unverified stays 
   await expect(page.locator('[data-day="3"] [data-stop="juguang-tower"] [data-field="time"]')).toHaveValue('10:30');
   await expect(page.locator(`[data-stop="${food.id}"]`)).toContainText('餐飲');
   await expect(page.locator(`[data-stop="${hotel.id}"]`)).toContainText('住宿');
-  await expect(page.locator(`[data-stop="${hotel.id}"]`)).toContainText('待確認');
+  await expect(page.locator(`[data-stop="${hotel.id}"]`)).toContainText('既有收藏');
   await expect(page.locator(`[data-stop="${hotel.id}"] [data-field="note"]`)).toHaveValue('先前收藏的住宿');
   await expect(page.locator(`[data-stop="${hotel.id}"]`)).toContainText('不代表完成訂房');
   const saved = await page.evaluate(key => JSON.parse(localStorage.getItem(key)!), TRIP_KEY);
@@ -108,7 +108,7 @@ test('mixed PNG export labels every kind, uses conditional duration and invalida
   expect(drawn).toContain('kinmenguide.com');
   expect(drawn).toContain(`景點 · ${attraction.area} · 建議停留 ${attraction.duration}`);
   expect(drawn).toContain(`餐飲 · ${food.area}`);
-  expect(drawn).toContain(`住宿 · ${hotel.area}${hotel.canPlan === false ? ' · 待確認' : ''}`);
+  expect(drawn).toContain(`住宿 · ${hotel.area}${hotel.canPlan === false ? ' · 既有收藏' : ''}`);
   expect(drawn.some(text => text.includes('3 個站點'))).toBeTruthy();
   expect(drawn.some(text => /undefined|null/.test(text))).toBeFalsy();
   const downloadPromise = page.waitForEvent('download');
@@ -138,7 +138,7 @@ test('mixed stops support reorder, undo, pending saved IDs and cross-tab preview
   });
   await page.reload();
   await expect(page.locator('.trip-stop')).toHaveCount(4);
-  await expect(page.locator('[data-stop="food:removed-business"]')).toContainText('原有收藏資料待確認');
+  await expect(page.locator('[data-stop="food:removed-business"]')).toContainText('已收藏的舊站點');
   await page.locator(`[data-stop="${hotel.id}"] [data-action="up"]`).click();
   await expect(page.locator('.trip-stop').nth(1)).toHaveAttribute('data-stop', hotel.id);
   await page.locator(`[data-stop="${food.id}"] [data-action="remove"]`).click();

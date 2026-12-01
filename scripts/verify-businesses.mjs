@@ -44,7 +44,7 @@ for (const kind of ['food', 'hotel']) {
         assert.ok(evidence.some(s => s.url === registrationLink.attr('href')), `Registration link must lead to this certificate's official evidence, not a business website: ${b.id}`);
         const state = statusFact?.historical ? 'historical-only' : statusFact?.value || 'pending';
         assert.equal(card.find('[data-business-registration-status]').attr('data-business-registration-status'), state);
-        if (state === 'historical-only') assert.ok(card.text().includes('目前登記狀態待核實（僅有歷史底冊）'), 'Historical evidence must not appear as current legal verification');
+        if (state === 'historical-only') assert.ok(card.text().includes('歷史登記紀錄'), 'Historical evidence must not appear as current legal verification');
       }
       const operation = b.facts?.actualOperationStatus?.historical ? 'unverified' : b.facts?.actualOperationStatus?.value || 'unverified';
       assert.equal(card.find('[data-business-actual-operation]').attr('data-business-actual-operation'), operation === 'unverified' ? undefined : operation);
