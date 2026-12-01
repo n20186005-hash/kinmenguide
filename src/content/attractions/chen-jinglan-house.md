@@ -152,6 +152,31 @@
 ### 帶長輩或遇雨的安排
 公園階梯與樓層移動需要體力，行動不便者出發前向場館確認可通行範圍。下雨時以室內展覽為主，石階濕滑不逗留拍照；大風或停班停課時先確認是否臨時休館。
 
+### 出洋前要準備什麼？從船票和「大字」看起
+
+先看船票展牌上的數字。館內以 1928 年的金門物價作比較，從廈門到新加坡的船票是 8 到 15 元，約等於當時 26.5 到 50 斤地瓜的價錢。把票價換成餐桌上熟悉的東西，更容易想像一趟出洋的花費。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_095558.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_095558.jpg" alt="1928 年廈門至新加坡船票與地瓜、大魚、白肉的物價對照展牌" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>1928 年廈門至新加坡船票與地瓜、大魚、白肉的物價對照展牌。點照片開啟原圖。</figcaption>
+</figure>
+
+再看 1930 年李炳南的「大字」。展牌用這件物品解釋閩南話裡的「大字」，指的是往返海外僑居地所需的各類證件。把這張展牌和船票放在一起看，就能看出出洋前的兩項準備：湊旅費、辦證件。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_095603.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_095603.jpg" alt="李炳南「大字」的中英文展牌，展件由李國俊提供" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>李炳南「大字」的中英文展牌，展件由李國俊提供。點照片開啟原圖。</figcaption>
+</figure>
+
+室內另一件展品是民國三十七年（1948 年）的結婚證書。可以從右側開始讀直排文字，再找紅色印記和四周的花鳥圖案。證書把婚事的記錄和祝賀圖樣排在同一張紙上，值得停下來細看。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_095932.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_095932.jpg" alt="民國三十七年結婚證書上的直排文字、紅印與花鳥圖案" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>民國三十七年結婚證書上的直排文字、紅印與花鳥圖案。點照片開啟原圖。</figcaption>
+</figure>
+
+展品資料與照片來自 2026 年 3 月 22 日的現場實拍。
+
 ### 從導覽牌走到展櫃｜讀成功聚落的日常
 
 2026 年 3 月 22 日，我們先在戶外看導覽牌，再進屋看老物件。導覽圖適合先找洋樓和聚落的位置；走到展櫃前，就把視線放到族譜、旗幟和工具上。住在這裡的人從哪裡來、平日怎麼過，從這些細節比從地圖上更容易讀懂。
@@ -235,6 +260,13 @@
 </figure>
 
 [金湖鎮公所感謝狀另一角度原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100657.jpg)
+
+**從感謝狀接著看攝影展。** 2026 年 3 月 22 日的照片也拍到「承香傳習」福建漳州傳統文化攝影展的序板。先在序板下方找指導、承辦與聯辦單位，再看旁邊的照片，從街屋與橋梁這些日常景物認識展覽介紹的地方。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100825.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_100825.jpg" alt="覺民堂「承香傳習」福建漳州傳統文化攝影展序板" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>覺民堂「承香傳習」福建漳州傳統文化攝影展序板。點照片開啟原圖。</figcaption>
+</figure>
 
 ### 洋樓前後的三個停留
 看完建築，可接[成功海防坑道](/attractions/chenggong-tunnel/)、[成功沙灘](/attractions/chenggong-beach/)與[成功風獅爺](/attractions/chenggong-wind-lion/)。先安排有開館時間的洋樓與坑道，海邊則按當日風浪取捨；這一區已足夠半天，不必再連續追每座海岸碉堡。
