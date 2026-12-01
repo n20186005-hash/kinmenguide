@@ -121,9 +121,3 @@ Google顯示地址與各室內訪客入口未核，不提供導航、marker或�
 ## 周邊景點與順路行程
 
 另核[金門城北門](/attractions/kinmen-city-north-gate/)與[文臺寶塔](/attractions/wentai-pagoda/)當日准入，由[金城指南](/areas/kincheng/)調整，步行/登樓與展示館分別安排。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。列冊地籍範圍、個別住戶/權屬及現管理、故事館時段/費用、停車公車/無障礙及Google入口待核。30–45分鐘與合北門45–60分鐘為編輯建議。
-
-原place-mingyi-old-street主圖、觀光處署名與政府網站資料開放宣告及[照片來源](/credits/#place-mingyi-old-street)保留，照片非私宅/館舍准入證明，一張主圖不設空相冊。

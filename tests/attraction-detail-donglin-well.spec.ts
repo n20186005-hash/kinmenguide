@@ -9,7 +9,7 @@ test('Donglin well preserves history and supervised drawing evidence without cla
   await expect(page.locator('.article-cover img')).toBeVisible();
   await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['方井裡的聚落歷史','看井體，也看保存方式','在聚落裡放低音量','附近怎麼安排'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager a')).toContainText('當期細項待核');
   await expect(page.locator('.attraction-basic dt')).toContainText(['官方管理維護記錄']);

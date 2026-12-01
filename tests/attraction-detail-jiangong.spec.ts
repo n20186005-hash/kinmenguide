@@ -10,7 +10,7 @@ test('Jiangong requires daylight low tide and does not treat forecast as permiss
  await expect(page.locator('figcaption')).toContainText('Miklcct / CC BY-SA 4.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索建功嶼：跟著潮汐走上小島','關於建功嶼：跟著潮汐走上小島','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索建功嶼：跟著潮汐走上小島','關於建功嶼：跟著潮汐走上小島','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['金門摩西分海，就是這條潮汐步道','退潮之後，海中出現一條路','先查可登島時段，再安排前後兩站','拍照與金城順遊'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('全島管理分工待核');
  await expect(page.locator('.article-body')).toContainText('僅限日間退潮時間上島');

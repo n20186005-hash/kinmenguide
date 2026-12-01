@@ -124,9 +124,3 @@ Google Maps「Kinmen Seaside Recreation Park」具名景點參考點已核；顯
 ## 周邊景點與順路行程
 
 可分段安排[雄獅堡](/attractions/xiongshi-fort/)、[同安渡頭](/attractions/tongan-ferry-pier/)，再由[金城指南](/areas/kincheng/)選下一站。遇工程與管制折返，不自行下灘繞路；各點開放及入口需分別確認。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。現行整體管理/維護/產權/正式界線、工程與護欄/照明/說明板/無障礙、停車公車及Google具名入口待核。歷史改善規劃不是當日工程現況，觀光字段不是水域許可。
-
-原照片、金門縣政府觀光處署名、政府網站資料開放宣告與[照片來源](/credits/#place-kincheng-seaside-park)保留，照片不證明今日可用；一張主圖不設空相冊。30–60分鐘為編輯建議，依安全開放調整。

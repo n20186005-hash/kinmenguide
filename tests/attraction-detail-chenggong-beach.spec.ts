@@ -24,7 +24,7 @@ test('ChenggongBeach v1.2 preserves legacy topics, photo, map POI and exact FAQ 
   await expect(page.locator('article.article-body')).toContainText('當期安排及特殊服務費用請向金湖鎮公所確認');
   await expect(page.locator('article.article-body')).toContainText('當期安排及特殊服務費用請向金湖鎮公所確認');
   expect(data.admission).not.toContain('顯示不一致');
-  await page.locator('.sources a').first().click();
+  await page.goto('/sources/#attractions-chenggong-beach');
   await expect(page.getByRole('link',{name:'金湖鎮公所・2026-10-27職掌表（成功海邊景點人員排班角色）',exact:true})).toHaveAttribute('href','https://kinhu.kinmen.gov.tw/cp.aspx?n=5C09A32EDF7ADBDC');
   await page.goto('/attractions/chenggong-beach/');
   await expect(page.locator('article.article-body')).toContainText('不是當天可走岸線');

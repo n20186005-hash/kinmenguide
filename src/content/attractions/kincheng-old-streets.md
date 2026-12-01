@@ -130,9 +130,3 @@ Google Maps「Jincheng Old Street」具名商圈參考點已核；其顯示地�
 ## 周邊景點與順路行程
 
 原三節點可分段參訪[總兵署](/attractions/kinmen-military-headquarters/)、[後浦16](/attractions/houpu-16-art-zone/)及[模範街](/attractions/mofan-street/)，再看[金城指南](/areas/kincheng/)。各店/館舍與住宿接待另確認；原連結不代表今日營業或訂房可用性已查明。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。Google商圈具名參考點已核；其顯示地址、正式地籍界線與個別入口未核。官方節點是旅遊範圍而非正式地籍界線；整體管理/產權分工、個店當日營業、停車/無障礙仍待核。
-
-原照片、金門縣政府觀光處署名、政府網站資料開放宣告與[照片來源](/credits/#place-kincheng-old-streets)保留，不以照片推現行進駐與營業；一張主圖不設空相冊。停留及順序為編輯建議。

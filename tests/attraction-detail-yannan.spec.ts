@@ -14,7 +14,7 @@ test('Yannan separates landscape heritage and daily access',async({page})=>{
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索燕南書院','關於燕南書院','基本資料','交通方式','路線地圖','舊址文化景觀與現有建築','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索燕南書院','關於燕南書院','基本資料','交通方式','路線地圖','舊址文化景觀與現有建築','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['書院與廟宇在同一處相遇','回字布局與大型書卷','山上多留一些步行時間','南線小聚落怎麼接'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('文資主管及活動計畫角色');
  await expect(page.locator('.article-body')).toContainText('2006年6月13日');

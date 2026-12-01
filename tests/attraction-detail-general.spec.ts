@@ -10,7 +10,7 @@ test('General Fort distinguishes dated hours park management records and heritag
   await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處');
   await expect(page.locator('figcaption')).toContainText('政府網站資料開放宣告');
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['面向金烈水道的工事','名稱背後的戰地故事','入內和看海都留意腳下','附近怎麼安排'])expect(ts).toContain(t);
   const roleAnswer=data.faq.find((q:any)=>q.question.startsWith('誰管理')).answer;
   expect(roleAnswer).toContain('目前未直接讀明目前管理人欄位及其更新日期');

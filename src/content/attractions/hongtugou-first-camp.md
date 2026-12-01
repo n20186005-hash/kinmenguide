@@ -149,7 +149,3 @@
 ## 周邊景點與順路行程
 
 原[湖井頭戰史館](/attractions/hujingtou-war-museum/)、[紅土溝三營區](/attractions/hongtugou-third-camp/)、[烈嶼指南](/areas/lieyu/)、[烈嶼一日](/itineraries/lieyu-one-day/)及[兩天慢遊](/itineraries/lieyu-two-days/)保留，各點分開核開放與路況；不將舊環島車轍道介紹當目前實測連走路線。
-
-## 資料來源與行前提醒
-
-2026-11-04核公開來源，未實地查營區設施或通行。Google具名定位已核；2024整修與2025其他工程範圍均非當日營運保證。原金管處提供/觀光網組圖及政府網站資料開放宣告信用保留，不拆圖作新相冊。此頁目前僅本地改造，未部署或正式驗收。

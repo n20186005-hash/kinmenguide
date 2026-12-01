@@ -9,7 +9,7 @@ test('Chengshi v1.2 separates pavilion, preserves legacy and exact POI FAQ', asy
   await expect(page.locator('.article-header').getByRole('link',{name:'查看管理／文化資產資料',exact:true})).toHaveCount(0);
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover')).toHaveCount(0);
-  expect((await page.locator('article.article-body h2').allTextContents()).slice(0,10)).toEqual(['探索東崗誠實亭','關於東崗誠實亭','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);
+  expect((await page.locator('article.article-body h2').allTextContents()).slice(0,9)).toEqual(['探索東崗誠實亭','關於東崗誠實亭','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
   expect(await page.locator('article.article-body h2').allTextContents()).not.toContain('景點相冊');
   const titles=await page.locator('article.article-body h3').allTextContents();
   for(const t of ['南岸路線裡的一座亭','同樣的文字，不同的位置','亭邊休息，別走入採石區','附近怎麼安排']) expect(titles).toContain(t);

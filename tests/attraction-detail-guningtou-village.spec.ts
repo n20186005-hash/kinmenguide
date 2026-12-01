@@ -9,7 +9,7 @@ test('Guningtou village preserves four original topics and rejects substituting 
   await expect(page.locator('.article-cover img')).toHaveCount(0);expect(data.image).toBeUndefined();
   await expect(page.locator('figcaption')).toHaveCount(0);
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['從一座展館走進三個聚落','巷弄、井與海的關係','怎麼安排半天','住在聚落，參觀與入住分開安排'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager a')).toContainText('全聚落單一管理、產權與日常管養分工待確認');
   await expect(page.locator('.article-header').getByRole('link',{name:'查看2025出海口清潔合作紀錄',exact:true})).toHaveAttribute('href','https://www.kmnp.gov.tw/ch/titlelist/latest-news/3805');

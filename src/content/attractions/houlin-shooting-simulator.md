@@ -122,9 +122,3 @@ Google Maps具名地標，暫不提供地圖導航，標記或結構化座標。
 ## 周邊景點與順路行程
 
 可視預約時段分段安排[后頭風獅爺](/attractions/houtou-wind-lions/)與[麒麟山森林公園](/attractions/qilin-mountain-park/)，也可由[烈嶼一日遊](/itineraries/lieyu-one-day/)調整順序。各點需分別查開放與交通，不以同區推定可連續步行或共用停車場。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。現行管理、維護與所有權分工尚待直接證據，不以活動主辦者或介紹發布者當作現任經營單位；一般票價、維護日、夜間場次、設施與Google定位仍待確認。
-
-參考[金門觀光旅遊網](https://kinmen.travel/zh-tw/travel/attraction/1531)及烈嶼鄉公所特定活動公告。原主圖、金門縣政府觀光處署名、政府網站資料開放宣告與[照片來源](/credits/#place-houlin-shooting-simulator)保留；一張主圖不另設空相冊。停留時間與順遊安排屬編輯建議。

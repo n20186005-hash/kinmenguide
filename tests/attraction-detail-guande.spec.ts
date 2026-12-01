@@ -8,7 +8,7 @@ test('Guande preserves all original bridge topics and separates dated land and h
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover img')).toHaveCount(0);expect(data.image).toBeUndefined();await expect(page.locator('figcaption')).toHaveCount(0);
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['認識觀德橋','參觀時留意','怎麼安排'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager a')).toContainText('現行完整分工待確認');
   await expect(page.locator('.article-header').getByRole('link',{name:'查看113年度管維紀錄',exact:true})).toHaveAttribute('href','https://cabkc.kinmen.gov.tw/uploads/files/202508/ebbaa3c0-f653-41bd-a962-4a6c549a260b.pdf');

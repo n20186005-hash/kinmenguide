@@ -119,9 +119,3 @@
 ## 周邊景點與順路行程
 
 可視預約及天候分段安排[后麟模擬靶場](/attractions/houlin-shooting-simulator/)或[麒麟山森林公園](/attractions/qilin-mountain-park/)，再由[烈嶼一日遊](/itineraries/lieyu-one-day/)調整順序。各點的參訪與交通條件分別核對，不以同區推定共用入口或停車。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。現行管理、所有權、准入、收費、停車、公車、無障礙與具名地圖均待核。官方介紹的歷史配置不保證今日可接近神像。
-
-參考金門觀光旅遊網[約160公分新像](https://kinmen.travel/zh-tw/travel/attraction/1650)與[2010尋回舊像](https://kinmen.travel/zh-tw/travel/attraction/1651)。原照片只署名約160公分像實景，不冒充已有兩尊不同實景照片；金門縣政府觀光處署名、政府網站資料開放宣告與[照片來源](/credits/#place-houtou-wind-lions)保留，不設空相冊。停留與順遊是編輯建議。

@@ -14,7 +14,7 @@ test('Peace Park keeps facility status fees and overall management qualified',as
  await expect(page.locator('article.article-body')).not.toContainText('原頁無景點照片欄位');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索金門和平紀念園區：林厝砲陣地與和平鐘','關於金門和平紀念園區：林厝砲陣地與和平鐘','基本資料','交通方式','路線地圖','紀念與戰地地景','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索金門和平紀念園區：林厝砲陣地與和平鐘','關於金門和平紀念園區：林厝砲陣地與和平鐘','基本資料','交通方式','路線地圖','紀念與戰地地景','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['從砲陣地看和平的意義','先確認展區時間'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('整園管理及權屬待核');
  await expect(page.locator('.article-body')).toContainText('不由空值推收費或所有服務免費');

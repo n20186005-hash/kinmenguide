@@ -8,7 +8,7 @@ test('Gugang preserves lake topics, original CC photo and partial construction c
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover img')).toHaveCount(1);expect(data.image).toBe('gugang');await expect(page.locator('figcaption')).toContainText('Fang Lan Hsu');await expect(page.locator('figcaption')).toContainText('CC BY 2.0');
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['樓閣與湖面，一起看才完整','2026年秋季參觀提醒','怎麼與附近景點搭配'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager a')).toContainText('內政部國家公園署金門國家公園管理處');
   await expect(page.locator('.article-header').getByRole('link',{name:'查看2026彩繪整修公告',exact:true})).toHaveAttribute('href','https://www.kmnp.gov.tw/ch/titlelist/latest-news/4574');

@@ -236,6 +236,3 @@
 開放當天可搭配[水頭聚落](/attractions/shuitou-village/)、[得月樓](/attractions/deyue-tower/)與[金水國小](/attractions/jinshui-school/)。從[金城地區指南](/areas/kincheng/)與[三天兩夜行程](/itineraries/kinmen-three-days-two-nights/)調整順序，再比較[金城餐飲](/food/kincheng-food/)及[住宿區域](/hotels/)。
 
 想加[歐厝戰車](/attractions/oucuo-tank/)，須另查潮汐、海況與通行條件，把海灘當成可放棄的彈性一站。下方同區住吃玩資訊是規劃入口，不代表步行可達。
-
-## 查核日期與參觀提醒
-資料核對：2026年11月3日（依公開資料核對）。一般時段、費用與公車資訊可能異動，出發前請查官方最新公告或致電服務站。

@@ -127,7 +127,3 @@ Google地址原文為89150, Kinmen County, Jinhu Township, 瓊林街13 號，點
 ## 周邊景點與順路行程
 
 [瓊林聚落](/attractions/qionglin-village/)與[瓊林戰鬥坑道](/attractions/qionglin-battle-tunnel/)為編輯串連，各自查當日開放，不共用票制或准入推定。
-
-## 查核日期與參觀提醒
-
-2026-11-05整理公開資料及Google具名點。國定古蹟整組範圍、宗族組織登記與本棟日常管理分列；當期殿堂准入、活動及無障礙另核。

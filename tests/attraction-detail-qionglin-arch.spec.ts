@@ -12,7 +12,7 @@ test('Qionglin arch separates heritage roles and road safety',async({page})=>{
 
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索一門三節坊','關於一門三節坊','基本資料','交通方式','路線地圖','清代牌坊與保存紀錄','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索一門三節坊','關於一門三節坊','基本資料','交通方式','路線地圖','清代牌坊與保存紀錄','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['認識一門三節坊','參觀時留意','怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('瓊林蔡氏十七郎公裔孫基金會');
  for(const text of ['1831年','一座牌坊','字段更新日期未明','不為拍完整牌坊退入車流']) await expect(page.locator('.article-body')).toContainText(text);

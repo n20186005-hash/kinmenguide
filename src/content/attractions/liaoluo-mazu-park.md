@@ -121,9 +121,3 @@ Google顯示地址與實際訪客入口未核，不提供導航、marker或結�
 ## 周邊景點與順路行程
 
 另核[峰上巡檢司](/attractions/fengshang-patrol-fort/)及[新湖漁港](/attractions/xinhu-fishing-harbor/)當日範圍，從[金湖指南](/areas/jinhu/)調整，不把漁港作業區當觀光通路。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開來源整理。現行管理細節/土地、准入時段及費用、步道廣場整修/海岸圍設、停車公車/無障礙及Google入口待核。20–40分鐘為編輯建議。
-
-原place-liaoluo-mazu-park主圖、觀光處署名及政府網站資料開放宣告與[照片來源](/credits/#place-liaoluo-mazu-park)保留，照片不證明當日設施均可用，一張主圖不設空相冊。

@@ -12,7 +12,7 @@ test('Wudao distinguishes worship folklore and historical event schedules',async
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索金門浯島城隍廟','關於金門浯島城隍廟','基本資料','交通方式','路線地圖','後浦信仰與民俗','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索金門浯島城隍廟','關於金門浯島城隍廟','基本資料','交通方式','路線地圖','後浦信仰與民俗','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['這裡值得看什麼','怎麼安排參觀','把下一站排在附近'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('浯島城隍廟管委會（祭祀組織角色）');
  await expect(page.locator('.article-body')).toContainText('不能據此稱本廟建築為國定古蹟');

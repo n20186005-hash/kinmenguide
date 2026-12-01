@@ -15,13 +15,13 @@ test('Donglin seaside separates dated facilities and public park from unverified
   await expect(page.locator('.article-cover img')).toBeVisible();
   await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['從聚落走到海岸','和習山湖怎麼選','在岸上欣賞海景','附近怎麼安排'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager')).toContainText('烈嶼鄉公所歷史環境及公廁工程角色已核');
   await expect(page.locator('.attraction-basic')).toContainText('不證當前整園管理、產權、安全、救生或設施狀態');
   expect(data.faq.find((f:any)=>f.question==='目前由誰管理？').answer).toContain('2023-07-12');
   expect(data.faq.find((f:any)=>f.question==='目前由誰管理？').answer).toContain('2023-10-25');
-  await page.locator('.sources a').first().click();
+  await page.goto('/sources/#attractions-donglin-seaside-park');
   await expect(page.getByRole('link',{name:'施政紀要版權頁・公所出版及2026年9月日期',exact:true})).toHaveAttribute('href','https://www.webebook.com.tw/Ebook/kinmen/files/basic-html/page375.html');
   await page.goto('/attractions/donglin-seaside-park/');
   await expect(page.locator('.article-header').getByRole('link',{name:'查看官方公園介紹',exact:true})).toHaveAttribute('href','https://kinmen.travel/zh-tw/travel/attraction/481');

@@ -129,11 +129,3 @@
 ## 周邊景點與順路行程
 
 [雄獅堡](/attractions/xiongshi-fort/)與[金城海濱公園](/attractions/kincheng-seaside-park/)作編輯串連，各核准入與交通；由[金城指南](/areas/kincheng/)調整，不推兩點之間整段海岸均可穿越。
-
-## 查核日期與參觀提醒
-
-2026年11月6日補核官方公開資料與地圖身份。當期整體管理/權屬、賣店實際營業、岸段/登樓准入、停車無障礙及Google入口待核。
-
-原place-tongan-ferry-pier照片、署名與授權保留，見[照片來源](/credits/#place-tongan-ferry-pier)；舊照不證明今日准入，一圖不設空相冊。
-
-[官方公開遊程參考](https://kinmen.travel/zh-tw/discover/tour/734)記錄同安渡頭觀景台用途；不保證今日平台、岸段或賣店可用。

@@ -12,7 +12,7 @@ test('Xishan separates play facilities and water access',async({page})=>{
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索習山湖公園','關於習山湖公園','基本資料','交通方式','路線地圖','共融遊戲與季節水景','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索習山湖公園','關於習山湖公園','基本資料','交通方式','路線地圖','共融遊戲與季節水景','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['把遊戲時間放進小島旅行','水景開放依季節與維護','公園不是全天候托管空間','附近怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('金門縣政府／烈嶼鄉公所（2023維護角色記錄）');
  await expect(page.locator('.article-body')).toContainText('遊戲設施限5–12歲兒童使用');

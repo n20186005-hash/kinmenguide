@@ -138,7 +138,3 @@
 ## 周邊景點與順路行程
 
 保留[翟山坑道](/attractions/zhaishan-tunnel/)、[水頭聚落](/attractions/shuitou-village/)與[金水國小](/attractions/jinshui-school/)原規劃連結，各點施工、開放及交通另核，不把古崗樓庭園開放推及全部湖岸或其他設施。
-
-## 資料來源與行前提醒
-
-2026-11-04核公開來源及具名Google樓點。2026年整修原始公告優先於舊景點時段、Google與舊店家評論；12/15是預計日，不是已復開。Fang Lan Hsu原圖及CC BY 2.0信用保留，照片為2015年拍攝，不新增空相冊。

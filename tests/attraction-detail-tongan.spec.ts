@@ -10,7 +10,7 @@ test('Tongan distinguishes historic pier and current operation',async({page})=>{
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索同安渡頭','關於同安渡頭','基本資料','交通方式','路線地圖','渡口歷史與紀念','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索同安渡頭','關於同安渡頭','基本資料','交通方式','路線地圖','渡口歷史與紀念','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['曾經離鄉與返家的渡口','也讀一段沉重的歷史','留給傍晚的海岸'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('現任整體管理、承攬營運現況與權屬待核');
  await expect(page.locator('.article-body')).toContainText('預計日期不是已開業證明');

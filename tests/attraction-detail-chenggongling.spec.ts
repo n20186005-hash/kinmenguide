@@ -7,7 +7,7 @@ test('Chenggongling v1.2 separates private installation, preserves legacy and ex
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://kinmenguide.com/attractions/chenggongling-wind-lion/');
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover')).toHaveCount(0);
-  expect((await page.locator('article.article-body h2').allTextContents()).slice(0,10)).toEqual(['探索成功嶺風獅爺（私人裝置）','關於成功嶺風獅爺（私人裝置）','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);
+  expect((await page.locator('article.article-body h2').allTextContents()).slice(0,9)).toEqual(['探索成功嶺風獅爺（私人裝置）','關於成功嶺風獅爺（私人裝置）','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
   expect(await page.locator('article.article-body h2').allTextContents()).not.toContain('景點相冊');
   const titles=await page.locator('article.article-body h3').allTextContents();
   for(const t of ['這裡值得看什麼','怎麼安排參觀','把下一站排在附近']) expect(titles).toContain(t);

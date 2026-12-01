@@ -12,7 +12,7 @@ test('Zhushan separates heritage scope and private admission',async({page})=>{
  await expect(page.locator('figcaption')).toContainText('rheins / CC BY 3.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索珠山聚落','關於珠山聚落','基本資料','交通方式','路線地圖','文資範圍與古厝活化','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索珠山聚落','關於珠山聚落','基本資料','交通方式','路線地圖','文資範圍與古厝活化','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['圍著大潭生長的村落','看宗祠、洋樓，再登小丘','留足步行時間','想在聚落過夜'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('文資主管');
  await expect(page.locator('.article-cover img')).toHaveAttribute('alt','珠山聚落的傳統廟宇、石鋪廣場與燕尾屋脊（2014年照片）');

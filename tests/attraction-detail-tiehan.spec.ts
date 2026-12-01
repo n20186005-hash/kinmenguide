@@ -10,7 +10,7 @@ test('Tiehan distinguishes fort ticket and underground museum access',async({pag
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索鐵漢堡','關於鐵漢堡','基本資料','交通方式','路線地圖','堡壘與地下展示','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索鐵漢堡','關於鐵漢堡','基本資料','交通方式','路線地圖','堡壘與地下展示','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['地面城堡與地下工事','與地雷主題館同一段走','注意低處與明暗轉換','附近怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('現任整體維護、營運分工與權屬待核');
  await expect(page.locator('.article-body')).toContainText('團體須20人以上');

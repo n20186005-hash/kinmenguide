@@ -10,7 +10,7 @@ test('Fuyu photo wall keeps unverified Google POI out of navigation and schema w
   await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處');
   await expect(page.locator('figcaption')).toContainText('政府網站資料開放宣告');
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['一句問話，藏在下堡巷弄','導航到哪裡','對聚落保留一點安靜'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager a')).toContainText('完整管理及維護權責待確認');
   await expect(page.locator('.article-header').getByRole('link',{name:'查看2026溝渠改善建議紀錄',exact:true})).toHaveAttribute('href','https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=D9D9269FC7021C10&sms=BF7D6D478B935644');

@@ -124,9 +124,3 @@
 ## 周邊景點與順路行程
 
 [國姓井](/attractions/guoxing-well/)與[九宮人文風雞](/attractions/lieyu-wind-rooster/)分開核對當日可達；由[烈嶼指南](/areas/lieyu/)安排，不以相似信仰名稱合併導航。
-
-## 查核日期與參觀提醒
-
-2026年11月6日補核公開來源與地圖身份。管理/權屬、當期准入與活動、停車公交、無障礙及Google顯示地址/實地入口待核。原一般全天免費不推所有私宅/祭祀空間，停留時間為編輯建議。
-
-原place-north-wind-lord照片、作者與授權及[照片來源](/credits/#place-north-wind-lord)保持；一張主圖不設空相冊，照片非當日准入證明。

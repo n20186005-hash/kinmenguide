@@ -18,7 +18,7 @@ test('August23 v1.2 preserves legacy topics, photo, map POI and exact FAQ schema
   await expect(page.locator('.attraction-manager a')).toContainText('內政部國家公園署金門國家公園管理處');
   await expect(page.locator('.attraction-manager a')).toHaveAttribute('href','https://www.kmnp.gov.tw/ch/titlelist/latest-news/1228');
   await expect(page.locator('.attraction-basic')).toContainText('實際恢復待確認');
-  await page.locator('.sources a').first().click();
+  await page.goto('/sources/#attractions-august-23-battle-museum');
   await expect(page.locator('a[href="https://www.kmnp.gov.tw/ch/titlelist/latest-news/4553"]')).toBeVisible();
   await page.goto('/attractions/august-23-battle-museum/');
   await expect(page.locator('article.article-body')).toContainText('2025年7月11日重新開幕');

@@ -142,11 +142,3 @@
 ## 周邊景點與順路行程
 
 [L26據點](/attractions/l26-outpost/)與[湖井頭戰史館](/attractions/hujingtou-war-museum/)分查當日准入，由[烈嶼指南](/areas/lieyu/)調整；不以相鄰海岸推可連續穿行。
-
-## 查核日期與參觀提醒
-
-2026年11月6日補核官方公開資料與地圖身份。現行管理權屬、各入口准入、設施及水域許可/救生、活動費用、停車公車無障礙及Google入口待核。30–45分鐘為編輯建議，強風浪或天暗不勉強探索。
-
-原place-shuangkou-beach照片作者/授權與[照片來源](/credits/#place-shuangkou-beach)保留；單圖不設空相冊，照片非今天設施與准入證明。
-
-[官方公開遊程參考](https://www.kinmen.travel/zh-tw/discover/tour/820)記錄雙口與勇士堡/鐵漢堡列入鄉公所遊程，支持公開訪客設施背景；不代表今日所有坑道、岸段或水域均可進入。

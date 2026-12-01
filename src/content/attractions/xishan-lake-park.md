@@ -137,9 +137,3 @@ marker，schema座標或推測海岸連通路線；公園、沙灘與水域准�
 ## 周邊景點與順路行程
 
 [東林東井](/attractions/donglin-east-well/)與[東林海濱公園](/attractions/donglin-seaside-park/)各查准入，由[烈嶼指南](/areas/lieyu/)調整，不把公園遊戲推海灘下水許可。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。當期維護權屬分工、設備與供水、海岸准入/救生、停車交通無障礙及Google入口待核。
-
-原place-xishan-lake-park航拍與署名授權保持，見[照片來源](/credits/#place-xishan-lake-park)，可見沙灘不證可入水，一圖不設空相冊。

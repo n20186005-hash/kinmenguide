@@ -141,9 +141,3 @@ Google Maps「Kinmen Bridge」具名大橋參考點已核；顯示地址、安�
 ## 周邊景點與順路行程
 
 可另核[湖下海堤](/attractions/huxia-seawall/)、[慈湖三角堡](/attractions/cihu-triangle-fortress/)的工程/開放，再安排[烈嶼一日遊](/itineraries/lieyu-one-day/)；[冬季風況指南](/guides/kinmen-winter-wind-itinerary/)供調整。各站准入不同，不把可過橋當全行程開放保證。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。現行完整維管/委託/產權、即日通行與收費、岸上停車/無障礙及Google具名入口待核。依最新公告、CMS與標誌，機動管制優先於本頁有日期資料。
-
-原主圖、總統府署名、CC BY2.0及[照片來源](/credits/#bridge)保留，照片非今日通行狀態；一張主圖不設空相冊。岸上20–40分鐘為編輯建議，不是徒步跨橋時長。

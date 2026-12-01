@@ -28,6 +28,7 @@ for(const file of files){
  const check=(value,msg)=>{if(!value)errors.push(`${route}: ${msg}`);};
  check($('h1').length===1,'Expected one h1');
  const readerCopy=$('body').clone().find('script,style,template').remove().end().text();
+ check(!$('main h2, main h3').toArray().some(el => /^(查核日期與參觀提醒|資料查核與參觀提醒|資料來源與行前提醒)$/.test($(el).text().trim())), 'Editorial audit heading in public content');
  check(!/非官方|未親訪|未實際到訪|未實地到訪|未(?:聲稱)?親自入住|沒有親身入住/.test(readerCopy),'Fixed affiliation or non-visit wording');
  const identityStatements=$('main h2').filter((_,el)=>$(el).text().trim()==='獨立網站聲明');
  check(identityStatements.length===(route==='/about/'?1:0),'Independent site statement belongs on About only');

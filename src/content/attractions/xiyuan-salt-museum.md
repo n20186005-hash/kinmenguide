@@ -136,9 +136,3 @@ Google顯示地址與實際訪客入口未核，不提供舊座標導航、marke
 ## 周邊景點與順路行程
 
 [金門縣立博物館](/attractions/kinmen-county-museum/)及[田墩風獅爺](/attractions/tiandun-wind-lion/)各核開放，由[金沙指南](/areas/jinsha/)調整；40–60分鐘為行程安排，另留交通休息。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。當日開館、票務、體驗、產權維護分工與Google顯示地址與實際訪客入口待核。
-
-原鹽田夕照照片與署名授權保留，見[照片來源](/credits/#place-xiyuan-salt-museum)，不證目前製鹽，一圖不設空相冊。

@@ -12,7 +12,7 @@ test('Shangyi separates current schedules certification and facility access',asy
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索尚義環保公園與風獅爺','關於尚義環保公園與風獅爺','基本資料','交通方式','路線地圖','復育與環境教育','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索尚義環保公園與風獅爺','關於尚義環保公園與風獅爺','基本資料','交通方式','路線地圖','復育與環境教育','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['這裡值得看什麼','怎麼安排參觀','把下一站排在附近'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('金門縣環境保護局為環教認證申請單位');
  await expect(page.locator('.article-body')).toContainText('不沿用原頁08:00–17:30及週末休館');

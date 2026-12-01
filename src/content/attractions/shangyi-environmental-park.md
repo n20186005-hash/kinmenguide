@@ -125,9 +125,3 @@ Google具名POI、地址與入口未核，不提供導航、marker或schema座�
 ## 周邊景點與順路行程
 
 [成功沙灘](/attractions/chenggong-beach/)與[金門縣陶瓷廠](/attractions/kinmen-ceramics/)各核當日活動/准入，由[金湖指南](/areas/jinhu/)調整，不把環教參觀視為可參加生產或海岸活動。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理，當日營運與設備仍待確認。45–60分鐘為編輯建議；時段來源差異、當期課程/費用、各設施/湖岸准入、維護權屬分工、停車車輛條件、公車無障礙及Google入口待核。
-
-原place-shangyi-environmental-park照片作者/授權與[照片來源](/credits/#place-shangyi-environmental-park)保留；一圖不設空相冊，照片非今天設施開放證明。

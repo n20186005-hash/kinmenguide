@@ -12,7 +12,7 @@ test('Qionglin Cai separates thirteen-number hall and grouped heritage',async({p
 
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索瓊林蔡氏祠堂','關於瓊林蔡氏祠堂','基本資料','交通方式','路線地圖','宗族建築與文資範圍','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索瓊林蔡氏祠堂','關於瓊林蔡氏祠堂','基本資料','交通方式','路線地圖','宗族建築與文資範圍','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['認識瓊林蔡氏祠堂','參觀時留意','怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('本棟日常經營與准入待核');
  for(const text of ['1840年','十一世榮生宗祠','不能推為現任人員','文化局2025-07-21','不推整棟當前經營或准入','欄位日期未明']) await expect(page.locator('.article-body')).toContainText(text);

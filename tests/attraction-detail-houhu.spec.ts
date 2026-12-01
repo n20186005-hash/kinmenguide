@@ -9,7 +9,7 @@ test('Houhu preserves coast topics and marks unverified POI and water services',
  await expect(page.locator('.article-cover img')).toBeVisible();
  await expect(page.locator('figcaption')).toContainText('rheins / CC BY 3.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
- expect(hs.slice(0,10)).toEqual(['探索后湖海濱公園','關於后湖海濱公園','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索后湖海濱公園','關於后湖海濱公園','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['在料羅灣西岸看海','怎麼到、停留多久','海岸與戲水提醒'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('公開資料未提供');
  await expect(page.locator('.attraction-manager a')).toHaveCount(0);

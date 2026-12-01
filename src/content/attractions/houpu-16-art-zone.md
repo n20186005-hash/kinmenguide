@@ -115,9 +115,3 @@
 ## 周邊景點與順路行程
 
 可與[總兵署](/attractions/kinmen-military-headquarters/)、[模範街](/attractions/mofan-street/)分段串訪，再由[金城地區指南](/areas/kincheng/)選擇餐飲與其他景點。這是順遊安排，不保證各館同時開放，也不把街區步行取代實際交通核對。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。產權及活化合作依官方介紹分列；現任營運團隊、委託管理契約、各店營業及進駐名單、活動與個別空間准入仍待確認。Google具名POI、連續無障礙、專用停車及設施現況未核。
-
-參考[金門觀光旅遊網](https://kinmen.travel/zh-tw/travel/attraction/1454)與[交通部觀光署](https://www.taiwan.net.tw/m1.aspx?id=A12-00628&sNo=0001016)。原實景、金門縣政府觀光處署名、政府網站資料開放宣告及[照片來源](/credits/#place-houpu-16-art-zone)保留；一張主圖不另設空相冊。停留時間與順遊為編輯建議。

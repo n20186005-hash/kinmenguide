@@ -12,7 +12,7 @@ test('Mingyi separates heritage designation residences and individual exhibit ad
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索明遺老街','關於明遺老街','基本資料','交通方式','路線地圖','人文與街屋','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索明遺老街','關於明遺老街','基本資料','交通方式','路線地圖','人文與街屋','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['北門外的老市集','街屋與故事館','古城散步的起點'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('現行管理/權屬待核');
  await expect(page.locator('.article-body')).toContainText('文化資產身分不等民宅室內公開');

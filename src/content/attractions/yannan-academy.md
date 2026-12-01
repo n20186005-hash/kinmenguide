@@ -137,9 +137,3 @@ Google地圖卡片原樣顯示地址已辨識為「893, Kinmen County, Jincheng 
 [明遺老街](/attractions/mingyi-old-street/)與[珠山聚落](/attractions/zhushan-village/)各查准入，由[金城指南](/areas/kincheng/)調整；書院不代表順遊點同一管理或步道連通。
 
 [文化局2018年活動原文](https://kmasd.kinmen.gov.tw/News_Content.aspx?Create=1&n=C95E9B23137FF63C&s=6FC323DDB65F05E8)明載2008年展開復建工程、2012年啟用；是當時回顧的沿革，不作今日寺院准入或產權認定。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。當日開館、寺務與日常維護、活動、產權及Google入口待核。
-
-原正面牌匾實景、署名與授權保留，見[照片來源](/credits/#place-yannan-academy)；照片不證當日開門，一圖不設空相冊。

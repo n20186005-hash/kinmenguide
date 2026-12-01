@@ -10,7 +10,7 @@ test('Shuangkou separates historical ferry coastline planning and water access',
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索雙口海邊（雙口海濱公園）','關於雙口海邊（雙口海濱公園）','基本資料','交通方式','路線地圖','海防與海岸','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索雙口海邊（雙口海濱公園）','關於雙口海邊（雙口海濱公園）','基本資料','交通方式','路線地圖','海防與海岸','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['從渡運記憶到海岸風景','夕陽有機會，能見度不保證','軌條砦是遺構，不是攀爬道具','附近怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('現管理權屬分工另核');
  await expect(page.locator('.article-body')).toContainText('不推現在有渡船');

@@ -12,7 +12,7 @@ test('Distillery separates public visits shop hours ages and production access',
  await expect(page.locator('figcaption')).toContainText('rheins / CC BY 3.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索金門酒廠：金寧廠參訪','關於金門酒廠：金寧廠參訪','基本資料','交通方式','路線地圖','產業與文化','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索金門酒廠：金寧廠參訪','關於金門酒廠：金寧廠參訪','基本資料','交通方式','路線地圖','產業與文化','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['先分清楚要去的廠區','公開參訪動線看什麼','午休與參訪時間先確認','酒與交通，分開安排','伴手禮帶得回去才買'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('金門酒廠實業股份有限公司');
  await expect(page.locator('.article-body')).toContainText('語系不一致先洽酒廠');

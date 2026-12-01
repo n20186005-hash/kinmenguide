@@ -132,11 +132,3 @@
 ## 周邊景點與順路行程
 
 另核[眺景平台](/attractions/maogongshi-viewpoint/)及[紅土溝三營區](/attractions/hongtugou-third-camp/)當日開放，由[烈嶼指南](/areas/lieyu/)調整，不沿無標示岩岸或穿堡體捷徑。
-
-## 查核日期與參觀提醒
-
-2026年11月6日補核官方來源及地圖身份。管理/土地與軍事設施、當日岩岸/圍設、停車公車/無障礙及Google入口待核。30–45分鐘為編輯建議，非涉水安全窗口。
-
-原place-maogongshi-coast主圖、觀光處署名/政府網站資料開放宣告與[照片來源](/credits/#place-maogongshi-coast)保留，照片不證明今日岩岸可走，一張主圖不設空相冊。
-
-[官方公開路線記錄](https://www.kinmen.travel/zh-tw/discover/liehyu-tour)：官方烈嶼尋幽訪勝自行車線列貓公石濱海休憩區，支持公共觀景路線背景，不證下礁、涉水或當日各岸段准入。
