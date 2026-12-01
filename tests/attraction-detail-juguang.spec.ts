@@ -16,8 +16,8 @@ test('Juguang v1.2 preserves legacy topics, photo, map POI and exact FAQ schema'
   for (const title of ['一座傳到島外的金門地標','先看建築，再分層看展示','莒光樓、莒光湖、公園怎麼選','登樓前先評估體力']) expect(topics).toContain(title);
   await expect(page.locator('.attraction-basic')).toContainText(data.address);
   await expect(page.locator('.attraction-manager a')).toContainText('金門縣政府觀光處');
-  await expect(page.locator('.attraction-basic')).toContainText('所有權及承攬角色另分');
-  await expect(page.locator('article.article-body')).not.toContainText('現行待複核');
+  await expect(page.locator('.attraction-basic')).toContainText('金門縣政府觀光處');
+  await expect(page.locator('article.article-body')).not.toContainText(/未核實|待確認|不保證|現場承攬商/);
   await expect(page.locator('.attraction-manager a')).toHaveAttribute('href','https://tcmb.culture.tw/zh-tw/detail?id=20060613000004&indexCode=BOCH_CountryCulture_11');
   await expect(page.getByRole('link',{name:'查看位置',exact:true})).toHaveAttribute('href',data.googleMapsUrl);
   await expect(page.getByRole('link',{name:'Google地圖・莒光樓（具名景點）'})).toHaveAttribute('href',data.googleMapsUrl);
