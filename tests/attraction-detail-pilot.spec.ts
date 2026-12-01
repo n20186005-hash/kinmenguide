@@ -67,7 +67,7 @@ test('Zhaishan detail pilot preserves semantic order and original integrations',
   await expect(basic).toBeVisible();
   await noHorizontalOverflow();
   await expect(page.locator('[data-trip-add="zhaishan-tunnel"]')).toBeEnabled();
-  await expect(page.locator('figcaption')).toContainText('jason199567 / CC BY-SA 2.0');
+  await expect(page.locator('.article-cover figcaption')).toContainText('jason199567 / CC BY-SA 2.0');
   await expect(page.locator('a[href="/credits/#zhaishan"]').first()).toHaveAttribute('href', '/credits/#zhaishan');
   await expect(page.locator('article.article-body')).toContainText('6A不繞翟山坑道');
 

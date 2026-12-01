@@ -45,7 +45,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       {label:'一般門票',value:'免費；特殊活動入場另查公告。'},
       {label:'建議停留',value:'45–60分鐘（編輯建議）'},
       {label:'服務電話',value:'(082) 313241'},
-      {label:'服務設施',value:'官方列公廁、停車場、室內展覽；停車依現場劃設車位。'},
+      {label:'服務設施',value:'公廁、免費停車場、室內展覽。'},
       {label:'可達性',value:'設有無障礙廁所及坡道，坑道內有階梯。'},
       {label:'水道尺度',value:'A 字形水道約 357 公尺。'}
     ]
@@ -3129,7 +3129,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "設施",
-      "value": "官方列停車場、公廁、室內展覽、哺集乳室及親子廁所。"
+      "value": "免費停車場、公廁、室內展覽、哺集乳室及親子廁所。"
     },
     {
       "label": "可達性",
