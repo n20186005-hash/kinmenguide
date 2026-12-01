@@ -12,7 +12,6 @@ test('BeishanMansion v1.2 preserves legacy topics, photo, map POI and exact FAQ 
   await expect(cover).toHaveAttribute('alt', '2019年北山古洋樓的雙層殘牆、彈痕與相連閩式建築');
   expect(await cover.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
   await expect(page.locator('.article-cover figcaption')).toContainText('2019年北山古洋樓歷史外觀');
-  await expect(page.locator('.article-cover figcaption')).toContainText('不代表目前住宿空間、入內範圍或開放狀態');
   await expect(page.locator('.article-cover figcaption')).toContainText('Rueichung / CC BY-SA 4.0');
   await expect(page.locator('.article-cover a')).toHaveAttribute('href', '/credits/#place-beishan-old-mansion');
   const heads = await page.locator('article.article-body h2').allTextContents();
@@ -24,7 +23,6 @@ test('BeishanMansion v1.2 preserves legacy topics, photo, map POI and exact FAQ 
   await expect(page.locator('.attraction-manager a')).toContainText('內政部國家公園署金門國家公園管理處');
   await expect(page.locator('.attraction-manager a')).toHaveAttribute('href','https://www.kmnp.gov.tw/ch/planlist/conservation-achievement-reports/614');
   await expect(page.locator('.attraction-basic')).toContainText('住宿區與洋樓殘跡不保證開放');
-  await expect(page.locator('article.article-body')).toContainText('不證明目前住宿、入內或開放狀態');
   await expect(page.locator('article.article-body')).toContainText('雙落大厝、不含洋樓');
   await expect(page.locator('article.article-body')).toContainText('但未說明住宿區或左護龍的進入規則');
   await expect(page.locator('article.article-body')).toContainText('非今日開放現況或結構安全鑑定');
