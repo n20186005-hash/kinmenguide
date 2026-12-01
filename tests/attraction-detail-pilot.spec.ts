@@ -31,11 +31,11 @@ test('Zhaishan detail pilot preserves semantic order and original integrations',
   const allSectionHeadings = await page.locator('article.article-body h2, article.article-body h3').allTextContents();
   const supplementsStart = allSectionHeadings.indexOf('行前規劃與深度遊覽');
   expect(supplementsStart).toBeGreaterThan(allSectionHeadings.indexOf('遊客資訊與常見問答'));
-  expect(allSectionHeadings.slice(supplementsStart + 1, supplementsStart + 7)).toEqual([
-    '出發前怎麼查開放？', '值得停下來看的風景', '怎麼排進一天',
+  expect(allSectionHeadings.slice(supplementsStart + 1, supplementsStart + 8)).toEqual([
+    '出發前怎麼查開放？', '值得停下來看的風景', '實地看水道｜從入口圖解讀到岩壁倒影', '怎麼排進一天',
     '拍照、親子與雨天', '從戰時運補，看見坑道的尺度', '已結束的活動公告'
   ]);
-  expect(allSectionHeadings[supplementsStart + 7]).toBe('周邊景點與順路行程');
+  expect(allSectionHeadings[supplementsStart + 8]).toBe('周邊景點與順路行程');
   expect(allSectionHeadings.indexOf('遊客資訊與常見問答') + 1).toBe(supplementsStart);
   const about = page.locator('#about-attraction');
   const basic = page.locator('#basic-info');
@@ -67,7 +67,7 @@ test('Zhaishan detail pilot preserves semantic order and original integrations',
   await expect(basic).toBeVisible();
   await noHorizontalOverflow();
   await expect(page.locator('[data-trip-add="zhaishan-tunnel"]')).toBeEnabled();
-  await expect(page.locator('figcaption')).toContainText('jason199567 / CC BY-SA 2.0');
+  await expect(page.locator('.article-cover figcaption')).toContainText('jason199567 / CC BY-SA 2.0');
   await expect(page.locator('a[href="/credits/#zhaishan"]').first()).toHaveAttribute('href', '/credits/#zhaishan');
   await expect(page.locator('article.article-body')).toContainText('6A不繞翟山坑道');
 

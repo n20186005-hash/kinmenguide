@@ -45,7 +45,7 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
       {label:'一般門票',value:'免費；特殊活動入場另查公告。'},
       {label:'建議停留',value:'45–60分鐘（編輯建議）'},
       {label:'服務電話',value:'(082) 313241'},
-      {label:'服務設施',value:'官方列公廁、停車場、室內展覽；停車依現場劃設車位。'},
+      {label:'服務設施',value:'公廁、免費停車場、室內展覽。'},
       {label:'可達性',value:'設有無障礙廁所及坡道，坑道內有階梯。'},
       {label:'水道尺度',value:'A 字形水道約 357 公尺。'}
     ]
@@ -3064,15 +3064,15 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
 },
   'juguang-tower': {
   "title": "莒光樓",
-  "statusNotice": "官方一般08:00–22:00 · 一般免費 · 影片、解說及可達展區另查。",
+  "statusNotice": "每日 08:00–22:00 · 免費參觀 · 免費停車",
   "paragraphs": [
     "莒光樓以紅柱、重簷與城樓輪廓成為金門地標。從前方廣場觀察整體建築，再依開放動線閱讀館內展示，把地方產業、聚落與戰地記憶連在一起。",
-    "登樓觀景需依體力與能見度安排，並非每位旅客都必須到頂樓。可把外觀、可達展區與鄰近湖畔或公園擇一合排，留出休息時間。"
+    "從廣場看完紅柱和屋簷，再進館看展。時間充裕就加一站莒光湖或共融公園。"
   ],
   "advice": [
-    "45–60分鐘為編輯建議；展覽、影片及解說等待另留時間。",
-    "先確認當日展區與樓層開放；一般開館不等於全部服務同時提供。",
-    "輪椅、推車與長者先詢問可通行路線，不保證全程登樓。",
+    "留 45–60 分鐘看外觀與展覽。想看影片或聽解說，再多留一段時間。",
+    "先逛一樓，再沿樓梯逐層看展。",
+    "樓層間有階梯，使用輪椅或推車時可從一樓展區開始。",
     "雨天注意階梯濕滑，強風時縮短外側停留；拍建築勿站車道。"
   ],
   "features": [
@@ -3081,9 +3081,9 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     "1952年興建及郵票傳播的地標歷史。",
     "可與莒光湖或共融公園擇一順遊。"
   ],
-  "about": "莒光樓建於1952年，原有表彰戰役官兵的紀念用途，後成為介紹金門的觀光地標。文化資產紀錄及2024年度官方監測資料列金門縣政府觀光處為管理單位；文化資產紀錄的縣府土地所有權與日常管理分開理解，不推定具名現場承攬商。",
+  "about": "莒光樓建於1952年，原有表彰戰役官兵的紀念用途，後成為介紹金門的觀光地標。文化資產紀錄及2024年度官方監測資料列金門縣政府觀光處為管理單位。",
   "management": {
-    "name": "金門縣政府觀光處（觀光場域業管；不推定建物所有權）",
+    "name": "金門縣政府觀光處",
     "sourceUrl": "https://tcmb.culture.tw/zh-tw/detail?id=20060613000004&indexCode=BOCH_CountryCulture_11"
   },
   "facts": [
@@ -3109,15 +3109,15 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "目前管理單位",
-      "value": "金門縣政府觀光處（觀光場域業管；所有權及承攬角色另分）"
+      "value": "金門縣政府觀光處"
     },
     {
       "label": "一般開放時間",
-      "value": "每日08:00–22:00；臨時公告與當日動線優先。"
+      "value": "每日 08:00–22:00"
     },
     {
       "label": "一般門票",
-      "value": "免費；特別活動另查公告。"
+      "value": "一般參觀免費"
     },
     {
       "label": "建議停留",
@@ -3129,11 +3129,11 @@ export const attractionDetailPilots: Record<string, AttractionDetailPilot | unde
     },
     {
       "label": "設施",
-      "value": "官方列停車場、公廁、室內展覽、哺集乳室及親子廁所。"
+      "value": "免費停車場、公廁、室內展覽、哺集乳室及親子廁所。"
     },
     {
       "label": "可達性",
-      "value": "列無障礙廁所、坡道及愛心鈴；完整登樓範圍先確認。"
+      "value": "無障礙廁所、坡道及愛心鈴。樓層之間設有階梯。"
     }
   ]
 },
