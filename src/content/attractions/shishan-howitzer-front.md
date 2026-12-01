@@ -170,7 +170,3 @@
 ## 周邊景點與順路行程
 
 先與[山后民俗文化村](/attractions/shanhou-folk-culture-village/)合排，再依天候與各處開放，從[獅山海灘](/attractions/shishan-beach/)、[寒舍花海岸](/attractions/hanshehua-coast/)或[馬山觀測所](/attractions/mashan-observation-post/)擇一。也可參考[金沙一日遊](/itineraries/jinsha-one-day/)，不將編輯安排當作實測車程。
-
-## 查核日期與參觀提醒
-
-資料核對：2026年11月3日（UTC；依公開資料核對）。Google同一具名地標及中文地址原文已核對，中文官方位置另列。法規列縣府為主管機關；觀光處2026年甄選公告僅作工作項目紀錄，不代表人員已到任或現行整場由其管理。現場管理與委外契約未核實，不斷言有或無承包商，亦不推定土地所有權。施工公告原預定11月30日完工，並非全面開放或復演保證；當日場次、入口、停車、無障礙及服務狀態仍須確認。

@@ -121,9 +121,3 @@ Google顯示地址與實際訪客入口未核，不提供導航、marker或schem
 ## 周邊景點與順路行程
 
 [八二三戰史館](/attractions/august-23-battle-museum/)與[西洪風獅爺](/attractions/xihong-wind-lion/)各自查當日開放；依[金湖指南](/areas/jinhu/)安排，不把園區散步擴成可全段環湖或進館路線。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。一般時段/免費按觀光網來源，當期管理權屬分工、館舍/設施現況、停車費與無障礙及Google入口待核。
-
-原place-rongyuan照片作者授權與[照片來源](/credits/#place-rongyuan)保持，照片非當日設施或室內開放證明；單圖不設空相冊。

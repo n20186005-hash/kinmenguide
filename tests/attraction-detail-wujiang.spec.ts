@@ -12,7 +12,7 @@ test('Wujiang preserves opening source differences and heritage scope',async({pa
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索浯江書院','關於浯江書院','基本資料','交通方式','路線地圖','教育與朱子祠沿革','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索浯江書院','關於浯江書院','基本資料','交通方式','路線地圖','教育與朱子祠沿革','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['老城裡安靜的一站','開放與步行位置','早餐、書院與夜間導覽'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('金門縣文化局（所轄場館與朱子祠管理角色）');
  await expect(page.locator('.article-body')).toContainText('不自行合併為最新全年規則');

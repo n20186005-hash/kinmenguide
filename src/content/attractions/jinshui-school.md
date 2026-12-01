@@ -163,7 +163,3 @@
 ## 周邊景點與順路行程
 
 把金水國小與[得月樓](/attractions/deyue-tower/)、[水頭聚落](/attractions/shuitou-village/)合排，並依各館當日開放再接[僑鄉文化展示館](/attractions/overseas-chinese-museum/)。延伸參考[金城南線一日遊](/itineraries/kincheng-south-day/)與[僑鄉文化路線](/itineraries/kinmen-culture-trail/)，不把行程安排當作實測車程。
-
-## 查核日期與參觀提醒
-
-資料核對：2026年11月3日（UTC；依公開資料核對）。金水學校展示館具名Google地圖地標與地址已人工核對；地址原文與前水頭的所在地說明分開。管理與展示更新依管理處2026年重新開幕公告；場館管理不等同所有權。一般時段與舊服務列表不代表當日服務，現行借用條件、停車配置、無障礙完整範圍、公車班次與全部展品仍須行前確認。

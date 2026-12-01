@@ -152,7 +152,3 @@
 ## 周邊景點與順路行程
 
 得月樓位於[水頭聚落](/attractions/shuitou-village/)，可串接[金水國小](/attractions/jinshui-school/)、[僑鄉文化展示館](/attractions/overseas-chinese-museum/)與[風獅爺文物坊](/attractions/wind-lion-cultural-shop/)。依各館與店家時段安排；若要延伸南線，可參考[金城南線一日遊](/itineraries/kincheng-south-day/)。
-
-## 查核日期與參觀提醒
-
-資料核對：2026年11月3日（UTC；依公開資料核對）。Google 地圖具名地標的地址與導航已人工核對；國家公園署主題網2026年9月8日更新資料明載由金門國家公園管理處維護管理，另參照管理處2026年展館公告；維護管理不等同建物所有權。開放時間不代表即時營業，停車配置、當日公車班次、全館無障礙範圍及目前樓層開放尚待查明；1931／1933年代差異見上方補註。

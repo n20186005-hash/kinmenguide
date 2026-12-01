@@ -5,7 +5,7 @@ test('Cai shrine photo preserves orientation and attribution',async({page})=>{
  await expect(img).toHaveAttribute('alt','2019年瓊林13號蔡氏十一世宗祠正立面、燕尾屋脊與燈籠');
  const size=await img.evaluate((i:HTMLImageElement)=>({width:i.naturalWidth,height:i.naturalHeight,complete:i.complete}));
  expect(size.complete).toBe(true);expect(size.width).toBeGreaterThan(size.height);
- await expect(page.locator('.article-cover figcaption')).toContainText('歷史照片不代表目前開放或可入內');
+ await expect(page.locator('.article-cover figcaption')).toContainText('蔡氏十一世宗祠外觀');
  await page.screenshot({path:`/tmp/cai-photo-${test.info().project.name}-detail.png`,fullPage:true});
  await page.locator('.article-cover a').click();const row=page.locator('#place-qionglin-cai-ancestral-hall');
  await expect(row).toContainText('Koala0090');await expect(row).toContainText('CC BY-SA 4.0');

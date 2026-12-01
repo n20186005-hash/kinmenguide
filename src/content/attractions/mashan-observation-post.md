@@ -169,9 +169,3 @@
 ## 周邊景點與順路行程
 
 同區可分別走訪[馬山播音站](/attractions/mashan-broadcasting-station/)與[官澳風獅爺](/attractions/guanao-wind-lions/)，時間充裕再選[天摩山](/attractions/tianmo-mountain/)；與[山后民俗文化村](/attractions/shanhou-folk-culture-village/)或[獅山砲陣地](/attractions/shishan-howitzer-front/)合排需另留交通及各點開放時間。編輯安排不是實測車程。
-
-## 查核日期與參觀提醒
-
-資料核對：2026年11月5日（UTC；依公開資料核對）。一般時段不是即時營運狀態；2025年9月16–19日便道工程暫停開放為歷史公告，不代表目前仍施工，也不據到期日期宣稱已復開。2025年公告僅記錄管理處當時規劃改善與暫停開放，不能單獨證明現行整站管理或工程已完成；現行委外、電話接聽範圍、無障礙全線及停車收費仍待核實。
-
-金管處[官方據點頁](https://www.kmnp.gov.tw/ch/touristInfo/recreation-sites/21)及[2026春節服務公告](https://www.kmnp.gov.tw/ch/titlelist/latest-news/4025)支持上述有界角色。春節公告的服務時段僅歸當時假期，不據此保證今日開放或提供駐點解說；觀測所與播音站仍分別依現場准入指示。

@@ -14,7 +14,7 @@ test('Shanglin separates local general faith historic committee and temple acces
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索上林將軍廟（李將軍廟）','關於上林將軍廟（李將軍廟）','基本資料','交通方式','路線地圖','民俗與廟宇','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索上林將軍廟（李將軍廟）','關於上林將軍廟（李將軍廟）','基本資料','交通方式','路線地圖','民俗與廟宇','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['上林聚落的守護信仰','慢看廟宇與村落','參拜與拍照禮節','附近怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('現任管理/權屬分工待核');
  await expect(page.locator('.article-body')).toContainText('金寧李光前將軍廟是另一場域');

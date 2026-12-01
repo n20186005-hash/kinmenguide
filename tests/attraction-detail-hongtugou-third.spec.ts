@@ -10,7 +10,7 @@ test('L36 keeps original camp topics and photo with a verified named POI distinc
   await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處');
   await expect(page.locator('figcaption')).toContainText('政府網站資料開放宣告');
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['營舍與海岸放在一起看','分清L34與L36','開放時段先核對','附近怎麼安排'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager a')).toHaveCount(0);await expect(page.locator('.attraction-manager')).toContainText('2010整建開放');
   await expect(page.locator('.article-header').getByRole('link',{name:'查看2025公園據點施工範圍公告',exact:true})).toHaveAttribute('href','https://www.kmnp.gov.tw/ch/titlelist/latest-news/1212');

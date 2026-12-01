@@ -152,7 +152,3 @@
 ## 周邊景點與順路行程
 
 原有[金門戰地史蹟指南](/guides/kinmen-war-sites-history/)、[金寧指南](/areas/jinning/)、[馬山觀測所](/attractions/mashan-observation-post/)、[三天兩夜規劃](/itineraries/kinmen-three-days-two-nights/)與[金城美食](/food/kincheng-food/)作分區參考；不把馬山與古寧頭當同一海岸短步行動線，也不推任何營區准入。
-
-## 資料來源與行前提醒
-
-2026-11-04核公開資料及Google具名館點。一般時間、2025導覽場次與設施不是當日保證；2026平台工程與本館營運分開。原P95521708 CC BY-SA 4.0照片與署名保留，歷史照片不代表2024更新後現貌，不新增相冊。

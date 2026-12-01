@@ -117,9 +117,3 @@ Google Maps「Juguang Gongrong Park」具名景點參考點已核；顯示地址
 ## 周邊景點與順路行程
 
 可分段安排[莒光湖](/attractions/juguang-lake/)、[莒光樓](/attractions/juguang-tower/)，再看[金門親子行程](/itineraries/kinmen-with-kids/)與[金城指南](/areas/kincheng/)。各點通行與開放分別確認，不用共融名稱替代路面、門檻及階梯查核。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。Google具名景點參考點已核；其顯示地址、實際訪客入口與當日准入，以及現行管理、日常檢修、產權、各遊具可用性/操作/限制、連續無障礙、停車公車仍待核；不把2021啟用活動當今天仍舉辦。
-
-原照片、金門縣政府觀光處署名、政府網站資料開放宣告與[照片來源](/credits/#place-juguang-inclusive-park)保留，照片不能證明今日遊具可用；一張主圖不設空相冊。45–90分鐘為編輯建議，依當日安全條件調整。

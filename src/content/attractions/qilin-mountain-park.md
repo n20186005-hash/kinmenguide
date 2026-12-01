@@ -140,9 +140,3 @@ Google顯示地址與現行訪客入口未核，不提供導航、marker或schem
 ## 周邊景點與順路行程
 
 [介壽亭](/attractions/jieshou-pavilion/)及[后頭風獅爺](/attractions/houtou-wind-lions/)各自確認准入，由[烈嶼指南](/areas/lieyu/)安排，不穿營區或用歷史步道串連。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。現行管理/權屬、車道、各入口/步道/設施開放、費用、停車公車、無障礙及Google地標待核。60–90分鐘為編輯建議，軍事管制與現場圍設優先。
-
-原place-qilin-mountain-park照片作者/授權及[照片來源](/credits/#place-qilin-mountain-park)保持，照片非當日設施開放證明；一圖不設空相冊。

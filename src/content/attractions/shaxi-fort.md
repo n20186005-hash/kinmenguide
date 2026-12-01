@@ -129,9 +129,3 @@ Google顯示地址與實際訪客入口未核，不提供導航、marker或schem
 ## 周邊景點與順路行程
 
 [青岐碼頭](/attractions/qingqi-harbor/)與[三民主義萬歲牆](/attractions/sanmin-wall/)各查准入道路，依[烈嶼指南](/areas/lieyu/)安排，不把沿海相鄰當可走到每座島嶼或據點。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。歷史撥用整建與2024票價按日期歸因，當期管理分工、票務範圍、輪休、道路/設施、無障礙及Google入口待核。
-
-原place-shaxi-fort照片作者/授權與[照片來源](/credits/#place-shaxi-fort)保留，單圖不設空相冊，照片不是目前坑道准入證明。

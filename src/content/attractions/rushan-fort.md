@@ -126,9 +126,3 @@ Google顯示地址與實際訪客入口未核，不提供導航、marker或schem
 ## 周邊景點與順路行程
 
 [中山紀念林](/attractions/zhongshan-forest/)與[賈村戰技體驗場](/attractions/jiacun-experience/)分別核當期准入/活動，不把鄰近連結當可參加體驗；依[金寧指南](/areas/jinning/)調整。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。40–60分鐘及半日搭配為編輯建議；當期各工事准入、設備/費用、管理分工、停車公車/無障礙與Google入口待核。現場圍設與管理指示優先，不擅入軍事區。
-
-原place-rushan-fort照片作者/授權及[照片來源](/credits/#place-rushan-fort)保留；照片非當日坑道准入證明，單圖不設空相冊。

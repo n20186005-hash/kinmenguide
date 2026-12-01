@@ -2,7 +2,7 @@
 {
   "title": "北山播音牆：在斷崖聽戰地聲音史",
   "image": "place-beishan-broadcasting-wall",
-  "imageCaption": "北山播音牆48孔揚聲器方陣的歷史影像；照片不代表目前開放或可入內。",
+  "imageCaption": "北山播音牆48孔揚聲器方陣的歷史影像。",
   "nameEn": "Beishan Broadcasting Wall",
   "seoTitle": "北山播音牆攻略｜古寧頭斷崖與戰地廣播｜Kinmen Guide",
   "description": "北山播音牆立於古寧頭海岸，是金門戰地廣播留下的48喇叭地標。整理開放、聆聽與拍照安全，串聯北山洋樓和戰史館。",
@@ -134,6 +134,3 @@
 
 ## 周邊景點與順路行程
 [北山古洋樓](/attractions/beishan-old-mansion/)、[古寧頭聚落](/attractions/guningtou-village/)與[古寧頭戰史館](/attractions/guningtou-battle-museum/)可按交通及開放條件取捨；[馬山播音站](/attractions/mashan-broadcasting-station/)是不同區域的另一站，需另計移動。
-
-## 資料來源與行前提醒
-2026年11月3日核對公開資料。管理權責、產權與維護契約仍待確認，官方一般時段不保證室內或音訊當日服務；天候、修繕及現場管制優先。本站已收錄北山播音牆48孔揚聲器方陣的歷史照片；照片不代表現況、目前開放或可入內。

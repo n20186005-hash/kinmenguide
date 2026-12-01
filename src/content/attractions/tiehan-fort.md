@@ -131,11 +131,3 @@
 ## 周邊景點與順路行程
 
 [地雷主題館](/attractions/landmine-museum/)及[后麟模擬靶場](/attractions/houlin-shooting-simulator/)各查票務與准入；由[烈嶼指南](/areas/lieyu/)調整，不以相鄰推保證可地下穿越。
-
-## 查核日期與參觀提醒
-
-2026年11月6日補核官方公開資料與地圖身份。現任管理/權屬、當期票制與地雷館是否包含、支線准入、停車交通及無障礙、Google入口待核。
-
-原place-tiehan-fort照片與作者授權保留，見[照片來源](/credits/#place-tiehan-fort)；舊照片不證明當日通行，一圖不設空相冊。
-
-[官方公開遊程參考](https://www.kinmen.travel/zh-tw/discover/tour/820)記錄雙口與勇士堡/鐵漢堡列入鄉公所遊程，支持公開訪客設施背景；不代表今日所有坑道、岸段或水域均可進入。

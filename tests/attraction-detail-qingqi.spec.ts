@@ -12,7 +12,7 @@ test('Qingqi separates working harbor schedules and coastal access',async({page}
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索青岐碼頭（青岐港）','關於青岐碼頭（青岐港）','基本資料','交通方式','路線地圖','海岸與港區','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索青岐碼頭（青岐港）','關於青岐碼頭（青岐港）','基本資料','交通方式','路線地圖','海岸與港區','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['漁港日常與遠方島影','綠石槽要看季節與海況','不走上濕滑藻岩','附近怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('港區現行管理/權屬');
  await expect(page.locator('.article-body')).toContainText('未查得青岐港現行定期公共客運班表');

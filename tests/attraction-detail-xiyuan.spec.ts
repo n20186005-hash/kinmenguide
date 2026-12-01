@@ -12,7 +12,7 @@ test('Xiyuan separates dated museum records and unverified access',async({page})
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索西園鹽場地方文化館','關於西園鹽場地方文化館','基本資料','交通方式','路線地圖','鹽業歷史與展示改造','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索西園鹽場地方文化館','關於西園鹽場地方文化館','基本資料','交通方式','路線地圖','鹽業歷史與展示改造','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['這裡值得看什麼','怎麼安排參觀','把下一站排在附近'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('金門縣文化局');
  await expect(page.locator('.article-body')).toContainText('觀光署原始資料2025年5月22日版均列西園1號');

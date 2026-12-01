@@ -10,7 +10,7 @@ test('Fuguodun preserves viewpoint identity photo and historic safety scope sepa
   await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處');
   await expect(page.locator('figcaption')).toContainText('政府網站資料開放宣告');
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['這裡值得看什麼','怎麼安排參觀','把下一站排在附近','螃蟹地標與伴手禮分開安排'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager')).toContainText('完整現管待核');
   await expect(page.locator('.attraction-manager a')).toHaveCount(0);

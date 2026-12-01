@@ -12,7 +12,7 @@ test('Kinmen Bridge keeps dated traffic rules separate for vehicles and pedestri
  await expect(page.locator('figcaption')).toContainText('總統府 / CC BY 2.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索金門大橋與岸邊觀景','關於金門大橋與岸邊觀景','基本資料','交通方式','路線地圖','人文與工程','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索金門大橋與岸邊觀景','關於金門大橋與岸邊觀景','基本資料','交通方式','路線地圖','人文與工程','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['一座橋，串起大金門與小金門','想拍全景，留在合適的岸邊','一趟跨橋，怎麼排比較舒服','想拍橋，從湖下與慈湖選一站','抵達烈嶼後怎麼玩'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('完整現行分工待核');
  await expect(page.locator('.article-body')).toContainText('不得進行車道拍照');

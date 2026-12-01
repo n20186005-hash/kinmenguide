@@ -157,7 +157,3 @@
 ## 周邊景點與順路行程
 
 原有[北山古洋樓](/attractions/beishan-old-mansion/)、[古寧頭戰史館](/attractions/guningtou-battle-museum/)、[雙鯉濕地自然中心](/attractions/shuangli-wetland-center/)與[金寧古寧頭一日路線](/itineraries/jinning-guningtou-one-day/)連結保留，分別確認開放、入內與交通。住宿連結是另一用途的資料，不代表當日可訂或可公開參觀，不修改住宿集合。
-
-## 資料來源與行前提醒
-
-2026-11-04查核公開資料。觀光頁2025-06-24的24小時、免費與停車資訊不擴至所有房屋與海岸；清潔協作不當全聚落單一管理。Google整體POI待核，無可收錄實景主圖的原頁狀態保留，不借戰史館或單一村落圖冒充全聚落，不新增空相冊。

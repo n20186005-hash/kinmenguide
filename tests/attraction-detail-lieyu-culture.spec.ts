@@ -12,7 +12,7 @@ test('Lieyu Culture Museum keeps dated fee rules exhibits and governance distinc
  await expect(page.locator('figcaption')).toContainText('Allenwang6212a / CC BY-SA 4.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索烈嶼鄉文化館','關於烈嶼鄉文化館','基本資料','交通方式','路線地圖','人文與展示','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索烈嶼鄉文化館','關於烈嶼鄉文化館','基本資料','交通方式','路線地圖','人文與展示','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['看見戰史之外的居民生活','從器物追問生活方式','室內備案也要查開館','附近怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('烈嶼鄉公所');
  await expect(page.locator('.attraction-manager a')).toHaveAttribute('href','https://lieyu.kinmen.gov.tw/News_Content.aspx?Create=1&n=163D622C1593A5D7&s=D01DABEC57251AEC&sms=A2C62D68901B977C');

@@ -12,7 +12,7 @@ test('Livestock separates visitor areas milk sales and biosecurity restrictions'
  await expect(page.locator('figcaption')).toContainText('rheins / CC BY 3.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索金門縣畜產試驗所與牧場散步','關於金門縣畜產試驗所與牧場散步','基本資料','交通方式','路線地圖','畜產與動物觀察','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索金門縣畜產試驗所與牧場散步','關於金門縣畜產試驗所與牧場散步','基本資料','交通方式','路線地圖','畜產與動物觀察','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['牧場風景背後，是地方畜產研究','帶孩子怎麼逛','乳品、騎乘與活動要分別確認','金湖親子半日','巨大青草地牛奶盒怎麼拍','牛奶盒地標和良金牧場不同'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('金門縣畜產試驗所');
  await expect(page.locator('.article-body')).toContainText('種牛牧場與乳牛區因防疫不開放');

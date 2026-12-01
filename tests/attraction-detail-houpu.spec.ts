@@ -10,7 +10,7 @@ test('Houpu distinguishes property and revitalization from current operations',a
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索後浦16藝文特區','關於後浦16藝文特區','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索後浦16藝文特區','關於後浦16藝文特區','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['正式名稱是後浦16','老屋裡看新的手作','放進後浦步行圈'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('現行營運及管理分工待核');
  await expect(page.locator('.article-body')).toContainText('社團法人福建省金門縣潁川堂陳氏宗親會');

@@ -140,7 +140,3 @@
 ## 周邊景點與順路行程
 
 保留[北風爺](/attractions/north-wind-lord/)、[烈嶼鄉文化館](/attractions/lieyu-culture-museum/)、[烈嶼指南](/areas/lieyu/)、[烈嶼一日](/itineraries/lieyu-one-day/)與[兩天慢遊](/itineraries/lieyu-two-days/)原規劃，各點管理、開放及交通另核；不因鄰近就擅入院落或工作通道。
-
-## 資料來源與行前提醒
-
-2026-11-04核公開資料與Google具名地標。官方2025旅遊頁的全天、免費和汲水使用皆有來源時點，不當當日保證；管理與所有權未核。原觀光處實圖/政府網站資料開放宣告署名保留，不新增空相冊。

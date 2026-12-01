@@ -129,9 +129,3 @@ Google顯示地址與實際訪客入口未核，不以景點座標提供導航�
 ## 周邊景點與順路行程
 
 [金門城北門](/attractions/kinmen-city-north-gate/)與[珠山聚落](/attractions/zhushan-village/)各查准入，由[金城指南](/areas/kincheng/)安排，不推全段安全步行連通。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。當日維護、可觀察範圍、具體工作分配/產權與Google入口待核。
-
-原User:Vmenkov於2012年拍攝的石塔照片、CC BY-SA 3.0與修改標註保留，見[照片來源](/credits/#wentai)，照片不證今日可攀登，一圖不設空相冊。

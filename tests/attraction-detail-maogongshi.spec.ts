@@ -10,7 +10,7 @@ test('Maogongshi Coast separates coastal terrain military sites and tide safety'
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索貓公石濱海休憩區','關於貓公石濱海休憩區','基本資料','交通方式','路線地圖','地景與海岸','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索貓公石濱海休憩區','關於貓公石濱海休憩區','基本資料','交通方式','路線地圖','地景與海岸','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['看岩石表面的紋理','海岸休憩區與眺景平台不同','保留地景原貌','附近怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('現行管理/土地及軍事遺構分工待核');
  await expect(page.locator('.article-body')).toContainText('低潮時刻不等安全通行窗');

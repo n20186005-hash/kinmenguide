@@ -131,9 +131,3 @@ Google具名POI，marker，schema座標或推測GPX；講堂、朱子祠及學�
 ## 周邊景點與順路行程
 
 [總兵署](/attractions/kinmen-military-headquarters/)與[模範街](/attractions/mofan-street/)可作編輯串連，搭配[文化路線](/itineraries/kinmen-culture-trail/)各查准入，不把夜遊路線當每一室內都開放。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。文化局管理角色有來源，全部產權、修繕及個別空間現況另核；官方時間差異、當期活動與臨時休館、交通無障礙及Google入口仍須確認。
-
-原place-wujiang-academy照片及署名授權保持，見[照片來源](/credits/#place-wujiang-academy)，不以舊照證明當日准入；一圖不設空相冊。

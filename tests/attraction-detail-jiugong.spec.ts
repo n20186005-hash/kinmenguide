@@ -12,7 +12,7 @@ test('Jiugong separates dated closures and reopening from current partial access
  await expect(page.locator('figcaption')).toContainText('人人生來平等 / CC BY-SA 4.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索九宮坑道','關於九宮坑道','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索九宮坑道','關於九宮坑道','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['地下水道裡的運補記憶','先走坑道，再安排九宮周邊','坑道步行與無障礙需求','從金門本島過來'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('內政部國家公園署金門國家公園管理處');
 

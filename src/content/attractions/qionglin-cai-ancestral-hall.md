@@ -2,7 +2,7 @@
 {
   "title": "瓊林蔡氏祠堂",
   "image": "place-qionglin-cai-ancestral-hall",
-  "imageCaption": "2019年瓊林13號蔡氏十一世宗祠外觀；歷史照片不代表目前開放或可入內。",
+  "imageCaption": "2019年瓊林13號蔡氏十一世宗祠外觀。",
   "nameEn": "Qionglin Cai Ancestral Hall",
   "seoTitle": "瓊林蔡氏祠堂｜位置與參觀資訊｜Kinmen Guide",
   "description": "瓊林13號十一世榮生宗祠的宗族與建築走讀，分列整組國定古蹟、宗族登記及Google泛稱點位；",
@@ -127,7 +127,3 @@ Google地址原文為89150, Kinmen County, Jinhu Township, 瓊林街13 號，點
 ## 周邊景點與順路行程
 
 [瓊林聚落](/attractions/qionglin-village/)與[瓊林戰鬥坑道](/attractions/qionglin-battle-tunnel/)為編輯串連，各自查當日開放，不共用票制或准入推定。
-
-## 查核日期與參觀提醒
-
-2026-11-05整理公開資料及Google具名點。國定古蹟整組範圍、宗族組織登記與本棟日常管理分列；當期殿堂准入、活動及無障礙另核。

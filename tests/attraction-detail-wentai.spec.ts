@@ -12,7 +12,7 @@ test('Wentai separates dated tower sources and permitted access',async({page})=>
  await expect(page.locator('figcaption')).toContainText('User:Vmenkov / CC BY-SA 3.0');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索文臺寶塔','關於文臺寶塔','基本資料','交通方式','路線地圖','國定古蹟與航海石塔','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索文臺寶塔','關於文臺寶塔','基本資料','交通方式','路線地圖','國定古蹟與航海石塔','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['從海上認路的石塔','抬頭看塔，也低頭讀石刻','排進古城南線'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('國資網列管理人及維護角色');
  await expect(page.locator('.article-body')).toContainText('次年（1388）');

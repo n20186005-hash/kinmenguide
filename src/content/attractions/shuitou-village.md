@@ -205,7 +205,3 @@
 ## 周邊景點與順路行程
 
 適合從水頭聚落步行或同一區域參觀的重點包括[金水國小展示館](/attractions/jinshui-school/)、[得月樓](/attractions/deyue-tower/)及[僑鄉文化展示館](/attractions/overseas-chinese-museum/)。如要順路加[翟山坑道](/attractions/zhaishan-tunnel/)，須另安排交通，不把同區景點誤寫成全程步行可達。也可由[金城南線一日遊](/itineraries/kincheng-south-day/)自行調整停留時間。
-
-## 資料查核與參觀提醒
-
-資料核對：2026年11月2日（依公開資料核對）。Google Maps 具名地標的地址資料目前僅有鄉鎮與郵遞區號層級，沒有可核實的聚落統一門牌；導航採用 Google 地圖「水頭聚落」地標的 Place ID 格式連結，要在正式上線後人工點開核對實際落點。歷史聚落由文化資產主管機關與不同場域管理者分別負責，部分仍是私人住宅。

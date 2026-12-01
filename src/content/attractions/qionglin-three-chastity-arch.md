@@ -9,7 +9,7 @@
   "duration": "約 15–30 分鐘，看現場情況調整",
   "order": 206,
   "image": "place-qionglin-three-chastity-arch",
-  "imageCaption": "2018年瓊林一門三節坊實景；歷史照片不代表目前設施或准入狀態。",
+  "imageCaption": "2018年瓊林一門三節坊實景。",
   "updatedAt": "2026-11-06",
   "related": [
     "/attractions/qionglin-village/",
@@ -126,9 +126,3 @@
 ## 周邊景點與順路行程
 
 [瓊林聚落](/attractions/qionglin-village/)與[瓊林戰鬥坑道](/attractions/qionglin-battle-tunnel/)為編輯串連，各查當日開放、道路與入內條件。
-
-## 查核日期與參觀提醒
-
-2026-11-06補核官方資料與Google具名點。文資主管、管理使用登載與道路權責分開；歷史工程及一般全天免費資訊不等今日安全確證。
-
-[官方公開路線記錄](https://kinmen.travel/zh-tw/travel/attraction/409)：官方409與獨立UI同對象，文資管理/使用角色按基金會登載，不推周邊路權或當日構件安全。

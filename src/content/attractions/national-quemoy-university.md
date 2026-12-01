@@ -134,9 +134,3 @@
 ## 周邊景點與順路行程
 
 [慈湖三角堡](/attractions/cihu-triangle-fortress/)與[同安渡船頭](/attractions/tongan-ferry-pier/)各查當日開放，透過[金寧指南](/areas/jinning/)調整；校園訪客未獲確認時不以入校作必到行程。
-
-## 查核日期與參觀提醒
-
-2026年11月6日補核圖書館規則與地圖身份。30–60分鐘為編輯安排；一般訪客規則、當期館舍/活動、費用、停車及Google入口仍應另核。尊重師生隱私，不擅入教學住宿與研究空間。
-
-原place-national-quemoy-university照片、作者及授權與[照片來源](/credits/#place-national-quemoy-university)保留，照片不證明當日准入；一張主圖不設空相冊。

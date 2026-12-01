@@ -8,7 +8,7 @@ test('Cihu v1.2 preserves original topics, distinguishes platform works and exac
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
   await expect(page.locator('.article-cover')).toHaveCount(0);
   const hs=await page.locator('article.article-body h2').allTextContents();
-  expect(hs.slice(0,10)).toEqual(['探索慈湖慈堤','關於慈湖慈堤','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','資料來源與行前提醒']);expect(hs).not.toContain('景點相冊');
+  expect(hs.slice(0,9)).toEqual(['探索慈湖慈堤','關於慈湖慈堤','基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['認識慈湖慈堤','參觀時留意','怎麼安排'])expect(ts).toContain(t);
   await expect(page.locator('.attraction-manager a')).toHaveAttribute('href','https://www.kmnp.gov.tw/ch/titlelist/latest-news/4494');
   await expect(page.locator('.attraction-manager a')).toContainText('整條道路權管另待核');

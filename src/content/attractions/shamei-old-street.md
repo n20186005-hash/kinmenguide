@@ -124,9 +124,3 @@ Google Maps「Shamei Old Street」具名街區參考點已核；顯示地址、�
 ## 周邊景點與順路行程
 
 [金門縣立博物館](/attractions/kinmen-county-museum/)與[西園鹽場](/attractions/xiyuan-salt-museum/)各自查當日開放，再依[金沙指南](/areas/jinsha/)調整；不把老街到館舍當免費導覽必含行程。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。1–1.5小時為編輯安排；街區法定範圍、各館舍/店家與管理權屬、當期導覽、停車公車/無障礙及Google入口待核。
-
-原place-shamei-old-street照片作者/授權與[照片來源](/credits/#place-shamei-old-street)保持；單圖不設空相冊，照片不代表今日建物准入。

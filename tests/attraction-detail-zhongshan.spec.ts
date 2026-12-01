@@ -12,7 +12,7 @@ test('Zhongshan separates visitor center and outdoor facilities',async({page})=>
  await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索中山紀念林','關於中山紀念林','基本資料','交通方式','路線地圖','展示、林地與路線分級','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索中山紀念林','關於中山紀念林','基本資料','交通方式','路線地圖','展示、林地與路線分級','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['這裡值得看什麼','怎麼安排參觀','把下一站排在附近'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('遊客服務、設施工程及遊憩管理角色');
  await expect(page.locator('.article-body')).toContainText('中心規則不自動等於全戶外同一開閉時間');

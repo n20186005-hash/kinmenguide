@@ -14,7 +14,7 @@ test('Taihu bounds reservoir roles and lakeshore access',async({page})=>{
 
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索太湖與湖畔散步','關於太湖與湖畔散步','基本資料','交通方式','路線地圖','水庫職責與湖畔生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索太湖與湖畔散步','關於太湖與湖畔散步','基本資料','交通方式','路線地圖','水庫職責與湖畔生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['金湖的水源，也是一段日常風景','不一定要繞完整圈','看見動物，是加分而不是保證','金湖半日搭配','中正公園彩繪與山外甜點','太湖與太湖遊憩區怎麼分','湖畔半天，先選一岸'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('水庫操作、維護及運用');
  await expect(page.locator('.article-body')).toContainText('2025年8月4日');

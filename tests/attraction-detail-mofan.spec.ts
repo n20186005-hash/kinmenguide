@@ -14,7 +14,7 @@ test('Mofan preserves private premises and street environment roles',async({page
 
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索模範街','關於模範街','基本資料','交通方式','路線地圖','街屋分工與後浦游程','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索模範街','關於模範街','基本資料','交通方式','路線地圖','街屋分工與後浦游程','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['看街屋，也看今天的生活','一段很好銜接的散步','拍照與停車'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('金城鎮公所');
  await expect(page.locator('.attraction-manager')).toContainText('金門縣文化局（文資主管聯絡機關）');

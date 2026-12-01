@@ -125,9 +125,3 @@ Google地圖卡片原樣顯示地址已辨識為「894, Kinmen County, Lieyu Tow
 ## 周邊景點與順路行程
 
 [雙口海邊](/attractions/shuangkou-beach/)與[L26據點](/attractions/l26-outpost/)各核道路及准入，不因同島可連排就進封閉區；依[烈嶼指南](/areas/lieyu/)調整。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。歷史信仰及管委會角色按年代說明；現任管理/權屬、參拜及祭典、服務費、海岸設施、停車公車/無障礙及Google入口待核。
-
-原place-shanglin-general-temple照片作者/授權與[照片來源](/credits/#place-shanglin-general-temple)保留；單圖不設空相冊，照片非當日殿內/海岸准入證明。

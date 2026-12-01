@@ -129,9 +129,3 @@
 ## 周邊景點與順路行程
 
 可與[雙口海邊](/attractions/shuangkou-beach/)或[紅土溝一營區](/attractions/hongtugou-first-camp/)分段安排，再由[烈嶼一日遊](/itineraries/lieyu-one-day/)調整。各點入口與當日開放條件分別確認，不將館舍、海岸及營區視為同一連續自由通行範圍。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。金管處公告列本館為解說員駐點展示館；AED目錄僅作設備設置與館址電話記錄，不能證明整體場館管理。產權、日常維修、整體管理分工、當日解說、望遠鏡、無障礙與停車現況未核。Google具名POI仍待確認。
-
-參考[金門觀光旅遊網](https://kinmen.travel/zh-tw/travel/attraction/531)、[金管處展示館公告](https://www.kmnp.gov.tw/ch/titlelist/latest-news/4025)及[官方設施資料](https://www.kmnp.gov.tw/ch/titlelist/key-service-facilities/498)。原主圖Ping an Chang、CC BY-SA 4.0及[照片來源與處理](/credits/#hujingtou)保留；一張照片不另設空相冊。停留及順遊是編輯建議。

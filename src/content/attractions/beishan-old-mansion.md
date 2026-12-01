@@ -2,7 +2,7 @@
 {
   "title": "北山古洋樓：僑鄉建築與戰火彈痕",
   "image": "place-beishan-old-mansion",
-  "imageCaption": "2019年北山古洋樓歷史外觀；照片不代表目前住宿空間、入內範圍或開放狀態。",
+  "imageCaption": "2019年北山古洋樓歷史外觀。",
   "nameEn": "Beishan Old Mansion",
   "seoTitle": "北山古洋樓攻略｜古寧頭戰役彈痕與參觀界線｜Kinmen Guide",
   "description": "北山古洋樓是古寧頭的僑鄉建築，也是戰役留下彈痕的現場。整理地址、外觀參觀與住宿空間的界線，串起聚落和戰史館。",
@@ -152,6 +152,3 @@
 
 ## 周邊景點與順路行程
 可在[古寧頭聚落](/attractions/guningtou-village/)慢行，再依開放安排選[古寧頭戰史館](/attractions/guningtou-battle-museum/)或[北山播音牆](/attractions/beishan-broadcasting-wall/)。不把住宿服務排成免費景點活動，景點間交通另查。
-
-## 資料來源與行前提醒
-2026年11月3日核對公開來源。金管處文資管理、縣文化局主管與民宿經營分列；現行租約主體、當日施工、住宿可用性及入內規則仍需確認。2019年歷史外觀照片已補入頁面；照片僅記錄當時外觀，不證明目前住宿、入內或開放狀態，相關准入仍須另行確認。

@@ -129,9 +129,3 @@
 ## 周邊景點與順路行程
 
 [清金門鎮總兵署](/attractions/kinmen-military-headquarters/)與[金城老街](/attractions/kincheng-old-streets/)為編輯串連，各查准入；由[金城指南](/areas/kincheng/)調整，不把祭祀空間當公共穿越捷徑。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。當期入殿攝影、館內導覽、管理/修繕/產權分工、停車交通及Google入口待核。2026五月活動及2024地下館導覽為有日期來源，非當期服務承諾。
-
-原place-wudao-city-god-temple照片與作者授權保留，見[照片來源](/credits/#place-wudao-city-god-temple)，舊照不證明今日准入；一圖不設空相冊。

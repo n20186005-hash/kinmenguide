@@ -118,9 +118,3 @@ Google具名地標，暫不提供導航，地圖標記或結構化座標。原�
 ## 周邊景點與順路行程
 
 可看當日](/attractions/cihu-triangle-fortress/)，或另排[金門大橋](/attractions/kinmen-bridge/)與[烈嶼一日遊](/itineraries/lieyu-one-day/)。各點交通與入口分別確認；海堤無法通行時，不能沿圍設外緣自行尋找替代通道。
-
-## 查核日期與參觀提醒
-
-2026年11月5日公開資料整理。已知2026年5月工程開工記錄，完工、現行開放、施工與圍設範圍均未核；只依當日公告與標示通行，不繞圍籬。一般費用、現任管理與產權、交通設施及Google具名POI待核。
-
-原[景點資料](https://kinmen.travel/zh-tw/travel/attraction/455)、[夜遊指南](https://kinmen.travel/zh-tw/discover/tour/582)與工程新聞分別提供景觀及工程背景，不替代當日安全與開放確認。原照片、金門縣政府觀光處署名、政府網站資料開放宣告及[照片來源](/credits/#place-huxia-seawall)保留，照片不證明今天設施可用；一張主圖不設空相冊。

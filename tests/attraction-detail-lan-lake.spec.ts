@@ -12,7 +12,7 @@ test('Lan Lake qualifies shore access water activities and management evidence',
  await expect(page.locator('.article-cover figcaption')).toContainText('2014年蘭湖');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
- expect(hs.slice(0,10)).toEqual(['探索蘭湖','關於蘭湖','基本資料','交通方式','路線地圖','水利與湖岸','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程','查核日期與參觀提醒']);
+ expect(hs.slice(0,9)).toEqual(['探索蘭湖','關於蘭湖','基本資料','交通方式','路線地圖','水利與湖岸','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['認識蘭湖','參觀時留意','怎麼安排'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('現行管理與權屬待核');
  await expect(page.locator('.article-body')).toContainText('不是游泳、戲水、垂釣或船艇許可');
