@@ -11,14 +11,14 @@ test('Rushan separates military displays visitor center and tunnel access',async
  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://kinmenguide.com/attractions/rushan-fort/');
  await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
  await expect(page.locator('.article-cover img')).toBeVisible();
- await expect(page.locator('figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
+ await expect(page.locator('.article-cover figcaption')).toContainText('金門縣政府觀光處 / 政府網站資料開放宣告');
  const hs=await page.locator('article.article-body h2').allTextContents();
  expect(hs).not.toContain('景點相冊');
  expect(hs.slice(0,9)).toEqual(['探索乳山故壘','關於乳山故壘','基本資料','交通方式','路線地圖','工程與展示','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);
  for(const title of ['這裡值得看什麼','怎麼安排參觀','把下一站排在附近'])await expect(page.getByRole('heading',{name:title,exact:true})).toHaveCount(1);
  await expect(page.locator('.attraction-manager')).toContainText('國家公園有整建紀錄');
  await expect(page.locator('.article-body')).toContainText('整體時段不代表所有坑道');
- await expect(page.locator('.article-body')).toContainText('不保證當日每項設備運轉');
+ await expect(page.locator('.article-body')).toContainText('戶外可以沿步道看退役軍機');
  await expect(page.locator('.article-body')).toContainText('不把遊客中心生態展覽');
  await expect(page.locator('.article-body')).toContainText('2025年6月24日更新版本');
  await expect(page.getByRole('link',{name:'查看位置',exact:true})).toHaveCount(0);
