@@ -22,7 +22,7 @@ test('ChenJinglan v1.2 preserves legacy topics, photo, map POI and exact FAQ sch
   await expect(page.locator('.attraction-basic')).toContainText('文化部記憶庫於2026-11-05核對時亦列相同時間');
   await expect(page.locator('.attraction-basic')).toContainText('休館、維護及天候公告優先');
   await expect(page.locator('.attraction-basic')).toContainText('金門縣文化局／文化資產科（文資主管）');
-  expect(data.updatedAt).toBe('2026-11-05');
+  await expect(page.locator('.article-body')).toContainText('洋樓旁的覺民堂');
   expect(data.faq[0].answer).toContain('出發前請向金湖鎮公所確認');
   expect(data.faq[1].answer).toContain('公所館務，文化局文資主管與私人土地所有權分開');
   expect(data.sources.some((s:any)=>s.url==='https://tcmb.culture.tw/zh-tw/detail?id=20030331000015&indexCode=BOCH_CountryCulture_12')).toBe(true);
