@@ -209,6 +209,37 @@
 
 [手稿細節一原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193536.jpg) · [手稿細節二原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193540.jpg) · [手稿細節三原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193544.jpg) · [手稿細節四原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193548.jpg)
 
+### 胡璉的勳獎章｜對著證書看章面
+
+看完胡璉的生平年表，往紅底展櫃找勳章、獎章和隨章陳列的文件。先讀黑色展牌，再看證書上的章名、署名與印記，就能把一枚枚勳獎章和旁邊的紙本對上。以下照片同樣拍攝於 2026 年 3 月 21 日。
+
+**雲麾勳章與寶鼎勳章。** 實拍照片可對照二等、三等雲麾勳章的章面與證書。三等展品的章面有金色放射紋和藍色圓心，二等展品旁陳列了橘黃相間的綬帶。換到寶鼎勳章，四等展品配有帶黃色細線的深藍綬帶，與二等展品的寬綬帶並看，差異很直觀。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_192810.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_192810.jpg" alt="四等寶鼎勳章、深藍綬帶與勳章證書" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>四等寶鼎勳章、深藍綬帶與勳章證書。點照片開啟原圖。</figcaption>
+</figure>
+
+[三等雲麾勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192759.jpg) · [二等雲麾勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192805.jpg) · [二等寶鼎勳章展組原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192818.jpg) · [二等寶鼎勳章展牌原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192821.jpg)
+
+**獎章、執照與不同章面。** 光華甲種一等獎章旁是標有「陸海空軍獎章執照」的文件。另一枚展牌寫的是「陸海空軍甲種一等獎章」，章面和綬帶也不同。兩枚展品的名稱都帶有「甲種一等」，找照片時先讀完整展牌。旁邊還能看到勝利勳章，以及藍色圓心有白星的景星勳章。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_192747.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_192747.jpg" alt="光華甲種一等獎章與陸海空軍獎章執照" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>光華甲種一等獎章與陸海空軍獎章執照。點照片開啟原圖。</figcaption>
+</figure>
+
+[陸海空軍甲種一等獎章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192607.jpg) · [獎章執照近照](/photos/juguang-tower/2026-03-21/IMG_20260321_192926.jpg) · [勝利勳章與證書原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192726.jpg) · [景星勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192730.jpg) · [陸光甲種獎章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192920.jpg)
+
+**從軍旅年表讀到外交獎章。** 回顧展年表也寫到胡璉出使越南的經歷。展櫃中「外交關係協會勳章」配有英文證書，證書列出授予機構 Vietnam Council on Foreign Relations、受獎人 Hu Lien 和日期 1973 年 11 月 23 日。讀完英文文件，可以再到同一批照片看標為「美國自由獎章」的展品。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_192601.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_192601.jpg" alt="外交關係協會勳章與寫有 Hu Lien 的英文證書" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>外交關係協會勳章與寫有 Hu Lien 的英文證書。點照片開啟原圖。</figcaption>
+</figure>
+
+[外交勳獎章展櫃全景](/photos/juguang-tower/2026-03-21/IMG_20260321_192550.jpg) · [英文證書近照](/photos/juguang-tower/2026-03-21/IMG_20260321_192554.jpg) · [外交關係協會勳章另一角度](/photos/juguang-tower/2026-03-21/IMG_20260321_192559.jpg) · [英文證書與章面另一角度](/photos/juguang-tower/2026-03-21/IMG_20260321_192917.jpg) · [美國自由獎章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192740.jpg) · [越南農村建設勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192905.jpg) · [越南第一等退伍軍人佩勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192908.jpg) · [越南一等經濟佩星勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192911.jpg) · [越南文化教育勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192914.jpg)
+
 ### 莒光樓、莒光湖、公園怎麼選
 看建築、展覽選樓；想散步到[莒光湖](/attractions/juguang-lake/)；孩子想玩遊具，選[莒光共融公園](/attractions/juguang-inclusive-park/)。三處鄰近但各有動線，行程安排半日只搭配兩站，留時間用餐。
 
