@@ -16,7 +16,7 @@
   ],
   "area": "kincheng",
   "order": 82,
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-01",
   "related": [
     "/attractions/shuitou-village/",
     "/attractions/overseas-chinese-museum/",
@@ -139,10 +139,37 @@
 ### 坐下來看三落老屋
 參觀重點可放在院落層次、花磚與彩繪屏風，觀察傳統古厝如何容納今日的休憩與餐飲使用。店家介紹有導覽、甜品與飲品服務，實際供應、預約和費用看當日店家說明。
 
-### 私人空間的參訪禮節
-古厝小舖是經營中的店家，不是所有房間都能免費自由參觀。入店先詢問可參觀範圍、消費或導覽方式，拍攝室內先徵得同意。可把它排在[水頭聚落](/attractions/shuitou-village/)散步末段，留一段坐下休息的時間。
+### 實地走到古厝小舖｜石階、花磚與門邊介紹牌
 
-2024年度官方監測資料記載當時用途為居住，並記錄後落狀況；這是歷史監測，不據此推定今天閉館或現況。參訪看店家允許的前側／店鋪範圍，勿自行進入後落及私人房間。
+2026 年 3 月 21 日，我們走到前水頭 82 號，先在門外停了一下。從石鋪地面往上看，幾級石階接到入口，門兩側的彩色花磚在深色屋簷下格外醒目。照片裡還能看到當時立在門邊的黃色矮欄；辨認入口時，可以先找石階，再看兩側的花磚。
+
+<figure>
+  <a href="/photos/huang-tingcan-house/2026-03-21/IMG_20260321_163005.jpg"><img src="/photos/huang-tingcan-house/2026-03-21/IMG_20260321_163005.jpg" alt="黃廷參三落大厝的大門、石階與兩側花磚" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>黃廷參三落大厝的大門、石階與兩側花磚。點照片開啟原圖。</figcaption>
+</figure>
+
+門邊的介紹牌把老屋的故事接到南洋。牌上記載，黃廷參婚後赴印尼麻里吧板謀生，後來經營船運，五十多歲返鄉定居，興建這座三落大厝。看建築時，可把介紹牌和眼前的花磚對著讀：前兩落採閩南傳統形式，第三落帶西洋風格，牌上還點出彩磁面磚、山牆懸魚，以及屋脊的花鳥剪黏。
+
+<figure>
+  <a href="/photos/huang-tingcan-house/2026-03-21/IMG_20260321_162521.jpg"><img src="/photos/huang-tingcan-house/2026-03-21/IMG_20260321_162521.jpg" alt="古厝現場介紹牌，記載黃廷參的南洋經歷與三落建築細節" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>古厝現場介紹牌，記載黃廷參的南洋經歷與三落建築細節。點照片開啟原圖。</figcaption>
+</figure>
+
+### 古厝小擺件｜多肉和石頭的細節
+
+看完門面，再把視線放低。那天拍到的石面上擺著幾組小景：有一叢肉質葉從粗糙的石形擺件中探出，也有小花從深色石塊間長出來。近看才看得到石面凹凸、葉尖的色澤和花梗的細節。
+
+<figure>
+  <a href="/photos/huang-tingcan-house/2026-03-21/IMG_20260321_162213.jpg"><img src="/photos/huang-tingcan-house/2026-03-21/IMG_20260321_162213.jpg" alt="石形擺件中的多肉植物，葉尖帶一點紅色" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>石形擺件中的多肉植物，葉尖帶一點紅色。點照片開啟原圖。</figcaption>
+</figure>
+
+[石間小株原圖](/photos/huang-tingcan-house/2026-03-21/IMG_20260321_162220.jpg) · [開花擺件原圖](/photos/huang-tingcan-house/2026-03-21/IMG_20260321_162226.jpg) · [粗紋石塊原圖](/photos/huang-tingcan-house/2026-03-21/IMG_20260321_162236.jpg) · [石面小擺件原圖](/photos/huang-tingcan-house/2026-03-21/IMG_20260321_162316.jpg)
+
+### 私人空間的參訪禮節
+進古厝小舖後，先向店家問導覽、消費和拍攝方式。可把它排在[水頭聚落](/attractions/shuitou-village/)散步末段，留一段坐下休息的時間。
+
+沿店家開放的前側與店鋪空間走，後落和私人房間留給住戶。
 
 ### 讀者實地回報：入口停車與門前井水
 
