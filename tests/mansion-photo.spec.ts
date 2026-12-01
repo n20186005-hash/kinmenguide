@@ -5,7 +5,7 @@ test('Beishan mansion historical photo preserves orientation and attribution',as
  await expect(img).toHaveAttribute('alt','2019年北山古洋樓的雙層殘牆、彈痕與相連閩式建築');
  const size=await img.evaluate((i:HTMLImageElement)=>({width:i.naturalWidth,height:i.naturalHeight,complete:i.complete}));
  expect(size.complete).toBe(true);expect(size.width).toBeGreaterThan(size.height);
- await expect(page.locator('.article-cover figcaption')).toContainText('不代表目前住宿空間、入內範圍或開放狀態');
+ await expect(page.locator('.article-cover figcaption')).toContainText('2019年北山古洋樓歷史外觀');
  await page.screenshot({path:`/tmp/mansion-photo-${test.info().project.name}-detail.png`,fullPage:true});
  await page.locator('.article-cover a').click();const row=page.locator('#place-beishan-old-mansion');
  await expect(row).toContainText('Rueichung');await expect(row).toContainText('CC BY-SA 4.0');
