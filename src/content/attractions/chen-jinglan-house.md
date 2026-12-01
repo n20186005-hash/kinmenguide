@@ -185,6 +185,30 @@
 
 [格紋桌面與椅子原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094257.jpg) · [舊廣告與剪報拼貼原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094320.jpg) · [玻璃展櫃內的器物原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094328.jpg)
 
+### 漁網、貝殼工藝與縮小的聚落
+
+**先看漁網展牌。** 這趟在館內看到的展牌，把漁民常用的網分成大網和虎網。牌上說，大網的網目較粗，虎網又叫小張網，網目較細。讀完再看牆邊掛件與玻璃櫃裡的器具，就能把展牌上的名稱和眼前的生活物件對著看。
+
+[牆上懸掛的竹筒形器具原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094519.jpg) · [大網與虎網展牌原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094522.jpg) · [器皿與布面展示原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094533.jpg) · [館內綠色桌面與木櫃原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094433.jpg)
+
+**找找貝殼拼出的怪手。** 我們在展櫃前停下來看了幾件貝殼作品。其中一件的展牌寫著「怪手」。先看長長的挖掘臂，再往下找履帶和輪子的形狀，最後靠近一點看，每個部位都能辨認出不同的殼形與紋路。旁邊的作品又把貝殼拼成花枝、動物和人物造型。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094736.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094736.jpg" alt="以各式貝殼拼成挖掘臂和履帶的「怪手」作品" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>以各式貝殼拼成挖掘臂和履帶的「怪手」作品。點照片開啟原圖。</figcaption>
+</figure>
+
+[怪手近照原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094738.jpg) · [貝殼作品一原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094713.jpg) · [貝殼作品二原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094717.jpg) · [貝殼花形作品原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094722.jpg) · [貝殼立體作品原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094731.jpg) · [玻璃罩內的貝殼作品原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094845.jpg) · [貝殼花束造型原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094848.jpg) · [人物造型展品原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094850.jpg) · [人物與貝殼細節原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094854.jpg) · [貝殼動物造型原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094859.jpg) · [貝殼動物另一角度原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094900.jpg) · [枝葉造型作品原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094907.jpg)
+
+**最後看建築模型。** 大模型把屋頂、院落和屋與屋之間的空間縮在同一個玻璃櫃裡。可以先找前後相連的屋脊，再順著模型看入口與院子如何排列。另一座紅瓦模型適合從上方看，前後屋面和中央空地的關係一眼就能辨認。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094812.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094812.jpg" alt="玻璃櫃中的聚落建築模型與中英文展牌" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>玻璃櫃中的聚落建築模型與中英文展牌。點照片開啟原圖。</figcaption>
+</figure>
+
+[聚落模型另一角度原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094810.jpg) · [紅瓦屋頂與院落模型俯視原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_095110.jpg)
+
 ### 洋樓旁的覺民堂｜從感謝信看金門與漳州的文化交流
 
 看完洋樓，可以順道去旁邊的覺民堂讀宗族文化。這批 2026 年 3 月 22 日的實拍，記下了金門與漳州往來的感謝信和感謝狀。閱讀時先看抬頭與落款，就能分清楚誰寫給誰、文件提到哪一處展覽。
