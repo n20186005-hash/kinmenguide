@@ -10,7 +10,7 @@
   "duration": "45–60 分鐘",
   "order": 2,
   "featured": true,
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-01",
   "related": [
     "/itineraries/kinmen-family-slow-travel/",
     "/attractions/juguang-lake/",
@@ -115,6 +115,10 @@
 ### 開車
 以[莒光樓具名地標導航](https://www.google.com/maps/place/%E8%8E%92%E5%85%89%E6%A8%93/@24.4249101,118.3190217,782m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3414a214f0d944ef:0x15b5a29151d3c24f!8m2!3d24.4249101!4d118.3190217!16s%2Fm%2F010pkj3n)確認賢城路1號，看現場停放合法車位後步行。導航落點不是指定停車格，拍攝建築不站上車道。
 
+晚上開車來，進停車區後留意鋪面上的白色車格線。本站團隊 2026 年 3 月 21 日拍到的停車區，車格旁有一段打了燈的石牆，可搭配照片辨認場地。
+
+[莒光樓停車區夜間實拍原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_195041.jpg)
+
 ### 大眾運輸
 官方景點資料介紹由尚義機場搭往金城方向3號公車，於莒光樓站下車。出發前以[金門公車動態資訊](https://ebus.kinmen.gov.tw/)核對停靠、支線與去回程，不將固定班次或步行時間當作保證。
 
@@ -161,6 +165,113 @@
 
 ### 先看建築，再分層看展示
 從廣場側邊觀察整體比例，再按開放動線進館。官方介紹一樓以民俗、聚落和地方產業為主，二樓有人文風景照片，三樓有胡璉將軍相關展示和觀景空間；展陳看當日現場。遠眺金城與海面需看能見度，不保證每天都能看清對岸。
+
+### 夜訪莒光樓｜先看廣場，再看屋簷
+
+本站團隊於 2026 年 3 月 21 日晚間拍下莒光樓點燈後的樣子。從廣場正對樓身，較容易同時看見石造基座、拱形入口與上方的紅柱屋簷。想拍出前後層次，可以退遠一些，把石鋪廣場留在畫面下方。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_194144.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_194144.jpg" alt="從廣場看莒光樓夜景，燈光勾出石造基座、拱門與紅柱屋簷" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>從廣場看莒光樓夜景，燈光勾出石造基座、拱門與紅柱屋簷。點照片開啟原圖。</figcaption>
+</figure>
+
+[廣場另一側的莒光樓夜景原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_194749.jpg) · [金城自行車路線導覽牌原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_190750.jpg)
+
+### 進樓先抬頭｜彩繪天花板與郵票拼圖
+
+走到樓內，先抬頭找紅色格框、藍綠色梁面和一格一格的圓形花樣。近照適合看細節，再對照內景全幅，就能看出這些圖案如何沿著梁柱排開。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_191704.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_191704.jpg" alt="莒光樓室內彩繪天花板，紅色格框內排列著圓形紋樣" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>莒光樓室內彩繪天花板，紅色格框內排列著圓形紋樣。點照片開啟原圖。</figcaption>
+</figure>
+
+[彩繪天花板與欄杆的全景原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192123.jpg)
+
+看到展牌上的「莒光樓郵票拼圖」時，先退一步看郵票拼出的屋頂、樓身和拱門，再湊近看每一格的票面與郵戳。剛從廣場看過真實的城樓，此時對照拼圖的輪廓，特別容易認出它的造型。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_192448.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_192448.jpg" alt="莒光樓郵票拼圖及左上角的展品說明" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>莒光樓郵票拼圖及左上角的展品說明。點照片開啟原圖。</figcaption>
+</figure>
+
+### 三樓實地考察｜從匾額看到展櫃
+
+走到三樓門口，抬頭先看紅柱之間的「莒光樓」匾額。穿過門框，視線就會落在彩繪天花板下的展櫃和人物胸像。看完展間，回到樓梯轉角，再停一下看牆上的金門彩繪地圖。下列照片由本站團隊於 2026 年 3 月 21 日現場拍攝，點圖可開啟原始 JPEG 放大閱讀。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193233.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193233.jpg" alt="莒光樓三樓展間，彩繪天花板下是人物胸像與展櫃" width="3264" height="1840" loading="lazy" decoding="async"></a>
+  <figcaption>莒光樓三樓展間，彩繪天花板下是人物胸像與展櫃。點照片開啟原圖。</figcaption>
+</figure>
+
+[三樓門口的莒光樓匾額原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193224.jpg) · [樓梯轉角的金門彩繪地圖原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193623.jpg)
+
+### 匾額上的三個字，出自賴生明
+
+三樓的「戰鬥英雄」展板把門口的匾額和一位年輕士兵連了起來。展板記載，江西出身的賴生明十八歲時在大擔島戰役立功，胡璉為表揚他的功績，邀他為莒光樓題字。先看門口字跡，再回頭讀展板上的人物介紹與生活照，匾額就有了故事。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193208.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193208.jpg" alt="戰鬥英雄展板上的賴生明肖像、題字故事與生活照" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>戰鬥英雄展板上的賴生明肖像、題字故事與生活照。點照片開啟原圖。</figcaption>
+</figure>
+
+[戰鬥英雄展區走道原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193150.jpg) · [走道上的賴生明展板全景原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193204.jpg)
+
+### 胡璉回顧展｜從戰地年表讀到論文手稿
+
+回顧展以胡璉生平為主線。展板從他在黃埔軍校就學談起，接到石牌戰事、古寧頭戰役與八二三砲戰，再寫到晚年進入臺灣大學歷史研究所。先讀年表，再到展櫃看稿紙上的增補、圈註和刪改，同一趟參觀就能看到他在軍旅之外的一面。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193611.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193611.jpg" alt="胡璉將軍回顧展的生平年表" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>胡璉將軍回顧展的生平年表。點照片開啟原圖。</figcaption>
+</figure>
+
+[回顧展內的胡璉軍裝肖像原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193557.jpg)
+
+展籤把這組手稿標為「論文手稿（複製品）」，並列出金門縣文化園區管理所典藏。展籤記載，胡璉晚年研讀宋史與現代史，曾擬定以宋太祖為題的博士論文大綱。想辨認不同墨色留下的筆跡，可以逐張打開原圖對照。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193527.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193527.jpg" alt="論文手稿複製品的展籤與典藏說明" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>論文手稿複製品的展籤與典藏說明。點照片開啟原圖。</figcaption>
+</figure>
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_193533.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_193533.jpg" alt="展櫃裡有藍墨字跡與紅色校改記號的論文手稿複製品" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>展櫃裡有藍墨字跡與紅色校改記號的論文手稿複製品。點照片開啟原圖。</figcaption>
+</figure>
+
+[手稿細節一原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193536.jpg) · [手稿細節二原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193540.jpg) · [手稿細節三原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193544.jpg) · [手稿細節四原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_193548.jpg)
+
+### 胡璉的勳獎章｜對著證書看章面
+
+看完胡璉的生平年表，往紅底展櫃找勳章、獎章和隨章陳列的文件。先讀黑色展牌，再看證書上的章名、署名與印記，就能把一枚枚勳獎章和旁邊的紙本對上。以下照片同樣拍攝於 2026 年 3 月 21 日。
+
+**雲麾勳章與寶鼎勳章。** 實拍照片可對照二等、三等雲麾勳章的章面與證書。三等展品的章面有金色放射紋和藍色圓心，二等展品旁陳列了橘黃相間的綬帶。換到寶鼎勳章，四等展品配有帶黃色細線的深藍綬帶，與二等展品的寬綬帶並看，差異很直觀。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_192810.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_192810.jpg" alt="四等寶鼎勳章、深藍綬帶與勳章證書" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>四等寶鼎勳章、深藍綬帶與勳章證書。點照片開啟原圖。</figcaption>
+</figure>
+
+[三等雲麾勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192759.jpg) · [二等雲麾勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192805.jpg) · [二等寶鼎勳章展組原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192818.jpg) · [二等寶鼎勳章展牌原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192821.jpg)
+
+**獎章、執照與不同章面。** 光華甲種一等獎章旁是標有「陸海空軍獎章執照」的文件。另一枚展牌寫的是「陸海空軍甲種一等獎章」，章面和綬帶也不同。兩枚展品的名稱都帶有「甲種一等」，找照片時先讀完整展牌。旁邊還能看到勝利勳章，以及藍色圓心有白星的景星勳章。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_192747.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_192747.jpg" alt="光華甲種一等獎章與陸海空軍獎章執照" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>光華甲種一等獎章與陸海空軍獎章執照。點照片開啟原圖。</figcaption>
+</figure>
+
+[陸海空軍甲種一等獎章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192607.jpg) · [獎章執照近照](/photos/juguang-tower/2026-03-21/IMG_20260321_192926.jpg) · [勝利勳章與證書原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192726.jpg) · [景星勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192730.jpg) · [陸光甲種獎章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192920.jpg)
+
+**從軍旅年表讀到外交獎章。** 回顧展年表也寫到胡璉出使越南的經歷。展櫃中「外交關係協會勳章」配有英文證書，證書列出授予機構 Vietnam Council on Foreign Relations、受獎人 Hu Lien 和日期 1973 年 11 月 23 日。讀完英文文件，可以再到同一批照片看標為「美國自由獎章」的展品。
+
+<figure>
+  <a href="/photos/juguang-tower/2026-03-21/IMG_20260321_192601.jpg"><img src="/photos/juguang-tower/2026-03-21/IMG_20260321_192601.jpg" alt="外交關係協會勳章與寫有 Hu Lien 的英文證書" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>外交關係協會勳章與寫有 Hu Lien 的英文證書。點照片開啟原圖。</figcaption>
+</figure>
+
+[外交勳獎章展櫃全景](/photos/juguang-tower/2026-03-21/IMG_20260321_192550.jpg) · [英文證書近照](/photos/juguang-tower/2026-03-21/IMG_20260321_192554.jpg) · [外交關係協會勳章另一角度](/photos/juguang-tower/2026-03-21/IMG_20260321_192559.jpg) · [英文證書與章面另一角度](/photos/juguang-tower/2026-03-21/IMG_20260321_192917.jpg) · [美國自由獎章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192740.jpg) · [越南農村建設勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192905.jpg) · [越南第一等退伍軍人佩勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192908.jpg) · [越南一等經濟佩星勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192911.jpg) · [越南文化教育勳章原圖](/photos/juguang-tower/2026-03-21/IMG_20260321_192914.jpg)
 
 ### 莒光樓、莒光湖、公園怎麼選
 看建築、展覽選樓；想散步到[莒光湖](/attractions/juguang-lake/)；孩子想玩遊具，選[莒光共融公園](/attractions/juguang-inclusive-park/)。三處鄰近但各有動線，行程安排半日只搭配兩站，留時間用餐。
