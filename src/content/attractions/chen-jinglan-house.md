@@ -152,6 +152,39 @@
 ### 帶長輩或遇雨的安排
 公園階梯與樓層移動需要體力，行動不便者出發前向場館確認可通行範圍。下雨時以室內展覽為主，石階濕滑不逗留拍照；大風或停班停課時先確認是否臨時休館。
 
+### 從導覽牌走到展櫃｜讀成功聚落的日常
+
+2026 年 3 月 22 日，我們先在戶外看導覽牌，再進屋看老物件。導覽圖適合先找洋樓和聚落的位置；走到展櫃前，就把視線放到族譜、旗幟和工具上。住在這裡的人從哪裡來、平日怎麼過，從這些細節比從地圖上更容易讀懂。
+
+[戶外景點介紹牌原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_093942.jpg) · [聚落與周邊路線導覽圖原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_093951.jpg) · [屋簷下的景點導覽圖原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_093957.jpg)
+
+**族譜與五營旗。** 陳氏族譜展牌從圍頭說到陳坑，介紹族人遷居後沿用原鄉地名的故事。另一櫃的五營旗展牌則從聚落守護說起，列出藍、白、紅、黑、黃五色。先讀族譜上的地名，再看旗幟與展牌，就能把家族遷徙和聚落信仰分開讀。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094154.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094154.jpg" alt="陳氏族譜與陳坑地名故事的展牌" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>陳氏族譜與陳坑地名故事的展牌。點照片開啟原圖。</figcaption>
+</figure>
+
+[五營旗與五色說明原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094202.jpg) · [牆上掛件和展櫃全景原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094213.jpg)
+
+**番薯怎麼變成細絲和乾片。** 玻璃櫃裡把番薯加工品與工具擺在一起。展牌把細長的番薯絲稱作「安籤」，乾番薯片稱作「安脯」。先看兩個碗裡的形狀，再抬頭對照旁邊的木板工具和展牌。附近也掛著帶木鉤的粗繩，展牌稱作「鉤繩」，介紹它在綑綁搬運時的用途。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094237.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094237.jpg" alt="安籤、安脯和番薯加工工具的展櫃" width="2600" height="4624" loading="lazy" decoding="async"></a>
+  <figcaption>安籤、安脯和番薯加工工具的展櫃。點照片開啟原圖。</figcaption>
+</figure>
+
+[番薯加工展櫃全景原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094223.jpg) · [番薯加工木板工具與展牌原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094228.jpg) · [鉤繩與展牌原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094231.jpg) · [生活器具展櫃原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094243.jpg)
+
+**從家具和舊廣告看生活。** 再往旁邊看，桌椅、格紋桌面、床架和桌上的器物，補上了展櫃之外的生活場景。舊廣告與剪報值得點開原圖慢慢讀，從商品包裝、店名到字體，都有當時的日常細節。
+
+<figure>
+  <a href="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094304.jpg"><img src="/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094304.jpg" alt="室內陳設中的床架、桌椅與紅磚地面" width="4624" height="2600" loading="lazy" decoding="async"></a>
+  <figcaption>室內陳設中的床架、桌椅與紅磚地面。點照片開啟原圖。</figcaption>
+</figure>
+
+[格紋桌面與椅子原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094257.jpg) · [舊廣告與剪報拼貼原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094320.jpg) · [玻璃展櫃內的器物原圖](/photos/chen-jinglan-house/2026-03-22/IMG_20260322_094328.jpg)
+
 ### 洋樓旁的覺民堂｜從感謝信看金門與漳州的文化交流
 
 看完洋樓，可以順道去旁邊的覺民堂讀宗族文化。這批 2026 年 3 月 22 日的實拍，記下了金門與漳州往來的感謝信和感謝狀。閱讀時先看抬頭與落款，就能分清楚誰寫給誰、文件提到哪一處展覽。
