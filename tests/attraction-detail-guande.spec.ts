@@ -6,7 +6,13 @@ test('Guande preserves all original bridge topics and separates dated land and h
   await expect(page.locator('h1')).toHaveCount(1);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://kinmenguide.com/attractions/guande-bridge/');
   await expect(page.locator('[data-attraction-detail]')).toHaveCount(1);
-  await expect(page.locator('.article-cover img')).toHaveCount(0);expect(data.image).toBeUndefined();await expect(page.locator('figcaption')).toHaveCount(0);
+  await expect(page.locator('.article-cover img')).toHaveCount(1);
+  expect(data.image).toBe('place-guande-bridge');
+  const originalPhoto = '/photos/guande-bridge/bridge.jpg';
+  const photo = page.locator(`article.article-body figure a[href="${originalPhoto}"] img`);
+  await expect(photo).toHaveAttribute('src', originalPhoto);
+  await expect(photo).toHaveAttribute('width', '4608');
+  await expect(photo).toHaveAttribute('height', '3456');
   const hs=await page.locator('article.article-body h2').allTextContents();
   expect(hs.slice(0,9)).toEqual(['探索'+data.title,'關於'+data.title,'基本資料','交通方式','路線地圖','人文生態','遊客資訊與常見問答','行前規劃與深度遊覽','周邊景點與順路行程']);expect(hs).not.toContain('景點相冊');
   const ts=await page.locator('article.article-body h3').allTextContents();for(const t of ['認識觀德橋','參觀時留意','怎麼安排'])expect(ts).toContain(t);

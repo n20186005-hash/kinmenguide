@@ -3,12 +3,12 @@
   "title": "觀德橋",
   "nameEn": "Guande Bridge",
   "seoTitle": "觀德橋｜位置與參觀資訊｜Kinmen Guide",
-  "description": "金沙高坑的觀德橋是縣定古蹟，保留金門清代石橋的建築面貌。本文整理位置、參觀提醒與順遊方向。",
+  "description": "走訪金沙高坑的清代觀德橋，從橋頭石獅、花崗石橋面、對岸蓮柱到橋名石碑，讀出古官道留下的線索。",
   "area": "jinsha",
   "tag": "古蹟石橋",
   "duration": "約 15–30 分鐘，看現場情況調整",
   "order": 210,
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-02",
   "related": [
     "/attractions/kinmen-county-museum/",
     "/areas/jinsha/"
@@ -83,9 +83,11 @@
       "question": "停留多久，附近怎麼排？",
       "answer": "本站約15–30分鐘，停車交通另計；只在現場允許時短停，不為橋體特別趕行程。原有金沙指南與金門歷史民俗博物館資料可作另外規劃參考，分別核當期開放，不把橋點當周邊農地或其他場館准入許可。"
     }
-  ]
+  ],
+  "image": "place-guande-bridge"
 }
 ---
+
 
 ## 交通方式
 
@@ -102,6 +104,16 @@
 [查看觀德橋Google具名地標](https://maps.app.goo.gl/1Lvf2kcmepbQmeva6)
 
 ## 人文生態
+
+
+### 從石獅、石梁看到橋名碑
+
+從橋頭望過去，近端兩尊石獅分立左右，數條花崗石梁並排跨過溝渠，遠端則立著一對蓮柱。沿著橋面的接縫看向對岸，還能在樹旁找到刻著「觀德橋」的石碑。照片裡的橘色花帶映著灰白橋面，取景可把石獅、橋梁與樹旁石碑排進同一畫面。留在允許停留的橋頭一側就能看清這組構造，腳下潮濕時也不用踏上石梁。
+
+<figure>
+  <a href="/photos/guande-bridge/bridge.jpg"><img src="/photos/guande-bridge/bridge.jpg" alt="觀德橋的花崗石橋面、橋頭石獅與橋旁石碑" width="4608" height="3456" loading="lazy" decoding="async"></a>
+  <figcaption>觀德橋的花崗石橋面、橋頭石獅與橋旁石碑。點照片開啟完整尺寸。 <a href="https://www.google.com/maps/place/Guan+De+Qiao/@24.4683292,118.3913224,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICksfCFoAE!2e10!3e12!6shttps%3A%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FANWiy9TJOQuYyT-GOYvnQ19jY2N3Ej-ZruLTJF31J_7BtAfu7Y1_N2N4uRGV5gRI2-DVljGGGIZUkhB1E4ZgD0THCSIoSrvoAhptH3gq4f1lZ6y0yAq_yIfEoIGzEueFrntSJQehGEQfIg%3Dw203-h152-k-no!7i4608!8i3456!4m7!3m6!1s0x3414a357bfb5d0fb:0xf02592c0a9d3b163!8m2!3d24.4683418!4d118.3913269!10e5!16s%2Fg%2F155r0qzp">Google 地圖照片來源</a></figcaption>
+</figure>
 
 清代石橋與古官道背景是原頁保留的核心；何斗里官方介紹將觀瀾、觀德分為兩座橋。113年度文資報告記錄橋、碑與告示牌周邊植生，屬當時管維觀察，不將其當今日現況，更不採集植物、搬動構件或自行清理古蹟。
 
