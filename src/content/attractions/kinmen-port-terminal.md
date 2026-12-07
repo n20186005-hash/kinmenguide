@@ -2,8 +2,8 @@
 {
   "title": "金門港旅運中心",
   "nameEn": "Kinmen Port Passenger Terminal",
-  "seoTitle": "金門港旅運中心｜位置、參觀重點與順遊攻略",
-  "description": "金門港旅運中心位於金豐路300號，是小三通新場站。整理一樓入境、三樓出境、接送停車與行李動線，分清舊水頭旅客服務中心和水頭聚落。",
+  "seoTitle": "金門港旅運中心（水頭碼頭）｜小三通報到、公車與停車",
+  "description": "到金門水頭碼頭搭小三通，導航至金城鎮金豐路300號金門港旅運中心。三樓出境報到、一樓抵港接人，往金城車站可搭7、7A或7B路。",
   "tag": "小三通海運門戶",
   "duration": "按船公司報到期限預留緩衝",
   "aliases": [
@@ -16,8 +16,9 @@
   ],
   "area": "kincheng",
   "order": 73,
-  "updatedAt": "2026-10-10",
+  "updatedAt": "2026-12-07",
   "related": [
+    "/transport/xiaosantong/",
     "/attractions/shuitou-passenger-service-center/",
     "/attractions/shuitou-village/",
     "/areas/kincheng/"
@@ -30,6 +31,10 @@
     {
       "title": "金門縣政府・旅運中心正式啟用",
       "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=625806158271B7B8&sms=BF7D6D478B935644"
+    },
+    {
+      "title": "金門觀光旅遊網・旅運中心往返金城與山外轉乘資訊",
+      "url": "https://kinmen.travel/zh-tw/news/details/4077"
     },
     {
       "title": "交通部觀光署・金門港旅運中心旅服站位置",
@@ -60,6 +65,12 @@
 | 自行停車 | 使用指定停車場，按現場收費與繳費指示辦理 |
 
 通關動線看港務處及現場牌示。先確認[小三通證件與搭船程序](/transport/xiaosantong/)，船班出發時間不等於報到截止時間；轉機旅客還要留陸路移動和航空報到緩衝。
+
+## 水頭碼頭到金城怎麼搭公車
+
+從一樓完成入境後，往金城市區可搭 **7、7A、7B 路**到金城車站。要去山外，在金城車站轉乘紅1、藍1或2路。回程從金城搭小三通，也可搭7、7A或7B路到旅運中心，再上三樓找承運公司櫃檯。
+
+出站前先對照[金門觀光旅遊網的公車與轉乘資訊](https://kinmen.travel/zh-tw/news/details/4077)，並把候車、通關與步行時間排進行程。開車接人可約在一樓抵港公開區，送出境旅客則走三樓離港動線；需等候時使用指定停車場。
 
 ## 行李與散步怎麼安排
 行李推車按場站限定路線使用，不推往戶外柏油路或停車場。通關、查驗和碼頭作業區需依旅客資格進入，建築外觀參觀也不能穿越管制線。想去[水頭聚落](/attractions/shuitou-village/)，先處理行李、接送與船班時間，再另排交通；不把轉船空檔預設為完整半日遊。
