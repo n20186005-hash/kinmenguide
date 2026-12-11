@@ -7,7 +7,7 @@
     <a class="text-link" href="/guides/kinmen-weather/">金門雨天備案</a>
   </div>
   <div class="forecast-card" data-kinmen-forecast>
-    <p data-forecast-status role="status">預報以金門本島參考點為準。船班、航班與濃霧警報請查官方公告。</p>
+    <p class="forecast-foot" data-forecast-status role="status" hidden></p>
     <div data-forecast-results hidden>
       <p class="forecast-summary"><strong data-forecast-main></strong> <span data-forecast-details></span></p>
       <ul class="forecast-days" data-forecast-days aria-label="未來三天的指定時段預報"></ul>
@@ -15,9 +15,9 @@
     </div>
     <p class="forecast-foot">
       資料：<a href="https://www.met.no/en">挪威氣象局 MET Norway</a>
-      （<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；本站整理時段、換算風速並翻譯天氣描述）。
-      <a href="https://www.cwa.gov.tw/">中央氣象署</a>
+      （<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；節錄、換算與翻譯）。
     </p>
+    <p class="forecast-foot" data-forecast-fallback><a href="https://www.cwa.gov.tw/">中央氣象署預報</a></p>
   </div>
 </section>
 
@@ -50,6 +50,7 @@
   const root = document.querySelector<HTMLElement>('[data-kinmen-forecast]');
   if (root) {
     const status = root.querySelector<HTMLElement>('[data-forecast-status]')!;
+    const fallback = root.querySelector<HTMLElement>('[data-forecast-fallback]')!;
     const results = root.querySelector<HTMLElement>('[data-forecast-results]')!;
     const main = root.querySelector<HTMLElement>('[data-forecast-main]')!;
     const details = root.querySelector<HTMLElement>('[data-forecast-details]')!;
@@ -61,7 +62,7 @@
         if (!response.ok) throw new Error('forecast unavailable');
         const forecast: Forecast = await response.json();
         if (!valid(forecast.first) || !Array.isArray(forecast.days) || !Number.isFinite(Date.parse(forecast.updatedAt))) throw new Error('forecast invalid');
-        main.textContent = '最近預報時段：' + slotText(forecast.first);
+        main.textContent = '金門本島 · 最近預報時段：' + slotText(forecast.first);
         const extra: string[] = [];
         if (Number.isFinite(forecast.first.humidity)) extra.push(`濕度 ${Math.round(forecast.first.humidity!)}%`);
         if (Number.isFinite(forecast.first.windKmh)) extra.push(`風速 ${forecast.first.windKmh} km/h`);
@@ -73,10 +74,14 @@
         }
         days.hidden = !days.childElementCount;
         updated.textContent = '預報更新：' + formatter.format(new Date(forecast.updatedAt)) + '（台灣時間）';
-        status.textContent = (forecast.stale ? '目前顯示上一次取得的預報。' : '') + '預報以金門本島參考點為準。船班、航班與濃霧警報請查官方公告。';
+        status.textContent = forecast.stale ? '顯示上次預報' : '';
+        status.hidden = !forecast.stale;
+        fallback.hidden = true;
         results.hidden = false;
       } catch {
-        status.textContent = '本站預報暫停更新，請由下方中央氣象署連結查詢。';
+        status.textContent = '預報暫停更新';
+        status.hidden = false;
+        fallback.hidden = false;
       }
     }
     // No direct visitor calls to MET Norway or background polling.
