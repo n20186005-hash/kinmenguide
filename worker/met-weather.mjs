@@ -6,6 +6,7 @@ const HOUR = 3_600_000;
 const MIN_INTERVAL = 3 * HOUR;
 const MAX_AGE = 24 * HOUR;
 const STORAGE_KEY = 'kinmen-met-v1';
+const PUBLIC_HOSTS = new Set(['kinmenguide.com', 'www.kinmenguide.com']);
 const KEPT_PERIODS = ['next_1_hours','next_6_hours','next_12_hours'];
 
 const finite = (value, min, max) =>
@@ -147,7 +148,7 @@ export default {
     const url = new URL(request.url);
     if (url.pathname !== ENDPOINT) return env.ASSETS.fetch(request);
     if (request.method !== 'GET') return json({error:'method-not-allowed'}, 405, {Allow:'GET','Cache-Control':'no-store'});
-    if (url.search || url.hostname !== 'kinmenguide.com') return json({error:'not-found'}, 404, {'Cache-Control':'no-store'});
+    if (url.search || !PUBLIC_HOSTS.has(url.hostname)) return json({error:'not-found'}, 404, {'Cache-Control':'no-store'});
     try {
       const object = env.KINMEN_MET_WEATHER.get(env.KINMEN_MET_WEATHER.idFromName('kinmen-v1'));
       return await object.fetch('https://kinmenguide.com' + ENDPOINT);

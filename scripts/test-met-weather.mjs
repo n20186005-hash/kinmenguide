@@ -84,5 +84,6 @@ test('endpoint rejects arbitrary query parameters and method, and preserves stat
   assert.equal((await worker.fetch(new Request('https://preview.example'+ENDPOINT),env)).status,404);
   assert.equal(await (await worker.fetch(request('/not-weather/'),env)).text(),'static');
   assert.equal(await (await worker.fetch(request(ENDPOINT),env)).text(),'weather');
-  assert.equal(calls,1);
+  assert.equal(await (await worker.fetch(new Request('https://www.kinmenguide.com'+ENDPOINT),env)).text(),'weather');
+  assert.equal(calls,2);
 });
