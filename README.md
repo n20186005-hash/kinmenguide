@@ -111,7 +111,7 @@ public/_redirects            # 舊版 /guide/ 等 URL 301 對應
 - 在 `src/data/partners.ts` 加入經確認的商家、地區、服務類型與真實 URL。`sponsored: true` 自動標示合作及佣金說明並加上 `rel="sponsored"`。
 - 沒有合作資料時，承接元件連到官方住宿、交通與遊程資訊；站內不處理付款或訂單。
 
-此站不需要資料庫、登入、CMS、伺服器 API 或私密金鑰。聯絡草稿、搜尋、篩選與推薦都在瀏覽器內完成。地圖只有點選後才向 OpenStreetMap 連線；隱私頁明確說明外部服務與主機連線資訊。
+此站不需要一般內容資料庫、登入、CMS 或私密金鑰。首頁預報使用本站的單一 Cloudflare Worker 端點；訪客瀏覽器不直接向挪威氣象局查詢。聯絡草稿、搜尋、篩選與推薦都在瀏覽器內完成。地圖只有點選後才向 OpenStreetMap 連線；隱私頁明確說明外部服務與主機連線資訊。
 
 ## SEO 與 URL
 
@@ -123,9 +123,15 @@ public/_redirects            # 舊版 /guide/ 等 URL 301 對應
 
 ## Cloudflare 發布
 
-`wrangler.jsonc` 已配置 Workers Static Assets 指向 `dist`，使用 `force-trailing-slash` 與 `404-page`。本站全部預先生成 HTML，**不需要 SSR adapter 或 Worker 執行端資料庫**。Cloudflare Pages 也可將 `dist` 作為輸出目錄。
+`wrangler.jsonc` 已配置 Workers Static Assets 指向 `dist`，使用 `force-trailing-slash` 與 `404-page`。本站頁面仍全部預先生成 HTML，**不需要 SSR adapter**。Cloudflare Worker 僅在 `/api/weather/kinmen.json` 提供金門預報，同一個 SQLite Durable Object 保存預報快取。Cloudflare Pages 單獨託管靜態輸出仍可閱讀內容，但不會提供本站預報端點。
 
 正式站點由 GitHub `main` 的既有 Cloudflare 部署連線發布。每次更新後應核對線上頁面、canonical、重導向、404 與 sitemap；GitHub Actions 的檢查通過不等於 Cloudflare 已完成發布。`pnpm cf:dry-run` 只在本地檢查資產配置；`pnpm cf:dev` 可在本地模擬 Worker。
+
+## 金門預報（MET Norway）
+
+資料：挪威氣象局 [Locationforecast](https://api.met.no/weatherapi/locationforecast/2.0/documentation)，CC BY 4.0。預報是金門本島固定點的模式結果，不是現場觀測或交通／氣象警報。請勿把時段溫度顯示成日高低溫，或將缺少的降雨機率寫成零。服務使用方式見 [MET Norway 條款](https://api.met.no/doc/TermsOfService)：同座標至少三小時不重抓，同時遵守較長的 Expires / Retry-After，且用 Last-Modified 做條件請求。產品無 SLA；逾期或故障時保留氣象署連結，不呼叫舊供應商。
+
+離線測試：`node --test scripts/test-met-weather.mjs`。請儘量用離線樣本做日常驗證，不用真實服務重複壓測。回退時先停用天氣卡與端點，保留 WeatherStore 的遷移記錄，不刪除已存在的快取類別。
 
 ## 授權與交付
 

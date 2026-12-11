@@ -16,7 +16,7 @@
     "test": "node scripts/verify-editorial-voice.mjs && node scripts/verify-uncertainty.mjs && node scripts/verify-build.mjs",
     "test:voice": "node scripts/verify-editorial-voice.mjs && node scripts/verify-uncertainty.mjs",
     "test:browser": "playwright test",
-    "validate": "node scripts/verify-editorial-voice.mjs && node scripts/verify-uncertainty.mjs && astro check && node scripts/prepare-cover.mjs && astro build && node scripts/verify-build.mjs",
+    "validate": "node --test scripts/test-met-weather.mjs && node scripts/verify-editorial-voice.mjs && node scripts/verify-uncertainty.mjs && astro check && node scripts/prepare-cover.mjs && astro build && node scripts/verify-build.mjs",
     "cf:dev": "wrangler dev --config ./wrangler.jsonc",
     "cf:dry-run": "wrangler deploy --config ./wrangler.jsonc --dry-run --outdir .wrangler/dry-run"
   },
