@@ -67,3 +67,20 @@ test('November page hands off to the official December schedule', async ({ page,
   expect(response.ok()).toBeTruthy();
   expect(createHash('sha256').update(await response.body()).digest('hex')).toBe('77542fe18475bf592af62303f2b5baa935eefbb76142aa3b0fffae1f9d974a14');
 });
+
+test('January timetable carries both official directions and travel changes', async ({ page }) => {
+  await page.goto(decemberRoute);
+  const next = page.getByRole('link', { name: '前往查看2027年1月廈金小三通船班表', exact: true });
+  await next.click();
+  await expect(page).toHaveURL(/xiamen-kinmen-ferry-january-2027/);
+  await expect(page.locator('[data-ferry-status]')).toContainText('2027/01/01（週五） · 廈門五通 → 金門 · 共 12 班');
+  await expect(page.locator('[data-ferry-rows] tr').first()).toHaveText('08:30新五緣');
+  await page.getByLabel('航行方向', { exact: true }).selectOption('toWutong');
+  await expect(page.locator('[data-ferry-rows] tr').first()).toHaveText('08:30新東方');
+  await page.getByLabel('搭船日期', { exact: true }).selectOption('2027-01-31');
+  await expect(page.locator('[data-ferry-status]')).toContainText('2027/01/31（週日）');
+  await expect(page.locator('[data-ferry-full] tbody td')).toHaveCount(744);
+  await expect(page.locator('main')).toContainText('NT$150');
+  await expect(page.locator('main')).toContainText('1月14日至19日');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
+});

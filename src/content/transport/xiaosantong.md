@@ -10,8 +10,9 @@
   "duration": "6 分鐘",
   "order": 7,
   "featured": false,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-15",
   "related": [
+    "/transport/xiamen-kinmen-ferry-january-2027/",
     "/transport/xiamen-kinmen-ferry-december-2026/",
     "/transport/xiamen-kinmen-ferry-november-2026/",
     "/attractions/kinmen-port-terminal/",
@@ -20,6 +21,9 @@
     "/guides/travel-checklist/"
   ],
   "sources": [
+    {"title":"交通部航港局・116年1月金門小三通航班表","url":"https://www.motcmpb.gov.tw/Information/Detail/a92cf1f5-1719-4955-8c0b-ddc43b77b7cf?NodeId=543&SiteId=1"},
+    {"title":"交通部航港局・金泉1月航班表（官方PDF）","url":"https://www.motcmpb.gov.tw/ServerFile/Get/dfe2c62a-c9ad-4675-b190-357b6b8dfa8a?DLCount=1"},
+    {"title":"金門縣政府・2027年1月1日起廈金段收費調整","url":"https://www.kinmen.gov.tw/News_Content.aspx?n=1BC6B0D9638A6EE2&s=29AB9C7F9DD6B715&sms=A2C62D68901B977C"},
     {
       "title": "金門觀光旅遊網・如何到金門",
       "url": "https://www.kinmen.travel/zh-tw/information/kinmen"
@@ -52,16 +56,24 @@
 }
 ---
 
+## 2027年1月調整：泉州歲修、廈門往金門清潔費
+
+**泉州石井航線**：1月13日雙向只開首班，金門往泉州石井 **09:50**、泉州石井往金門 **08:30**。1月14日至19日因歲修雙向停航，1月20日按表恢復。[查看航港局金泉官方班表](https://www.motcmpb.gov.tw/ServerFile/Get/dfe2c62a-c9ad-4675-b190-357b6b8dfa8a?DLCount=1)。
+
+**廈門五通往金門**：1月1日起，場地清潔費從 NT$130 調為 **NT$150**，船票票價不變。泉州往金門的船票和清潔費都不變。[查看金門縣政府收費公告](https://www.kinmen.gov.tw/News_Content.aspx?n=1BC6B0D9638A6EE2&s=29AB9C7F9DD6B715&sms=A2C62D68901B977C)。
+
 ## 金門小三通先查船班，再訂票
 
 從廈門出發選**五通碼頭**，從泉州出發選**南安石井碼頭**，兩條航線都抵達金門水頭的金門港旅運中心。回程從金門出發，在訂票時先選清楚對岸的抵達港。
 
-1. **查日期和方向**：[廈門五通往返金門12月船班](/transport/xiamen-kinmen-ferry-december-2026/)可查當日開航時間與船名。走泉州線時，從[金門觀光旅遊網船班資訊](https://www.kinmen.travel/zh-tw/news/details/3470)開啟金泉班表。
+1. **查日期和方向**：[廈門五通往返金門12月船班](/transport/xiamen-kinmen-ferry-december-2026/)與[1月船班](/transport/xiamen-kinmen-ferry-january-2027/)可查當日開航時間與船名。走泉州線時，從[金門觀光旅遊網船班資訊](https://www.kinmen.travel/zh-tw/news/details/3470)開啟金泉班表。
 2. **進入售票平台**：從同一個[船班與訂票入口](https://www.kinmen.travel/zh-tw/news/details/3470)選售票連結，查看座位、票價和退改規則。之後把票券上的碼頭、承運公司與報到期限一起存好。
 3. **安排到港與下船接駁**：從金門出發到[旅運中心三樓離港區](/attractions/kinmen-port-terminal/)，抵達金門則在一樓通關。往金城市區的公車與轉乘資訊也可在旅運中心指南查到。
 
-## 2026年11月與12月廈門往返金門船班
-[查詢12月廈金小三通船班表](/transport/xiamen-kinmen-ferry-december-2026/)：依交通部航港局12月官方PDF整理，選搭船日期和方向查看開航時間與船名，也可下載原檔、查看兩端訂位電話。這頁是目前的月份入口。
+## 廈門往返金門每月船班
+[查詢2027年1月廈金小三通船班表](/transport/xiamen-kinmen-ferry-january-2027/)：按日期和方向查看1月全月船名與開航時間。
+
+[查詢12月廈金小三通船班表](/transport/xiamen-kinmen-ferry-december-2026/)：依交通部航港局12月官方PDF整理，選搭船日期和方向查看開航時間與船名，也可下載原檔、查看兩端訂位電話。往年班次保留供查詢。
 
 [查詢11月廈金小三通船班表](/transport/xiamen-kinmen-ferry-november-2026/)：11月表保留在同一個月份總覽裡，查看當日12班開航時間及船名，也可下載站方提供的原始PDF。此表只含廈門五通線，不含石井線；實際開航與換船看承運公司當日通知。
 
