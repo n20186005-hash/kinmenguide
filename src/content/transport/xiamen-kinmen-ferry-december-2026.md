@@ -80,6 +80,8 @@
 }
 ---
 
+> **跨月出行：** [前往查看2027年1月廈金小三通船班表](/transport/xiamen-kinmen-ferry-january-2027/)。12月班次仍可在本頁查詢。
+
 > **12月船班已更新：** 本頁依交通部航港局2026-11-10發布的12月航班表整理；[11月船班表](/transport/xiamen-kinmen-ferry-november-2026/)保留在月份總覽裡，一路從[小三通行前規劃](/transport/xiaosantong/)串接。
 
 ## 12月五通往返金門的首班與末班
