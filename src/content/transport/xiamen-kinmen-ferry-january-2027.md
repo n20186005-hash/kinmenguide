@@ -30,7 +30,7 @@
     },
     {
       "title": "交通部航港局・金廈1月航班表（官方PDF）",
-      "url": "https://www.motcmpb.gov.tw/ServerFile/Get/31823641-6b48-4478-94ee-51e6dd3790b5?DLCount=1"
+      "url": "https://www.motcmpb.gov.tw/ServerFile/Get/c1f7c965-fc29-44b0-bd40-958019fdfa2f?DLCount=1"
     },
     {
       "title": "交通部航港局・金泉1月航班表（官方PDF）",
@@ -87,6 +87,8 @@
   ]
 }
 ---
+
+航港局12月16日更新：1月1日金門往五通的09:30、14:30、17:30，以及五通往金門的11:30、16:15，改由「迅安」執航，開航時間不變。
 
 ## 先查 1 月五通首末班，再選出發港
 

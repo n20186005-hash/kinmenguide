@@ -29,8 +29,8 @@
       "url": "https://www.motcmpb.gov.tw/Information/Detail/c38c3a2d-475f-454c-ba23-d4ad77f0114a?NodeId=543&SiteId=1"
     },
     {
-      "title": "交通部航港局・115年金廈小三通12月份航班表（官方PDF）",
-      "url": "https://www.motcmpb.gov.tw/ServerFile/Get/c1586dbd-924b-4bee-accf-88ccfdcc442b?DLCount=1"
+      "title": "交通部航港局・115年金廈小三通12月份航班表（12月16日更新版）",
+      "url": "https://www.motcmpb.gov.tw/ServerFile/Get/d3d9b319-126a-4dac-94d7-2973d560b2dd?DLCount=1"
     },
     {
       "title": "本站保存・2026年12月廈金小三通排班表（原PDF）",
@@ -96,7 +96,9 @@
 兩個方向每天各列12個開航時間：**08:30、09:30、10:00、10:30、11:30、12:30、13:30、14:30、15:30、16:15、17:00、17:30**。船名依日期輪替，不能用某一天的船名推算其他日期。表內全部時間為兩地當地時間（UTC+8）。
 
 ## 資料來源與適用範圍
-[下載本站保存的官方原始PDF](/documents/xiamen-kinmen-ferry-2026-12.pdf)逐格核對；船名保留原表繁體寫法，原檔SHA256為 `77542fe18475bf592af62303f2b5baa935eefbb76142aa3b0fffae1f9d974a14`。交通部航港局頁面列出發布日2026-11-10、最後檢核日2026-11-12，並同時提供金廈與金泉兩份12月航班表。
+航港局12月16日更新：12月31日金門往五通的13:30、17:30，以及五通往金門的10:30、16:15，改由「迅安」執航，開航時間不變。請以[航港局最新PDF](https://www.motcmpb.gov.tw/ServerFile/Get/d3d9b319-126a-4dac-94d7-2973d560b2dd?DLCount=1)對照當月船班。
+
+[本站保存的原始PDF](/documents/xiamen-kinmen-ferry-2026-12.pdf)供查閱舊版，原檔SHA256為 `77542fe18475bf592af62303f2b5baa935eefbb76142aa3b0fffae1f9d974a14`。
 
 本頁只收廈門五通線。出發前從[金門觀光旅遊網船班資訊](https://www.kinmen.travel/zh-tw/news/details/3470)前往售票平台，核對日期、出發港、座位、退改票與承運公司的報到要求。天候或港口管制會改變實際開航安排，當日通知列在承運公司與碼頭資訊。
 

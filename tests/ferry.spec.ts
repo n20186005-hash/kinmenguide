@@ -84,3 +84,24 @@ test('January timetable carries both official directions and travel changes', as
   await expect(page.locator('main')).toContainText('1月14日至19日');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
 });
+
+test('cross-year ship changes match the updated PDFs in both directions', async ({ page }) => {
+  for (const [url, date, year, pdf, toKinmen, toWutong] of [
+    [decemberRoute, '2026-12-31', '2026年12月', 'https://www.motcmpb.gov.tw/ServerFile/Get/d3d9b319-126a-4dac-94d7-2973d560b2dd?DLCount=1', [3, 9], [6, 11]],
+    ['/transport/xiamen-kinmen-ferry-january-2027/', '2027-01-01', '2027年1月', 'https://www.motcmpb.gov.tw/ServerFile/Get/c1f7c965-fc29-44b0-bd40-958019fdfa2f?DLCount=1', [4, 9], [1, 7, 11]],
+  ] as const) {
+    await page.goto(url);
+    await expect(page.locator('[data-ferry-full] tbody td')).toHaveCount(744);
+    for (const [direction, indices] of [['toKinmen', toKinmen], ['toWutong', toWutong]] as const) {
+      const full = page.locator(`[data-ferry-full="${direction}"]`);
+      await expect(full.locator('caption')).toContainText(year);
+      await page.getByLabel('搭船日期', { exact: true }).selectOption(date);
+      await page.getByLabel('航行方向', { exact: true }).selectOption(direction);
+      for (const index of indices) {
+        await expect(full.locator(`[data-ferry-day="${date}"] td`).nth(index)).toHaveText('迅安');
+        await expect(page.locator('[data-ferry-rows] tr td').nth(index)).toHaveText('迅安');
+      }
+    }
+    await expect(page.locator('.ferry-actions').getByRole('link', { name: /查看.*官方PDF/ })).toHaveAttribute('href', pdf);
+  }
+});
